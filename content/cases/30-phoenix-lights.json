@@ -1,0 +1,398 @@
+{
+  "slug": "phoenix-lights",
+  "title": "The Phoenix Lights",
+  "titleHi": "फ़ीनिक्स की रोशनियाँ",
+  "category": "sky",
+  "status": "explained",
+  "statusNote": "Jets and flares fit both events. Many witnesses don't accept it.",
+  "tags": [
+    "ufo",
+    "mass sighting",
+    "video"
+  ],
+  "place": "Phoenix",
+  "state": "Arizona",
+  "country": "United States",
+  "map": {
+    "lat": 33.45,
+    "lng": -112.07
+  },
+  "year": 1997,
+  "yearLabel": "13 March 1997",
+  "art": "rings",
+  "question": "What flew silently over a whole state while thousands watched?",
+  "summary": "On one evening in 1997, people across Arizona saw a huge V of lights pass overhead. Two hours later a row of lights hung over Phoenix, and people filmed it. They were probably two different things.",
+  "sections": [
+    {
+      "heading": "Two events, one night",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "At about 8 p.m. on 13 March 1997, a V of lights crossed Arizona from north to south.",
+          "sources": [
+            "wiki",
+            "newtimes"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Many people described one huge, silent craft.",
+          "sources": [
+            "yahoo",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "At about 10 p.m. a row of bright lights appeared near Phoenix. They seemed to hang in the air and then went out one by one.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Many were already outside, looking for the comet Hale-Bopp.",
+          "sources": [
+            "newtimes2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What they probably were",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "An amateur astronomer named Mitch Stanley looked at the V through a large telescope. He saw separate aeroplanes.",
+          "sources": [
+            "newtimes"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Investigators traced the V to five A-10 jets flying in formation to a base at Tucson.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The military said the 10 p.m. lights were flares dropped by other A-10s at a training range. A pilot confirmed in 2007 that he had dropped some.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The lights went out one after another because they sank behind mountains.",
+          "sources": [
+            "wiki",
+            "newtimes"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The governor",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Governor Fife Symington made fun of the scare at a press conference, with an aide in an alien costume.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Ten years later he said he had seen it himself, and that it was bigger than anything he had ever seen.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "A mile-wide spaceship is the popular version. We found no picture from that night that shows a solid object.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "About 8 p.m.",
+      "text": "The V of lights crosses the state.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "About 10 p.m.",
+      "text": "The hanging lights are filmed.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "A Phoenix newspaper publishes a full explanation.",
+      "sources": [
+        "newtimes"
+      ]
+    },
+    {
+      "date": "March 2007",
+      "text": "The former governor says he saw it too. A pilot confirms the flares.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "jets",
+      "name": "Jets, then flares",
+      "summary": "Five jets in formation, and two hours later a training exercise with flares.",
+      "for": [
+        "A man with a telescope saw aircraft.",
+        "The military confirmed the flares.",
+        "The way the lights vanished fits the mountains."
+      ],
+      "against": [
+        "Many witnesses say they saw one solid shape.",
+        "A former governor who saw it was not convinced."
+      ]
+    },
+    {
+      "id": "craft",
+      "name": "One giant craft",
+      "summary": "A single silent object passed over the state.",
+      "for": [
+        "Thousands of people reported it.",
+        "People far apart described a similar shape."
+      ],
+      "against": [
+        "The dark space between lights is easily seen as solid.",
+        "The telescope showed separate aircraft."
+      ]
+    },
+    {
+      "id": "airship",
+      "name": "A secret airship",
+      "summary": "The military or a company was testing a very large, slow airship.",
+      "for": [
+        "Such designs have existed on paper."
+      ],
+      "against": [
+        "No such flight has been shown to have happened."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "vee",
+        "kind": "event",
+        "label": "The V of lights",
+        "note": "About 8 p.m., moving south.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "row",
+        "kind": "event",
+        "label": "The hanging lights",
+        "note": "About 10 p.m., near Phoenix.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "stanley",
+        "kind": "person",
+        "label": "Mitch Stanley",
+        "note": "Saw aeroplanes through his telescope.",
+        "sources": [
+          "newtimes"
+        ]
+      },
+      {
+        "id": "jets",
+        "kind": "object",
+        "label": "The A-10 jets",
+        "note": "Flown from a base at Tucson.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:A-10C arrives in Davis-Monthan.jpg"
+      },
+      {
+        "id": "flares",
+        "kind": "object",
+        "label": "The flares",
+        "note": "Burn brightly as they sink on parachutes.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "hills",
+        "kind": "place",
+        "label": "The Estrella mountains",
+        "note": "The lights went out behind them.",
+        "sources": [
+          "newtimes"
+        ]
+      },
+      {
+        "id": "symington",
+        "kind": "person",
+        "label": "Fife Symington",
+        "note": "The governor who joked, then said he saw it.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "tape",
+        "kind": "document",
+        "label": "The home videos",
+        "note": "Most show the 10 p.m. lights.",
+        "sources": [
+          "king",
+          "wiki"
+        ]
+      },
+      {
+        "id": "craft",
+        "kind": "theory",
+        "label": "One giant craft",
+        "note": "What many witnesses believe.",
+        "sources": []
+      },
+      {
+        "id": "ordinary",
+        "kind": "theory",
+        "label": "Jets, then flares",
+        "note": "The explanation the evidence supports.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "stanley",
+        "to": "jets",
+        "label": "saw through a telescope",
+        "type": "fact"
+      },
+      {
+        "from": "jets",
+        "to": "vee",
+        "label": "would explain",
+        "type": "theory"
+      },
+      {
+        "from": "flares",
+        "to": "row",
+        "label": "would explain",
+        "type": "theory"
+      },
+      {
+        "from": "hills",
+        "to": "row",
+        "label": "hid",
+        "type": "fact"
+      },
+      {
+        "from": "tape",
+        "to": "row",
+        "label": "shows",
+        "type": "fact"
+      },
+      {
+        "from": "symington",
+        "to": "vee",
+        "label": "said he saw",
+        "type": "witness"
+      },
+      {
+        "from": "craft",
+        "to": "vee",
+        "label": "might explain",
+        "type": "theory"
+      },
+      {
+        "from": "ordinary",
+        "to": "flares",
+        "label": "includes",
+        "type": "theory"
+      },
+      {
+        "from": "ordinary",
+        "to": "jets",
+        "label": "includes",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Why did so many people see one solid shape?",
+    "Why did the governor wait ten years to say he had seen it?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Phoenix Lights",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Phoenix_Lights"
+    },
+    {
+      "id": "newtimes",
+      "title": "The 1997 Phoenix Lights are no mystery",
+      "publisher": "Phoenix New Times",
+      "year": "",
+      "url": "https://www.phoenixnewtimes.com/arts-culture/the-phoenix-lights-are-no-mystery-6661825/"
+    },
+    {
+      "id": "newtimes2",
+      "title": "Phoenix Lights explained",
+      "publisher": "Phoenix New Times",
+      "year": "",
+      "url": "https://www.phoenixnewtimes.com/uncategorized/phoenix-lights-ufo-mystery-explanations-19105870/"
+    },
+    {
+      "id": "yahoo",
+      "title": "What were the Phoenix Lights?",
+      "publisher": "Yahoo",
+      "year": "2024",
+      "url": "https://www.yahoo.com/entertainment/were-phoenix-lights-27-years-120058263.html"
+    },
+    {
+      "id": "king",
+      "title": "Phoenix Lights, full video",
+      "publisher": "Tom King, YouTube",
+      "year": "1997",
+      "url": "https://www.youtube.com/watch?v=1ZDN1oK2hCU"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:A-10C arrives in Davis-Monthan.jpg",
+      "caption": "An A-10 at Davis-Monthan, the base the jets flew to",
+      "alt": "Grey twin-engine military jet on the ground at an airfield"
+    }
+  ],
+  "footage": [
+    {
+      "youtube": "1ZDN1oK2hCU",
+      "title": "A witness's own tape",
+      "by": "Tom King",
+      "note": "The full video that Tom King says he shot on the night of 13 March 1997."
+    }
+  ],
+  "related": [
+    "hessdalen-lights",
+    "navy-tic-tac"
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "slug": "rendlesham-forest",
+  "title": "The lights in Rendlesham Forest",
+  "titleHi": "रेंडलशम जंगल की रोशनियाँ",
+  "category": "sky",
+  "status": "explained",
+  "statusNote": "A fireball, a lighthouse and bright stars fit most of it. Some of the men there still disagree.",
+  "tags": [
+    "ufo",
+    "military",
+    "forest"
+  ],
+  "place": "Rendlesham Forest, Suffolk",
+  "state": "England",
+  "country": "United Kingdom",
+  "map": {
+    "lat": 52.09,
+    "lng": 1.45
+  },
+  "year": 1980,
+  "yearLabel": "26 and 28 December 1980",
+  "art": "threads",
+  "question": "What did American airmen follow into an English forest at Christmas in 1980?",
+  "summary": "Guards at an air base saw lights come down among the trees. Two nights later their deputy commander went to look, with a tape recorder running. You can still hear what he said.",
+  "sections": [
+    {
+      "heading": "The first night",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "At about 3 a.m. on 26 December 1980, guards at RAF Woodbridge saw lights that seemed to come down in the forest. They thought a plane had crashed.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "The official memo speaks of a glowing metallic object with coloured lights among the trees.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Local police came soon after 4 a.m. The only light they could see was the Orford Ness lighthouse.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In the morning the airmen found three small marks in the ground. Police thought an animal could have made them.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The second night",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Early on 28 December, Lieutenant Colonel Charles Halt took a team into the forest. He recorded it on a small tape recorder.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "The men describe a flashing light and, later, objects like stars.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The flashes on the tape come five seconds apart. The lighthouse flashed every five seconds.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Halt's memo to the Ministry of Defence gives both dates one day late.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Afterwards",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The Ministry of Defence said it was no threat to the country and never investigated it as a security matter.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "In 2010 Halt signed a statement saying he believed the objects came from beyond Earth.",
+          "sources": [
+            "halt"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Jenny Randles, one of the first to report the story, later decided that no unearthly craft had been there.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Stories of a landed craft and secret messages came out years later, with nothing to support them.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "26 December 1980",
+      "text": "Guards see lights and go into the forest.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "28 December 1980",
+      "text": "Halt records his search.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "January 1981",
+      "text": "Halt sends his memo.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "Britain's National Archives puts the full file online.",
+      "sources": [
+        "nbc"
+      ]
+    },
+    {
+      "date": "2010",
+      "text": "Halt signs his statement.",
+      "sources": [
+        "halt"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "lights",
+      "name": "A fireball, a lighthouse and stars",
+      "summary": "Three ordinary lights on two tense nights ran together into one story.",
+      "for": [
+        "A fireball was seen over southern England at about 3 a.m.",
+        "The flashing light was in the direction of the lighthouse and matched its timing.",
+        "The brightest of the star-like lights matches Sirius."
+      ],
+      "against": [
+        "Halt and others say they knew the lighthouse and saw something else."
+      ]
+    },
+    {
+      "id": "craft",
+      "name": "An unknown craft",
+      "summary": "Something landed in the forest and left again.",
+      "for": [
+        "Several trained airmen reported it.",
+        "A senior officer wrote an official memo."
+      ],
+      "against": [
+        "The marks looked like animal diggings to police and foresters.",
+        "The radiation readings were close to normal."
+      ]
+    },
+    {
+      "id": "prank",
+      "name": "A prank",
+      "summary": "Someone at the base played with the lights of a police car.",
+      "for": [
+        "A former guard said he had done this."
+      ],
+      "against": [
+        "Nothing shows that he did it on those nights."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "forest",
+        "kind": "place",
+        "label": "Rendlesham Forest",
+        "note": "Beside the air base at Woodbridge.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "gate",
+        "kind": "place",
+        "label": "The East Gate",
+        "note": "Where guards first saw the lights.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:RAF Woodbridge East Gate.jpg"
+      },
+      {
+        "id": "halt",
+        "kind": "person",
+        "label": "Charles Halt",
+        "note": "Deputy base commander. He led the second search.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "tape",
+        "kind": "object",
+        "label": "The Halt tape",
+        "note": "Recorded in the forest on 28 December.",
+        "sources": [
+          "wiki",
+          "tape"
+        ]
+      },
+      {
+        "id": "memo",
+        "kind": "document",
+        "label": "The Halt memo",
+        "note": "His report to the Ministry of Defence.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "house",
+        "kind": "place",
+        "label": "Orford Ness lighthouse",
+        "note": "Beyond the forest, in the same direction. It flashed every five seconds.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "fireball",
+        "kind": "event",
+        "label": "The fireball",
+        "note": "Seen over southern England at about the same time.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "police",
+        "kind": "person",
+        "label": "Suffolk police",
+        "note": "Came twice and found nothing strange.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "lights",
+        "kind": "theory",
+        "label": "Ordinary lights",
+        "note": "The explanation the evidence supports.",
+        "sources": []
+      },
+      {
+        "id": "craft",
+        "kind": "theory",
+        "label": "An unknown craft",
+        "note": "What some of the men still believe.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "gate",
+        "to": "forest",
+        "label": "looks out on",
+        "type": "fact"
+      },
+      {
+        "from": "halt",
+        "to": "tape",
+        "label": "recorded",
+        "type": "fact"
+      },
+      {
+        "from": "halt",
+        "to": "memo",
+        "label": "wrote",
+        "type": "fact"
+      },
+      {
+        "from": "tape",
+        "to": "house",
+        "label": "matches the flashes of",
+        "type": "fact"
+      },
+      {
+        "from": "house",
+        "to": "lights",
+        "label": "supports",
+        "type": "theory"
+      },
+      {
+        "from": "fireball",
+        "to": "lights",
+        "label": "supports",
+        "type": "theory"
+      },
+      {
+        "from": "police",
+        "to": "forest",
+        "label": "searched",
+        "type": "fact"
+      },
+      {
+        "from": "memo",
+        "to": "craft",
+        "label": "is the main document for",
+        "type": "theory"
+      },
+      {
+        "from": "halt",
+        "to": "craft",
+        "label": "believes in",
+        "type": "witness"
+      }
+    ]
+  },
+  "unanswered": [
+    "Why did trained men who worked near a lighthouse not recognise it?",
+    "What exactly did the first patrol see close up?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Rendlesham Forest incident",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Rendlesham_Forest_incident"
+    },
+    {
+      "id": "tape",
+      "title": "Halt's audio recording, 1980",
+      "publisher": "Eyes On Cinema, YouTube",
+      "year": "",
+      "url": "https://www.youtube.com/watch?v=LvSUPYBs9FA"
+    },
+    {
+      "id": "halt",
+      "title": "Charles I. Halt",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://wikipedia.com/wiki/Charles_I._Halt"
+    },
+    {
+      "id": "nbc",
+      "title": "Britain's latest UFO files raise new puzzles",
+      "publisher": "NBC News",
+      "year": "2009",
+      "url": "https://www.nbcnews.com/news/amp/wbna32451823"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:RAF Woodbridge East Gate.jpg",
+      "caption": "The East Gate of RAF Woodbridge, long after the base closed",
+      "alt": "Locked metal gates topped with barbed wire across an empty road, with bracken and autumn trees on both sides"
+    }
+  ],
+  "footage": [
+    {
+      "youtube": "LvSUPYBs9FA",
+      "title": "The Halt tape",
+      "by": "Eyes On Cinema",
+      "note": "The sound of Halt's search, recorded in the forest on 28 December 1980."
+    }
+  ],
+  "related": [
+    "hessdalen-lights",
+    "roswell"
+  ]
+}

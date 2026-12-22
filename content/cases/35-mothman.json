@@ -1,0 +1,391 @@
+{
+  "slug": "mothman",
+  "title": "The Mothman of Point Pleasant",
+  "titleHi": "पॉइंट प्लेज़ेंट का मॉथमैन",
+  "category": "paranormal",
+  "status": "explained",
+  "statusNote": "A large bird fits most reports. A crack in a steel bar brought down the bridge.",
+  "tags": [
+    "creature",
+    "legend",
+    "bridge"
+  ],
+  "place": "Point Pleasant",
+  "state": "West Virginia",
+  "country": "United States",
+  "map": {
+    "lat": 38.84,
+    "lng": -82.14
+  },
+  "year": 1966,
+  "yearLabel": "November 1966 to December 1967",
+  "art": "ruins",
+  "question": "Did a winged creature warn a town about a disaster?",
+  "summary": "For thirteen months people around Point Pleasant reported a tall winged thing with glowing red eyes. Then the town's bridge fell into the river and 46 people died. The two stories have been tied together ever since.",
+  "sections": [
+    {
+      "heading": "The sightings",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "On the night of 15 November 1966 two young couples told police they had seen a large creature with glowing red eyes near an old munitions site.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The local newspaper printed the story the next day.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Others described a man about seven feet tall with wings. Two firemen said it was a large bird with red eyes.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Reports went on until December 1967.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A bird?",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "Robert Smith, a wildlife biologist, said the reports fitted a sandhill crane that had lost its way. It is almost as tall as a man and has red skin around its eyes.",
+          "sources": [
+            "snopes",
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "The sheriff thought it was an unusually large heron.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A snowy owl with wings nearly five feet across was shot in the area in 1966.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The bridge",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "On 15 December 1967 the Silver Bridge fell during the evening rush. Forty-six people died.",
+          "sources": [
+            "ebsco",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The investigation found the cause: one bar in the chain that held up the bridge had failed, from a crack about 2.5 mm deep.",
+          "sources": [
+            "discovery"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "John Keel's book of 1975, The Mothman Prophecies, tied the creature to the disaster.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Some say Mothman came to warn the town, others that he caused it. The crack explains the collapse without him.",
+          "sources": [
+            "discovery"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "15 November 1966",
+      "text": "The first report.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "15 December 1967",
+      "text": "The Silver Bridge falls.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1975",
+      "text": "The Mothman Prophecies is published.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2002",
+      "text": "A film comes out, and the town holds its first festival.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2003",
+      "text": "A steel statue is unveiled.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "bird",
+      "name": "A crane, a heron or an owl",
+      "summary": "People saw a large bird at night, and its eyes shone in their headlights.",
+      "for": [
+        "A crane's height and red eye patches fit.",
+        "Two firemen called it a bird.",
+        "A large owl was shot nearby."
+      ],
+      "against": [
+        "Cranes are not normally found there.",
+        "Witnesses insisted that it was not a bird."
+      ]
+    },
+    {
+      "id": "creature",
+      "name": "An unknown creature",
+      "summary": "Something with wings lived near the old munitions site.",
+      "for": [
+        "Many people reported it in one year."
+      ],
+      "against": [
+        "No body, feather or clear picture was found."
+      ]
+    },
+    {
+      "id": "omen",
+      "name": "A warning",
+      "summary": "Mothman appeared because disaster was coming.",
+      "for": [
+        "The reports ended when the bridge fell."
+      ],
+      "against": [
+        "The link was made mostly afterwards.",
+        "The cause of the collapse is known."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "moth",
+        "kind": "event",
+        "label": "The Mothman reports",
+        "note": "Thirteen months of sightings.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "couples",
+        "kind": "person",
+        "label": "The two couples",
+        "note": "The first to go to the police.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "tnt",
+        "kind": "place",
+        "label": "The old munitions site",
+        "note": "Left over from the Second World War.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "crane",
+        "kind": "object",
+        "label": "A sandhill crane",
+        "note": "Tall, with red skin around the eyes.",
+        "sources": [
+          "snopes"
+        ],
+        "image": "File:Sandhill crane in flight over Llano Seco.jpg"
+      },
+      {
+        "id": "smith",
+        "kind": "person",
+        "label": "Robert Smith",
+        "note": "The biologist who suggested the crane.",
+        "sources": [
+          "snopes",
+          "wiki"
+        ]
+      },
+      {
+        "id": "bridge",
+        "kind": "event",
+        "label": "The Silver Bridge",
+        "note": "Fell on 15 December 1967.",
+        "sources": [
+          "wiki",
+          "ebsco"
+        ]
+      },
+      {
+        "id": "bar",
+        "kind": "document",
+        "label": "The cracked bar",
+        "note": "A flaw about 2.5 mm deep.",
+        "sources": [
+          "discovery"
+        ]
+      },
+      {
+        "id": "keel",
+        "kind": "document",
+        "label": "Keel's book",
+        "note": "Tied the sightings to the bridge in 1975.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "bird",
+        "kind": "theory",
+        "label": "A large bird",
+        "note": "The explanation the evidence supports.",
+        "sources": []
+      },
+      {
+        "id": "omen",
+        "kind": "theory",
+        "label": "A warning",
+        "note": "The famous version.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "couples",
+        "to": "moth",
+        "label": "made the first of",
+        "type": "witness"
+      },
+      {
+        "from": "moth",
+        "to": "tnt",
+        "label": "began near",
+        "type": "fact"
+      },
+      {
+        "from": "smith",
+        "to": "crane",
+        "label": "suggested",
+        "type": "theory"
+      },
+      {
+        "from": "crane",
+        "to": "bird",
+        "label": "supports",
+        "type": "theory"
+      },
+      {
+        "from": "bird",
+        "to": "moth",
+        "label": "would explain",
+        "type": "theory"
+      },
+      {
+        "from": "bar",
+        "to": "bridge",
+        "label": "brought down",
+        "type": "fact"
+      },
+      {
+        "from": "keel",
+        "to": "omen",
+        "label": "made famous",
+        "type": "fact"
+      },
+      {
+        "from": "omen",
+        "to": "bridge",
+        "label": "is said to be about",
+        "type": "witness"
+      },
+      {
+        "from": "bar",
+        "to": "omen",
+        "label": "counts against",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "What did the first two couples see?",
+    "Why did the reports stop when they did?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Mothman",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Mothman"
+    },
+    {
+      "id": "snopes",
+      "title": "Mothman returns to Point Pleasant, West Virginia?",
+      "publisher": "Snopes",
+      "year": "",
+      "url": "https://www.snopes.com/mothman-returns-to-point-pleasant-west-virginia/"
+    },
+    {
+      "id": "discovery",
+      "title": "The Point Pleasant Mothman: myth or reality?",
+      "publisher": "Discovery UK",
+      "year": "",
+      "url": "https://www.discoveryuk.com/mysteries/the-point-pleasant-mothman-myth-or-reality/"
+    },
+    {
+      "id": "ebsco",
+      "title": "Mothman",
+      "publisher": "EBSCO Research Starters",
+      "year": "",
+      "url": "https://www.ebsco.com/research-starters/social-sciences-and-humanities/mothman"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Sandhill crane in flight over Llano Seco.jpg",
+      "caption": "A sandhill crane, the bird a biologist suggested. Note the red patch by the eye",
+      "alt": "Large grey crane flying over blue water with its wings down, legs trailing and a red patch on its head"
+    }
+  ],
+  "related": [
+    "delhi-monkey-man",
+    "chupacabra"
+  ]
+}

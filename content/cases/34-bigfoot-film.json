@@ -1,0 +1,388 @@
+{
+  "slug": "bigfoot-film",
+  "title": "The Bigfoot film",
+  "titleHi": "बिगफ़ुट की फ़िल्म",
+  "category": "paranormal",
+  "status": "disputed",
+  "statusNote": "A 2026 documentary presents strong evidence of a hoax. One of the two men there has always denied it.",
+  "tags": [
+    "creature",
+    "film",
+    "hoax"
+  ],
+  "place": "Bluff Creek",
+  "state": "California",
+  "country": "United States",
+  "map": {
+    "lat": 41.44,
+    "lng": -123.7
+  },
+  "year": 1967,
+  "yearLabel": "20 October 1967",
+  "art": "threads",
+  "question": "Is it an unknown animal, or a man in a costume?",
+  "summary": "A dark, heavy figure walks across a sandy creek bed and turns to look at the camera. The film is less than a minute long and has been argued over for almost sixty years. Watch it here and decide.",
+  "sections": [
+    {
+      "heading": "The film",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "Roger Patterson and Bob Gimlin said they met the creature while riding at Bluff Creek on 20 October 1967.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The famous part is 954 frames long. That is about a minute at most, depending on the camera speed.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Nobody knows the exact speed. It matters, because it changes how heavy the walk looks.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The two men made plaster casts of a left and a right footprint.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "For and against",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The anatomist John Napier concluded that the evidence pointed to some kind of hoax, although he believed the creature might exist.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Bill Munns, who studied the film for years, argues that it shows a real animal.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Two different men have claimed a part in it: one says he sold a gorilla suit, the other that he wore the suit. Their descriptions of it don't match.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Patterson died in 1972 and never changed his story. Gimlin has always denied any part in a hoax.",
+          "sources": [
+            "wikimirror"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "New evidence in 2026",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The documentary Capturing Bigfoot was first shown in March 2026. It shows a clip, said to be from 1966, that looks like a rehearsal.",
+          "sources": [
+            "wiki",
+            "newsweek"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "In it, members of Patterson's family say that the film was a hoax.",
+          "sources": [
+            "wiki",
+            "newsweek"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Believers say a costume that good was impossible in 1967. The first Planet of the Apes film, made around that time, won an award for its make-up.",
+          "sources": [
+            "opb"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "20 October 1967",
+      "text": "The date the men gave for the film.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1972",
+      "text": "Roger Patterson dies.",
+      "sources": [
+        "wikimirror"
+      ]
+    },
+    {
+      "date": "2002",
+      "text": "A costume maker says he sold Patterson a suit.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "The forgotten film site is found again.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "March 2026",
+      "text": "Capturing Bigfoot is shown.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "suit",
+      "name": "A man in a suit",
+      "summary": "Patterson wanted a Bigfoot film, and made one.",
+      "for": [
+        "He was already making a film about Bigfoot.",
+        "Film that looks like a rehearsal has turned up.",
+        "Family members say it was staged."
+      ],
+      "against": [
+        "No suit has been produced.",
+        "The accounts of the suit disagree."
+      ]
+    },
+    {
+      "id": "animal",
+      "name": "An unknown animal",
+      "summary": "The film shows a real, living creature.",
+      "for": [
+        "Supporters see muscles moving under the hair.",
+        "Gimlin has never changed his story."
+      ],
+      "against": [
+        "No body or bone has ever been found.",
+        "Scientists who studied the film were not convinced."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "figure",
+        "kind": "document",
+        "label": "Frame 352",
+        "note": "The moment the figure looks back.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Patterson Gimlin Bigfoot.jpg"
+      },
+      {
+        "id": "film",
+        "kind": "object",
+        "label": "The film",
+        "note": "16 mm colour film, shot by hand.",
+        "sources": [
+          "reel",
+          "wiki"
+        ]
+      },
+      {
+        "id": "patterson",
+        "kind": "person",
+        "label": "Roger Patterson",
+        "note": "Held the camera. He died in 1972.",
+        "sources": [
+          "wiki",
+          "wikimirror"
+        ]
+      },
+      {
+        "id": "gimlin",
+        "kind": "person",
+        "label": "Bob Gimlin",
+        "note": "The other man there. He denies a hoax.",
+        "sources": [
+          "wikimirror"
+        ]
+      },
+      {
+        "id": "creek",
+        "kind": "place",
+        "label": "Bluff Creek",
+        "note": "In the forests of northern California.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "casts",
+        "kind": "object",
+        "label": "The plaster casts",
+        "note": "Made from a left and a right footprint.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "doc",
+        "kind": "document",
+        "label": "Capturing Bigfoot",
+        "note": "The 2026 documentary with the older film.",
+        "sources": [
+          "newsweek",
+          "wiki"
+        ]
+      },
+      {
+        "id": "suit",
+        "kind": "theory",
+        "label": "A man in a suit",
+        "note": "The view with the strongest evidence.",
+        "sources": []
+      },
+      {
+        "id": "animal",
+        "kind": "theory",
+        "label": "An unknown animal",
+        "note": "What believers see.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "figure",
+        "to": "film",
+        "label": "is one picture from",
+        "type": "fact"
+      },
+      {
+        "from": "patterson",
+        "to": "film",
+        "label": "shot",
+        "type": "fact"
+      },
+      {
+        "from": "gimlin",
+        "to": "patterson",
+        "label": "was riding with",
+        "type": "fact"
+      },
+      {
+        "from": "film",
+        "to": "creek",
+        "label": "was shot at",
+        "type": "fact"
+      },
+      {
+        "from": "patterson",
+        "to": "casts",
+        "label": "made, with Gimlin,",
+        "type": "fact"
+      },
+      {
+        "from": "doc",
+        "to": "suit",
+        "label": "supports",
+        "type": "theory"
+      },
+      {
+        "from": "casts",
+        "to": "animal",
+        "label": "are offered as proof of",
+        "type": "theory"
+      },
+      {
+        "from": "figure",
+        "to": "animal",
+        "label": "is the best-known image of",
+        "type": "theory"
+      },
+      {
+        "from": "suit",
+        "to": "figure",
+        "label": "would explain",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "If it was a suit, where is it?",
+    "How fast was the camera running?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Patterson–Gimlin film",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Patterson%E2%80%93Gimlin_film"
+    },
+    {
+      "id": "reel",
+      "title": "The complete reel, 1967",
+      "publisher": "Wikimedia Commons",
+      "year": "1967",
+      "url": "https://commons.wikimedia.org/wiki/File:Patterson_Gimlin_film.webm"
+    },
+    {
+      "id": "newsweek",
+      "title": "New Bigfoot footage suggests famous sighting was a hoax",
+      "publisher": "Newsweek",
+      "year": "2026",
+      "url": "https://newsweek.com/entertainment/new-bigfoot-footage-suggests-famous-sighting-was-a-hoax-12586710"
+    },
+    {
+      "id": "wikimirror",
+      "title": "Bob Gimlin",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://www.wikipedia.com/wiki/Bob_Gimlin"
+    },
+    {
+      "id": "opb",
+      "title": "The Patterson-Gimlin film, 50 years later",
+      "publisher": "Oregon Public Broadcasting",
+      "year": "2017",
+      "url": "https://opb.org/news/article/bigfoot-patterson-gimlin-sasquatch"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Patterson Gimlin Bigfoot.jpg",
+      "caption": "Frame 352, the most famous picture of Bigfoot",
+      "alt": "A dark, hairy figure walking upright past fallen logs, turning its head towards the camera, with autumn trees behind"
+    }
+  ],
+  "footage": [
+    {
+      "commons": "File:Patterson Gimlin film.webm",
+      "title": "The complete reel",
+      "by": "Roger Patterson and Bob Gimlin",
+      "note": "The whole reel, 3 and a half minutes. Public domain."
+    }
+  ],
+  "related": [
+    "yeti",
+    "loch-ness"
+  ]
+}

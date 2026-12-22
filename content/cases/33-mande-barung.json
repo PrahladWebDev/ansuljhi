@@ -1,0 +1,358 @@
+{
+  "slug": "mande-barung",
+  "title": "Mande Barung, the forest man of Meghalaya",
+  "titleHi": "मांडे बारुंग, मेघालय का जंगली आदमी",
+  "category": "paranormal",
+  "status": "disputed",
+  "statusNote": "Villagers keep reporting it. The one hair sample tested came from a goat-like animal.",
+  "tags": [
+    "creature",
+    "meghalaya",
+    "folklore"
+  ],
+  "place": "Garo Hills",
+  "state": "Meghalaya",
+  "country": "India",
+  "map": {
+    "lat": 25.48,
+    "lng": 90.33
+  },
+  "year": 2003,
+  "yearLabel": "Reports up to today",
+  "art": "threads",
+  "question": "Is a giant ape living in the forests of the Garo Hills?",
+  "summary": "In the Garo Hills people speak of the mande barung, the forest man: tall, dark, hairy and shy. In 2003 a forester said he had seen it three days running. Hairs from the place went to a laboratory.",
+  "sections": [
+    {
+      "heading": "What people describe",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "Villagers speak of a large creature like an ape, covered in thick hair, that walks upright.",
+          "sources": [
+            "neuro",
+            "mongabay7"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Members of a local group said it eats wild berries, bananas, bark and roots, and builds nests of leaves.",
+          "sources": [
+            "mongabay7"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "The group said it had photographed footprints 13 to 15 inches long.",
+          "sources": [
+            "twocircles"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A forest officer has said the creature is deeply rooted in local belief.",
+          "sources": [
+            "neuro"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The hair",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "In 2003 a forester said he saw the creature on three days in a row.",
+          "sources": [
+            "mongabay8"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Dipu Marak, of the Achik Tourism Society, followed his trail and collected hairs.",
+          "sources": [
+            "mongabay8"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "DNA tests in 2008 showed that they came from a Himalayan goral, a hoofed animal like a goat.",
+          "sources": [
+            "mongabay8"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Nobody had expected goral in that area, so the hair did prove something new.",
+          "sources": [
+            "mongabay8"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where it stands",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "Marak said the result was a disappointment, but that there were too many sightings to give up.",
+          "sources": [
+            "mongabay8"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Sceptics say that a strong local legend shapes what people think they see in thick forest.",
+          "sources": [
+            "neuro"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Some websites give its exact weight and height. Nobody has ever measured one.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2003",
+      "text": "A forester reports three sightings.",
+      "sources": [
+        "mongabay8"
+      ]
+    },
+    {
+      "date": "June 2007",
+      "text": "A local group announces footprints and hair.",
+      "sources": [
+        "twocircles",
+        "mongabay7"
+      ]
+    },
+    {
+      "date": "October 2008",
+      "text": "The hair is identified as goral.",
+      "sources": [
+        "mongabay8"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "animal",
+      "name": "Known animals",
+      "summary": "Bears and gorals, half seen in thick forest.",
+      "for": [
+        "The only tested hair was from a goral.",
+        "Bears and gorals live in Meghalaya, and a bear can stand upright."
+      ],
+      "against": [
+        "Witnesses say it is much bigger than any animal they know."
+      ]
+    },
+    {
+      "id": "ape",
+      "name": "An unknown ape",
+      "summary": "A large ape survives in the Garo Hills.",
+      "for": [
+        "Reports come from many villages.",
+        "The forest is thick and hard to search."
+      ],
+      "against": [
+        "No body, bone or clear picture exists.",
+        "The hair evidence failed."
+      ]
+    },
+    {
+      "id": "legend",
+      "name": "A living legend",
+      "summary": "The forest man is a figure of Garo stories that people still meet.",
+      "for": [
+        "The stories are widely shared.",
+        "People notice what they expect to see."
+      ],
+      "against": [
+        "Some witnesses are sure of what they saw."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "creature",
+        "kind": "event",
+        "label": "The forest man",
+        "note": "Tall, dark and hairy, in every description.",
+        "sources": [
+          "neuro"
+        ]
+      },
+      {
+        "id": "hills",
+        "kind": "place",
+        "label": "The Garo Hills",
+        "note": "Thick forest in western Meghalaya.",
+        "sources": [
+          "twocircles"
+        ],
+        "image": "File:Path Mist Daribokgre Nokrek West Garo Oct24 A7CR 03594.jpg"
+      },
+      {
+        "id": "forester",
+        "kind": "person",
+        "label": "The forester",
+        "note": "Reported it on three days in 2003.",
+        "sources": [
+          "mongabay8"
+        ]
+      },
+      {
+        "id": "hair",
+        "kind": "object",
+        "label": "The hairs",
+        "note": "Found along the forester's trail.",
+        "sources": [
+          "mongabay8"
+        ]
+      },
+      {
+        "id": "test",
+        "kind": "document",
+        "label": "The DNA test",
+        "note": "October 2008. The animal was a goral.",
+        "sources": [
+          "mongabay8"
+        ]
+      },
+      {
+        "id": "prints",
+        "kind": "object",
+        "label": "The footprints",
+        "note": "Said to be 13 to 15 inches long.",
+        "sources": [
+          "twocircles"
+        ]
+      },
+      {
+        "id": "group",
+        "kind": "person",
+        "label": "Achik Tourism Society",
+        "note": "The local group that collected the evidence.",
+        "sources": [
+          "twocircles"
+        ]
+      },
+      {
+        "id": "animal",
+        "kind": "theory",
+        "label": "Known animals",
+        "note": "What the one test supports.",
+        "sources": []
+      },
+      {
+        "id": "legend",
+        "kind": "theory",
+        "label": "A living legend",
+        "note": "An old story still being told.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "creature",
+        "to": "hills",
+        "label": "is said to live in",
+        "type": "witness"
+      },
+      {
+        "from": "forester",
+        "to": "creature",
+        "label": "reported",
+        "type": "witness"
+      },
+      {
+        "from": "group",
+        "to": "hair",
+        "label": "collected",
+        "type": "fact"
+      },
+      {
+        "from": "group",
+        "to": "prints",
+        "label": "photographed",
+        "type": "fact"
+      },
+      {
+        "from": "test",
+        "to": "hair",
+        "label": "identified",
+        "type": "fact"
+      },
+      {
+        "from": "test",
+        "to": "animal",
+        "label": "supports",
+        "type": "theory"
+      },
+      {
+        "from": "prints",
+        "to": "creature",
+        "label": "are said to belong to",
+        "type": "witness"
+      },
+      {
+        "from": "legend",
+        "to": "creature",
+        "label": "might explain",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "What made the large footprints?",
+    "How far into the Garo Hills do goral live?"
+  ],
+  "sources": [
+    {
+      "id": "mongabay8",
+      "title": "Yeti proof actually belongs to cliff-dwelling goral",
+      "publisher": "Mongabay",
+      "year": "2008",
+      "url": "https://news.mongabay.com/2008/10/yeti-proof-actually-belongs-to-cliff-dwelling-goral/"
+    },
+    {
+      "id": "mongabay7",
+      "title": "Scientists to investigate Bigfoot sighting in India",
+      "publisher": "Mongabay",
+      "year": "2007",
+      "url": "https://news.mongabay.com/2007/06/scientists-to-investigate-bigfoot-sighting-in-india"
+    },
+    {
+      "id": "twocircles",
+      "title": "Report on the search in the Garo Hills",
+      "publisher": "TwoCircles.net",
+      "year": "2007",
+      "url": "https://twocircles.net/?p=4735"
+    },
+    {
+      "id": "neuro",
+      "title": "Mande Barung Bunk",
+      "publisher": "NeuroLogica Blog",
+      "year": "2008",
+      "url": "https://theness.com/neurologicablog/?p=397"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Path Mist Daribokgre Nokrek West Garo Oct24 A7CR 03594.jpg",
+      "caption": "A forest path near Nokrek in the Garo Hills",
+      "alt": "Misty track between tall trees and hanging branches, with fallen leaves on the ground"
+    }
+  ],
+  "related": [
+    "yeti",
+    "jatinga-birds"
+  ]
+}

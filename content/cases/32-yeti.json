@@ -1,0 +1,402 @@
+{
+  "slug": "yeti",
+  "title": "The Yeti",
+  "titleHi": "येति",
+  "category": "paranormal",
+  "status": "explained",
+  "statusNote": "Every tested sample that gave a clear answer came from a known animal, mostly bears.",
+  "tags": [
+    "creature",
+    "himalaya",
+    "dna"
+  ],
+  "place": "Khumjung and the Everest region",
+  "state": "Koshi Province",
+  "country": "Nepal",
+  "map": {
+    "lat": 27.82,
+    "lng": 86.72
+  },
+  "year": 1951,
+  "yearLabel": "Famous since 1921",
+  "art": "peak",
+  "question": "What leaves giant footprints in the Himalayan snow?",
+  "summary": "Sherpa stories of a wild man of the snows are centuries old. A photograph from 1951 made him famous. Monasteries kept his scalp and his hand. Then scientists tested the remains.",
+  "sections": [
+    {
+      "heading": "The legend",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "In a Sherpa story, friendly yetis looked after a holy man in his cave near Pangboche. He kept the scalp and hand of one that died.",
+          "sources": [
+            "wtkr"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The name Abominable Snowman comes from 1921, the year of a British expedition to Everest.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "In 1925 N. A. Tombazi said he saw a figure like a human near the Zemu Glacier in Sikkim, and then its prints.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 1951 the climber Eric Shipton photographed a large, sharp footprint on the Menlung Glacier.",
+          "sources": [
+            "ngtaylor"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The tests",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Edmund Hillary had a famous scalp examined in 1960. It was probably made from the skin of an animal like a serow, a kind of mountain goat.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2017 a team led by Charlotte Lindqvist tested nine yeti samples. Eight were from bears and one was from a dog.",
+          "sources": [
+            "yahoo",
+            "buffalo"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The bears were Asian black, Himalayan brown and Tibetan brown bears.",
+          "sources": [
+            "yahoo"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "An earlier study had linked two samples to an ancient polar bear. Later work didn't support that.",
+          "sources": [
+            "cbc"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Still walking",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "Daniel Taylor, who spent years on the question, thinks a black bear made the 1951 print. Its thumb-like toe fits the photograph.",
+          "sources": [
+            "atlas"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In April 2019 an Indian Army expedition claimed to have found yeti footprints near Makalu.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Some people hope for a surviving ape-man. No bone, body or DNA has been found that points to one.",
+          "sources": [
+            "buffalo"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1921",
+      "text": "The name Abominable Snowman is born.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1951",
+      "text": "Shipton photographs the footprint.",
+      "sources": [
+        "ngtaylor"
+      ]
+    },
+    {
+      "date": "1960",
+      "text": "Hillary has a scalp tested.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "November 2017",
+      "text": "DNA shows bears and a dog.",
+      "sources": [
+        "buffalo"
+      ]
+    },
+    {
+      "date": "April 2019",
+      "text": "The Indian Army reports footprints.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "bear",
+      "name": "Himalayan bears",
+      "summary": "People met rare bears, and saw prints that had melted and grown.",
+      "for": [
+        "DNA from the relics is mostly bear.",
+        "A bear can walk upright for a short time.",
+        "A bear's prints can overlap and look like one large foot."
+      ],
+      "against": [
+        "Many local people know bears well and say the yeti is different."
+      ]
+    },
+    {
+      "id": "ape",
+      "name": "An unknown ape",
+      "summary": "A large ape lives in remote valleys and avoids people.",
+      "for": [
+        "Reports come from many places over a long time."
+      ],
+      "against": [
+        "No remains have ever been found.",
+        "All the tested relics came from known animals."
+      ]
+    },
+    {
+      "id": "story",
+      "name": "A being of belief",
+      "summary": "The yeti belongs to Sherpa religion and stories, not to zoology.",
+      "for": [
+        "The stories are much older than the expeditions.",
+        "Relics were kept as holy objects."
+      ],
+      "against": [
+        "It doesn't explain every footprint."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "print",
+        "kind": "document",
+        "label": "The 1951 footprint",
+        "note": "Photographed by Eric Shipton on the Menlung Glacier.",
+        "sources": [
+          "ngtaylor"
+        ]
+      },
+      {
+        "id": "shipton",
+        "kind": "person",
+        "label": "Eric Shipton",
+        "note": "A respected Everest explorer.",
+        "sources": [
+          "ngtaylor"
+        ]
+      },
+      {
+        "id": "scalp",
+        "kind": "object",
+        "label": "The Khumjung scalp",
+        "note": "Kept in a glass box in a monastery.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Purported Yeti scalp at Khumjung monastery 1998.jpg"
+      },
+      {
+        "id": "hillary",
+        "kind": "person",
+        "label": "Edmund Hillary",
+        "note": "Had the scalp tested in 1960.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "samples",
+        "kind": "object",
+        "label": "The nine samples",
+        "note": "Hair, bone, skin, tooth and dung.",
+        "sources": [
+          "ngdna"
+        ]
+      },
+      {
+        "id": "dna",
+        "kind": "document",
+        "label": "The 2017 DNA study",
+        "note": "Eight bears and a dog.",
+        "sources": [
+          "buffalo",
+          "yahoo"
+        ]
+      },
+      {
+        "id": "army",
+        "kind": "event",
+        "label": "The Army's footprints",
+        "note": "Reported in 2019, near Makalu.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "bear",
+        "kind": "theory",
+        "label": "Himalayan bears",
+        "note": "The explanation the evidence supports.",
+        "sources": []
+      },
+      {
+        "id": "ape",
+        "kind": "theory",
+        "label": "An unknown ape",
+        "note": "Never supported by remains.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "shipton",
+        "to": "print",
+        "label": "photographed",
+        "type": "fact"
+      },
+      {
+        "from": "hillary",
+        "to": "scalp",
+        "label": "sent for testing",
+        "type": "fact"
+      },
+      {
+        "from": "dna",
+        "to": "samples",
+        "label": "tested",
+        "type": "fact"
+      },
+      {
+        "from": "dna",
+        "to": "bear",
+        "label": "supports",
+        "type": "theory"
+      },
+      {
+        "from": "print",
+        "to": "bear",
+        "label": "may come from",
+        "type": "theory"
+      },
+      {
+        "from": "print",
+        "to": "ape",
+        "label": "made people believe in",
+        "type": "theory"
+      },
+      {
+        "from": "scalp",
+        "to": "ape",
+        "label": "was once used as proof of",
+        "type": "witness"
+      },
+      {
+        "from": "army",
+        "to": "print",
+        "label": "brought back memories of",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Which animal made the 1951 print?",
+    "How many rare bears are left to be mistaken for yetis?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Yeti",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Yeti"
+    },
+    {
+      "id": "buffalo",
+      "title": "Study ties DNA samples from purported Yetis to Asian bears",
+      "publisher": "University at Buffalo",
+      "year": "2017",
+      "url": "https://www.buffalo.edu/news/releases/2017/11/037.html"
+    },
+    {
+      "id": "yahoo",
+      "title": "Meet Yeti, the so-called abominable snowman that science yet again says is just a bear",
+      "publisher": "Yahoo News",
+      "year": "2017",
+      "url": "https://ca.news.yahoo.com/meet-yeti-called-abominable-snowman-000108675.html"
+    },
+    {
+      "id": "ngdna",
+      "title": "Yeti legends are based on these real animals, DNA shows",
+      "publisher": "National Geographic",
+      "year": "2017",
+      "url": "https://www.nationalgeographic.com/science/article/yeti-legends-real-animals-dna-bears-himalaya-science"
+    },
+    {
+      "id": "ngtaylor",
+      "title": "Interview with Daniel Taylor on the yeti",
+      "publisher": "National Geographic",
+      "year": "2017",
+      "url": "https://www.nationalgeographic.com/animals/article/yeti-abominable-snowman-bear-daniel-taylor"
+    },
+    {
+      "id": "cbc",
+      "title": "Yeti DNA tested",
+      "publisher": "CBC News",
+      "year": "2017",
+      "url": "https://amp.cbc.ca/news/science/yeti-dna-tested-1.4417918"
+    },
+    {
+      "id": "atlas",
+      "title": "DNA says yeti evidence comes from bears",
+      "publisher": "Atlas Obscura",
+      "year": "2017",
+      "url": "https://www.atlasobscura.com/articles/9979"
+    },
+    {
+      "id": "wtkr",
+      "title": "Science solves the mystery of the elusive yeti",
+      "publisher": "WTKR",
+      "year": "2017",
+      "url": "https://www.wtkr.com/2017/11/29/science-solves-the-mystery-of-the-elusive-yeti"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Purported Yeti scalp at Khumjung monastery 1998.jpg",
+      "caption": "The scalp at Khumjung monastery in 1998",
+      "alt": "A cone of dark reddish hair in a glass and wood box, inside a green metal cupboard marked Donation Box"
+    }
+  ],
+  "related": [
+    "mande-barung",
+    "bigfoot-film"
+  ]
+}

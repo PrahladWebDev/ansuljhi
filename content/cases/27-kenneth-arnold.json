@@ -1,0 +1,370 @@
+{
+  "slug": "kenneth-arnold",
+  "title": "Nine objects over Mount Rainier",
+  "titleHi": "माउंट रेनियर के ऊपर नौ चीज़ें",
+  "category": "sky",
+  "status": "open",
+  "statusNote": "Nobody has settled what he saw.",
+  "tags": [
+    "ufo",
+    "flying saucer",
+    "pilot"
+  ],
+  "place": "Near Mount Rainier",
+  "state": "Washington",
+  "country": "United States",
+  "map": {
+    "lat": 46.85,
+    "lng": -121.76
+  },
+  "year": 1947,
+  "yearLabel": "24 June 1947",
+  "art": "peak",
+  "question": "What did a pilot see on the afternoon that gave us the flying saucer?",
+  "summary": "Kenneth Arnold was flying his small plane past Mount Rainier when he saw nine shiny objects moving at a speed no aircraft could reach. Within days the newspapers had a new phrase: flying saucer.",
+  "sections": [
+    {
+      "heading": "The sighting",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "On 24 June 1947 Arnold was flying from Chehalis to Yakima. He had turned aside to look for a lost military transport plane.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "A few minutes before 3 p.m. he saw nine objects in a long chain, 20 to 25 miles away. They flashed in the sun.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "He timed them between two mountains at 1 minute 42 seconds. That gave a speed of over 1,600 miles an hour. He played it down to 1,200.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He strongly denied that he had first called them flying saucers.",
+          "sources": [
+            "nasm"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where the name came from",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "Arnold later said he was describing how they moved, like a saucer skipped over water, and not their shape.",
+          "sources": [
+            "wiki",
+            "history"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "His own drawing for the Army shows a flat object with a rounded front.",
+          "sources": [
+            "drawing"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Newspapers began printing flying saucer and flying disk on 26 and 27 June.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Sightings were reported across the United States over the next few weeks.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Was he alone?",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "A fire lookout in another place reported flashes over Mount Rainier at 3 p.m. the same day.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The Army Air Force told the public it was a mirage. A later internal study took the reports more seriously and led to Project Sign.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Many books call this the first proof of visitors from space. Arnold's report describes objects in the sky and nothing more.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "24 June 1947",
+      "text": "Arnold sees nine objects.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "26 June 1947",
+      "text": "The phrase flying saucer starts to appear in the press.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "4 July 1947",
+      "text": "An airline crew reports disc-like objects over Idaho.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "September 1947",
+      "text": "An Air Force general says the reports describe something real.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "mirage",
+      "name": "A mirage of the mountain tops",
+      "summary": "Layers of warm and cold air made distant snowy peaks seem to float.",
+      "for": [
+        "It was the public verdict of the Army Air Force.",
+        "The day was clear and calm, with snow on the peaks."
+      ],
+      "against": [
+        "Arnold said they moved past the mountains, and he timed them."
+      ]
+    },
+    {
+      "id": "birds",
+      "name": "Pelicans",
+      "summary": "A line of large white birds caught the sun, much closer than he thought.",
+      "for": [
+        "American white pelicans are big, pale and fly in lines.",
+        "If they were close, the great speed disappears."
+      ],
+      "against": [
+        "Arnold was used to flying in the area."
+      ]
+    },
+    {
+      "id": "craft",
+      "name": "Secret aircraft",
+      "summary": "The military was testing something it did not admit to.",
+      "for": [
+        "Some officers suggested jets at the time."
+      ],
+      "against": [
+        "No aircraft of 1947 is known to have flown that fast."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "arnold",
+        "kind": "person",
+        "label": "Kenneth Arnold",
+        "note": "A businessman and pilot. He spent years trying to explain what he saw.",
+        "sources": [
+          "nasm"
+        ]
+      },
+      {
+        "id": "nine",
+        "kind": "event",
+        "label": "The nine objects",
+        "note": "Seen shortly before 3 p.m. in a long chain.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "rainier",
+        "kind": "place",
+        "label": "Mount Rainier",
+        "note": "The snowy volcano they passed.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "drawing",
+        "kind": "document",
+        "label": "Arnold's drawing",
+        "note": "Made for the Army Air Force. Top view and side view.",
+        "sources": [
+          "drawing"
+        ],
+        "image": "File:Arnold AAF document.jpg"
+      },
+      {
+        "id": "clock",
+        "kind": "document",
+        "label": "1 minute 42 seconds",
+        "note": "The time he measured between two mountains.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "press",
+        "kind": "document",
+        "label": "The newspapers",
+        "note": "Turned his words into flying saucer.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "lookout",
+        "kind": "person",
+        "label": "The fire lookout",
+        "note": "Reported flashes at the same time from another place.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "mirage",
+        "kind": "theory",
+        "label": "A mirage",
+        "note": "The Army's public answer.",
+        "sources": []
+      },
+      {
+        "id": "birds",
+        "kind": "theory",
+        "label": "Pelicans",
+        "note": "A later suggestion.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "arnold",
+        "to": "nine",
+        "label": "reported",
+        "type": "witness"
+      },
+      {
+        "from": "nine",
+        "to": "rainier",
+        "label": "were seen near",
+        "type": "fact"
+      },
+      {
+        "from": "arnold",
+        "to": "drawing",
+        "label": "made",
+        "type": "fact"
+      },
+      {
+        "from": "arnold",
+        "to": "clock",
+        "label": "measured",
+        "type": "fact"
+      },
+      {
+        "from": "clock",
+        "to": "nine",
+        "label": "gives the speed of the",
+        "type": "witness"
+      },
+      {
+        "from": "press",
+        "to": "arnold",
+        "label": "reported the words of",
+        "type": "fact"
+      },
+      {
+        "from": "lookout",
+        "to": "nine",
+        "label": "may also have seen",
+        "type": "witness"
+      },
+      {
+        "from": "mirage",
+        "to": "nine",
+        "label": "might explain",
+        "type": "theory"
+      },
+      {
+        "from": "birds",
+        "to": "nine",
+        "label": "might explain",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "How far away were they really?",
+    "Did the fire lookout see the same thing?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Kenneth Arnold UFO sighting",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Kenneth_Arnold_UFO_sighting"
+    },
+    {
+      "id": "nasm",
+      "title": "1947: Year of the Flying Saucer",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "year": "2022",
+      "url": "https://airandspace.si.edu/stories/editorial/1947-year-flying-saucer"
+    },
+    {
+      "id": "drawing",
+      "title": "Kenneth Arnold's report to the Army Air Force, last page",
+      "publisher": "Wikimedia Commons",
+      "year": "1947",
+      "url": "https://commons.wikimedia.org/wiki/File:Arnold_AAF_document.jpg"
+    },
+    {
+      "id": "history",
+      "title": "Kenneth Arnold",
+      "publisher": "History.com",
+      "year": "2025",
+      "url": "https://www.history.com/articles/kenneth-arnold"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Arnold AAF document.jpg",
+      "caption": "The last page of Arnold's report, with his drawing of one of the objects",
+      "alt": "Old typed page with a signature and an ink sketch of a rounded shape, with notes on its thickness and direction"
+    }
+  ],
+  "related": [
+    "roswell",
+    "navy-tic-tac"
+  ]
+}

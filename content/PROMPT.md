@@ -19,7 +19,9 @@ Give this to Claude (chat or the CLI on the VPS) with a topic:
 7. No recent crimes, no private people as suspects, nothing about living private individuals.
 8. Pictures: only exact file names from Wikimedia Commons with a CC BY, CC BY-SA, CC0 or public domain licence. If none fits, leave `images` as `[]`. The page then shows the desk without a photo.
 
-9. Add an evidence `board` with 6 to 9 pins: the people, places, documents, objects and events that matter, plus one or two theories. Tie each pin to at least one other. A link label must read as a sentence: "John White" + "carved a map of" + "the coast". Use link type `fact` only if a source records that connection, `witness` if someone claimed it, `theory` if it is only suggested. Don't pin a living private person.
+9. Footage: if real film or sound of the event exists, add it to `footage`. Use a free copy on Wikimedia Commons (`commons`: "File:Name.webm") or a YouTube video posted by its maker, a broadcaster or an archive (`youtube`: the 11-character id). Watch it first. No re-creations, fan edits or AI video. Leave `footage` as `[]` if there is none.
+
+10. Add an evidence `board` with 6 to 9 pins: the people, places, documents, objects and events that matter, plus one or two theories. Tie each pin to at least one other. A link label must read as a sentence: "John White" + "carved a map of" + "the coast". Use link type `fact` only if a source records that connection, `witness` if someone claimed it, `theory` if it is only suggested. Don't pin a living private person.
 
 ## Allowed values
 

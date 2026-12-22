@@ -1,0 +1,397 @@
+{
+  "slug": "tehran-ufo",
+  "title": "The jets that lost power over Tehran",
+  "titleHi": "तेहरान के ऊपर बेबस जेट",
+  "category": "sky",
+  "status": "disputed",
+  "statusNote": "The chase is well recorded. The cause of the failures is argued.",
+  "tags": [
+    "ufo",
+    "military",
+    "radar"
+  ],
+  "place": "Tehran",
+  "state": "Tehran Province",
+  "country": "Iran",
+  "map": {
+    "lat": 35.7,
+    "lng": 51.42
+  },
+  "year": 1976,
+  "yearLabel": "19 September 1976",
+  "art": "rings",
+  "question": "Why did two fighter jets lose their instruments near a light in the sky?",
+  "summary": "People in Tehran phoned the airport about a bright light. The air force sent up two Phantom jets. Both crews reported that their equipment failed as they came close.",
+  "sections": [
+    {
+      "heading": "The first jet",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "At about 12.30 a.m. on 19 September 1976, four people called the airport about a bright object in the sky.",
+          "sources": [
+            "nsa"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "An F-4 Phantom took off at 1.30 a.m. The crew could see the object from 70 miles away.",
+          "sources": [
+            "nsa"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "At about 25 nautical miles the jet lost its instruments and radio. When the pilot turned away, they came back.",
+          "sources": [
+            "nsa",
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The second jet",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "A second Phantom followed about ten minutes later, flown by Parviz Jafari.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Jafari reported a lock on his radar at 27 nautical miles.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "He said a smaller object came out of the first and flew at him. When he tried to fire a missile, his weapons panel and radio went dead.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Later he saw a bright object come down gently and seem to land.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The search and the report",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The next day a helicopter took the crew to the spot. They found nothing.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A report went to the US military, and it has since been made public.",
+          "sources": [
+            "nsa",
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "The journalist Philip Klass thought the crews first saw Jupiter. He was told that only one jet really had faults, and that it had a history of them.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Brian Dunning pointed out that several meteor showers were active at that time.",
+          "sources": [
+            "wiki",
+            "skeptoid"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Some television shows treat it as an attack by a hostile craft. The report doesn't say that.",
+          "sources": [
+            "wiki",
+            "nsa"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "19 September 1976, 12.30 a.m.",
+      "text": "Calls reach the airport.",
+      "sources": [
+        "nsa"
+      ]
+    },
+    {
+      "date": "1.30 a.m.",
+      "text": "The first jet takes off.",
+      "sources": [
+        "nsa"
+      ]
+    },
+    {
+      "date": "About 1.40 a.m.",
+      "text": "The second jet follows.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "20 September 1976",
+      "text": "A search on the ground finds nothing.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "Jafari tells his story at a press conference in Washington.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "unknown",
+      "name": "An unknown craft",
+      "summary": "Something real was there, and it affected the jets.",
+      "for": [
+        "It was seen from the ground and from the air.",
+        "Crews reported radar contact and failures at close range."
+      ],
+      "against": [
+        "Nothing was found on the ground.",
+        "The radar may have been in a mode that gives a false lock."
+      ]
+    },
+    {
+      "id": "planet",
+      "name": "Jupiter, meteors and faulty wiring",
+      "summary": "Tired crews chased a planet, saw meteors, and had an unreliable jet.",
+      "for": [
+        "Jupiter was up in the sky that night.",
+        "The jet was said to have a record of electrical faults."
+      ],
+      "against": [
+        "Crews described movement and coloured lights.",
+        "It needs several coincidences on one night."
+      ]
+    },
+    {
+      "id": "test",
+      "name": "A secret aircraft",
+      "summary": "Another country was testing something over Iran.",
+      "for": [
+        "Iran lay next to the Soviet Union in the Cold War."
+      ],
+      "against": [
+        "We found no document that supports it."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "light",
+        "kind": "event",
+        "label": "The light over Tehran",
+        "note": "Reported by phone at about half past midnight.",
+        "sources": [
+          "nsa"
+        ]
+      },
+      {
+        "id": "tehran",
+        "kind": "place",
+        "label": "Tehran",
+        "note": "The calls came from the north of the city.",
+        "sources": [
+          "nsa"
+        ]
+      },
+      {
+        "id": "first",
+        "kind": "object",
+        "label": "The first Phantom",
+        "note": "Lost instruments and radio, then got them back.",
+        "sources": [
+          "nsa"
+        ],
+        "image": "File:Iranian F-4E Phantom II armed with AGM-65 Maverick.jpg"
+      },
+      {
+        "id": "second",
+        "kind": "object",
+        "label": "The second Phantom",
+        "note": "Lost its weapons panel when the pilot tried to fire.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "jafari",
+        "kind": "person",
+        "label": "Parviz Jafari",
+        "note": "Flew the second jet. Later a general.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "report",
+        "kind": "document",
+        "label": "The US report",
+        "note": "Sent to Washington and later released.",
+        "sources": [
+          "nsa"
+        ]
+      },
+      {
+        "id": "search",
+        "kind": "event",
+        "label": "The ground search",
+        "note": "A helicopter found nothing.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "klass",
+        "kind": "person",
+        "label": "Philip Klass",
+        "note": "A journalist who looked for ordinary causes.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "planet",
+        "kind": "theory",
+        "label": "Jupiter and bad wiring",
+        "note": "The sceptics' answer.",
+        "sources": []
+      },
+      {
+        "id": "unknown",
+        "kind": "theory",
+        "label": "An unknown craft",
+        "note": "What the pilot believes.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "light",
+        "to": "tehran",
+        "label": "was seen over",
+        "type": "fact"
+      },
+      {
+        "from": "first",
+        "to": "light",
+        "label": "was sent to find",
+        "type": "fact"
+      },
+      {
+        "from": "second",
+        "to": "light",
+        "label": "chased",
+        "type": "fact"
+      },
+      {
+        "from": "jafari",
+        "to": "second",
+        "label": "flew",
+        "type": "fact"
+      },
+      {
+        "from": "report",
+        "to": "light",
+        "label": "describes",
+        "type": "fact"
+      },
+      {
+        "from": "search",
+        "to": "light",
+        "label": "found no trace of",
+        "type": "fact"
+      },
+      {
+        "from": "klass",
+        "to": "planet",
+        "label": "argued for",
+        "type": "theory"
+      },
+      {
+        "from": "planet",
+        "to": "light",
+        "label": "might explain",
+        "type": "theory"
+      },
+      {
+        "from": "unknown",
+        "to": "light",
+        "label": "might explain",
+        "type": "theory"
+      },
+      {
+        "from": "jafari",
+        "to": "unknown",
+        "label": "argues for",
+        "type": "witness"
+      }
+    ]
+  },
+  "unanswered": [
+    "Did one jet fail, or both?",
+    "What was in the radar lock?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "1976 Tehran UFO incident",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/1976_Tehran_UFO_incident"
+    },
+    {
+      "id": "nsa",
+      "title": "Report on the sighting of a UFO in Iran on 19 September 1976",
+      "publisher": "National Security Agency, declassified documents",
+      "year": "1976",
+      "url": "https://www.nsa.gov/news-features/declassified-documents/ufo/assets/files/us_gov_iran_case.pdf"
+    },
+    {
+      "id": "skeptoid",
+      "title": "The Tehran 1976 UFO",
+      "publisher": "Skeptoid",
+      "year": "2012",
+      "url": "https://skeptoid.com/episodes/315"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Iranian F-4E Phantom II armed with AGM-65 Maverick.jpg",
+      "caption": "An Iranian F-4 Phantom, the type of jet that was sent up",
+      "alt": "Fighter jet in brown and green camouflage on a runway under a clear sky"
+    }
+  ],
+  "related": [
+    "navy-tic-tac",
+    "rendlesham-forest"
+  ]
+}

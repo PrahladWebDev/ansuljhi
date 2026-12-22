@@ -1,0 +1,384 @@
+{
+  "slug": "chupacabra",
+  "title": "The chupacabra",
+  "titleHi": "चुपाकाबरा",
+  "category": "paranormal",
+  "status": "explained",
+  "statusNote": "The first description matches a film monster. The bodies found later were sick coyotes.",
+  "tags": [
+    "creature",
+    "legend",
+    "animals"
+  ],
+  "place": "Canóvanas",
+  "state": "Puerto Rico",
+  "country": "Puerto Rico",
+  "map": {
+    "lat": 18.38,
+    "lng": -65.9
+  },
+  "year": 1995,
+  "yearLabel": "Since 1995",
+  "art": "threads",
+  "question": "What was killing the goats of Puerto Rico?",
+  "summary": "In 1995 farmers in Puerto Rico found dead animals and said that their blood had been sucked out. Within a few years the goat-sucker had been seen in several countries. A five-year investigation traced where its face came from.",
+  "sections": [
+    {
+      "heading": "How it began",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In March 1995 eight sheep were found dead in Puerto Rico. It is the first attack linked to the creature.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "In August a woman in Canóvanas described a creature on two legs with spines on its back.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The name means goat-sucker. A comedian is said to have made it up on the radio.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Puerto Rico had more than 200 reports that year.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The investigation",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Benjamin Radford spent five years on the story and published a book in 2011.",
+          "sources": [
+            "wiki",
+            "livescience"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He found that the witness's creature looked very like the monster in Species, a science-fiction film from 1995. She had seen the film before her report.",
+          "sources": [
+            "livescience",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The blood-sucking was never confirmed. One vet looked at about 300 of the animals and found that none had been drained.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The Texas version",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "From 2004, people in Texas found bald, dog-like bodies and called them chupacabras.",
+          "sources": [
+            "wiki",
+            "csm"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Tests showed that they were coyotes or related animals. Many had mange, a disease caused by mites that makes the hair fall out.",
+          "sources": [
+            "ng",
+            "mcgill"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Sick animals can't catch wild prey, so they turn to goats and chickens.",
+          "sources": [
+            "ng"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Some posts still call it an escaped experiment or an alien. No evidence has been offered for either.",
+          "sources": [
+            "csm"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1975",
+      "text": "Animal deaths at Moca are blamed on a vampire.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "March 1995",
+      "text": "Eight dead sheep are found.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "August 1995",
+      "text": "The first full description.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "July 2004",
+      "text": "A Texas rancher shoots a strange animal. It is a coyote with mange.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "Radford publishes his findings.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "mix",
+      "name": "Dogs, coyotes and a film",
+      "summary": "Ordinary predators killed the animals, and a film monster gave the killer a face.",
+      "for": [
+        "The description matches a film the witness had seen.",
+        "Tested bodies were coyotes and their relatives.",
+        "None of the examined animals had been drained."
+      ],
+      "against": [
+        "Not every dead animal was examined."
+      ]
+    },
+    {
+      "id": "animal",
+      "name": "An unknown animal",
+      "summary": "A new predator that drinks blood.",
+      "for": [
+        "Reports came from many countries."
+      ],
+      "against": [
+        "The descriptions don't agree: two legs in Puerto Rico, four in Texas.",
+        "No unknown DNA has been confirmed."
+      ]
+    },
+    {
+      "id": "lab",
+      "name": "An escaped experiment",
+      "summary": "A secret laboratory lost control of something.",
+      "for": [
+        "It was a popular rumour."
+      ],
+      "against": [
+        "Nothing supports it."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "deaths",
+        "kind": "event",
+        "label": "The dead animals",
+        "note": "Eight sheep in March 1995, then many more.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "sight",
+        "kind": "event",
+        "label": "The first description",
+        "note": "Canóvanas, August 1995. Spines on its back.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "film",
+        "kind": "document",
+        "label": "Species",
+        "note": "The 1995 film with a very similar monster.",
+        "sources": [
+          "livescience",
+          "wiki"
+        ]
+      },
+      {
+        "id": "radford",
+        "kind": "person",
+        "label": "Benjamin Radford",
+        "note": "Investigated for five years.",
+        "sources": [
+          "livescience"
+        ]
+      },
+      {
+        "id": "vet",
+        "kind": "document",
+        "label": "The vet's findings",
+        "note": "About 300 animals. None drained of blood.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "coyote",
+        "kind": "object",
+        "label": "A coyote with mange",
+        "note": "The answer to the Texas bodies.",
+        "sources": [
+          "ng",
+          "mcgill"
+        ],
+        "image": "File:Coyote with Severe Mange Sitting in Sun (28746593928).jpg"
+      },
+      {
+        "id": "texas",
+        "kind": "event",
+        "label": "The Texas bodies",
+        "note": "Bald and dog-like, from 2004.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "mix",
+        "kind": "theory",
+        "label": "Predators and a film",
+        "note": "The explanation the evidence supports.",
+        "sources": []
+      },
+      {
+        "id": "animal",
+        "kind": "theory",
+        "label": "An unknown animal",
+        "note": "Never confirmed.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "radford",
+        "to": "film",
+        "label": "found the link to",
+        "type": "fact"
+      },
+      {
+        "from": "film",
+        "to": "sight",
+        "label": "seems to have shaped",
+        "type": "theory"
+      },
+      {
+        "from": "sight",
+        "to": "deaths",
+        "label": "was blamed for",
+        "type": "witness"
+      },
+      {
+        "from": "vet",
+        "to": "deaths",
+        "label": "looked into",
+        "type": "fact"
+      },
+      {
+        "from": "coyote",
+        "to": "texas",
+        "label": "turned out to be",
+        "type": "fact"
+      },
+      {
+        "from": "vet",
+        "to": "mix",
+        "label": "supports",
+        "type": "theory"
+      },
+      {
+        "from": "coyote",
+        "to": "mix",
+        "label": "supports",
+        "type": "theory"
+      },
+      {
+        "from": "texas",
+        "to": "animal",
+        "label": "were taken as proof of",
+        "type": "witness"
+      }
+    ]
+  },
+  "unanswered": [
+    "What killed the first eight sheep?",
+    "Why did one story spread to so many countries?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Chupacabra",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Chupacabra"
+    },
+    {
+      "id": "livescience",
+      "title": "El Chupacabra mystery solved: case of mistaken identity",
+      "publisher": "Live Science",
+      "year": "2011",
+      "url": "https://www.livescience.com/13356-el-chupacabra-mystery-solved.html"
+    },
+    {
+      "id": "csm",
+      "title": "El Chupacabra mystery origins traced to 1995 sci-fi film",
+      "publisher": "The Christian Science Monitor",
+      "year": "2011",
+      "url": "https://www.csmonitor.com/Science/2011/0322/El-Chupacabra-mystery-origins-traced-to-1995-sci-fi-film"
+    },
+    {
+      "id": "ng",
+      "title": "Chupacabra evolution",
+      "publisher": "National Geographic",
+      "year": "2010",
+      "url": "https://www.nationalgeographic.com/culture/article/101028-chupacabra-evolution-halloween-science-monsters-chupacabras-picture"
+    },
+    {
+      "id": "mcgill",
+      "title": "The chupacabra",
+      "publisher": "McGill Office for Science and Society",
+      "year": "",
+      "url": "https://www.mcgill.ca/oss/node/9559"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Coyote with Severe Mange Sitting in Sun (28746593928).jpg",
+      "caption": "A coyote with severe mange. Bodies like this were taken for chupacabras",
+      "alt": "Thin coyote with patches of bare grey skin sitting in long grass among yellow flowers"
+    }
+  ],
+  "related": [
+    "mothman",
+    "delhi-monkey-man"
+  ]
+}

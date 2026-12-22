@@ -1,0 +1,368 @@
+{
+  "slug": "navy-tic-tac",
+  "title": "The Navy's Tic Tac",
+  "titleHi": "नौसेना का टिक टैक",
+  "category": "sky",
+  "status": "open",
+  "statusNote": "The US Defense Department released the video and still called the object unidentified.",
+  "tags": [
+    "ufo",
+    "military",
+    "video"
+  ],
+  "place": "Off the coast of San Diego, California",
+  "state": "Pacific Ocean",
+  "country": "International waters",
+  "map": {
+    "lat": 31.4,
+    "lng": -118.0
+  },
+  "year": 2004,
+  "yearLabel": "14 November 2004",
+  "art": "waves",
+  "question": "What did four Navy aviators see above the Pacific?",
+  "summary": "Fighter crews from the aircraft carrier Nimitz were sent to check a strange radar contact. They described a white object, shaped like a mint, with no wings. Another jet filmed something later that day. The Pentagon has released the video.",
+  "sections": [
+    {
+      "heading": "The encounter",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "On 14 November 2004, Commander David Fravor was sent to look at a radar contact off southern California.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "He was told that a Navy ship had been tracking strange objects for about two weeks.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "He saw a smooth white oval about 40 feet long, hovering above disturbed water. It copied his movements and then shot away.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Another pilot, Alex Dietrich, has said that four people in two jets saw it.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The video",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Chad Underwood took off later with an infrared camera and filmed an object. He gave it the name Tic Tac.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He has said that he didn't see it with his own eyes.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A copy was on the internet by 2007. The New York Times published it in December 2017.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "On 27 April 2020 the Defense Department released it officially, with two others from 2015. It said the objects remained unidentified.",
+          "sources": [
+            "wiki",
+            "iflscience"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Doubts",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "The investigator Mick West says videos like these could show ordinary aircraft or balloons, blurred by the glare of infrared.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Others suggest foreign drones, or tricks played on the radar.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Released is not the same as explained. The Pentagon has not said that the object came from another world.",
+          "sources": [
+            "iflscience"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "14 November 2004",
+      "text": "The encounter and the video.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "A copy appears on an internet forum.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "16 December 2017",
+      "text": "The New York Times publishes it.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "27 April 2020",
+      "text": "The Defense Department releases it.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "unknown",
+      "name": "Something unknown",
+      "summary": "A real object that moved in ways we can't explain.",
+      "for": [
+        "Trained crews saw it by day.",
+        "It is linked to radar and to a video."
+      ],
+      "against": [
+        "The radar data has not been made public.",
+        "The video shows a blur, not the moves the crews described."
+      ]
+    },
+    {
+      "id": "ordinary",
+      "name": "An ordinary aircraft or balloon",
+      "summary": "The crews misjudged the distance, and the camera blurred a distant plane.",
+      "for": [
+        "Distance is very hard to judge over open sea.",
+        "Infrared glare can hide the shape of an aircraft."
+      ],
+      "against": [
+        "Several people described the same thing."
+      ]
+    },
+    {
+      "id": "test",
+      "name": "A secret drone or a radar trick",
+      "summary": "It was a test, or another country's technology.",
+      "for": [
+        "The Navy was training in the area."
+      ],
+      "against": [
+        "Nobody has claimed it.",
+        "The movements described are far beyond known drones."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "object",
+        "kind": "event",
+        "label": "The Tic Tac",
+        "note": "White, smooth, about 40 feet long.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "fravor",
+        "kind": "person",
+        "label": "David Fravor",
+        "note": "Led the first two jets.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "nimitz",
+        "kind": "place",
+        "label": "The USS Nimitz",
+        "note": "The aircraft carrier the jets flew from.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:US Navy 100809-N-1739M-003 An F-A-18F Super Hornet launches from the aircraft carrier USS Nimitz (CVN 68).jpg"
+      },
+      {
+        "id": "radar",
+        "kind": "document",
+        "label": "The radar contacts",
+        "note": "Reported by a Navy ship for about two weeks.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "underwood",
+        "kind": "person",
+        "label": "Chad Underwood",
+        "note": "Filmed the video on a later flight.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "video",
+        "kind": "document",
+        "label": "The FLIR video",
+        "note": "Released in 2020.",
+        "sources": [
+          "flir",
+          "wiki"
+        ]
+      },
+      {
+        "id": "release",
+        "kind": "event",
+        "label": "The official release",
+        "note": "27 April 2020. Still unidentified.",
+        "sources": [
+          "iflscience"
+        ]
+      },
+      {
+        "id": "ordinary",
+        "kind": "theory",
+        "label": "A plane, blurred",
+        "note": "The sceptics' answer.",
+        "sources": []
+      },
+      {
+        "id": "unknown",
+        "kind": "theory",
+        "label": "Something unknown",
+        "note": "What the pilots describe.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "fravor",
+        "to": "object",
+        "label": "described",
+        "type": "witness"
+      },
+      {
+        "from": "fravor",
+        "to": "nimitz",
+        "label": "flew from",
+        "type": "fact"
+      },
+      {
+        "from": "radar",
+        "to": "object",
+        "label": "may show",
+        "type": "witness"
+      },
+      {
+        "from": "underwood",
+        "to": "video",
+        "label": "filmed",
+        "type": "fact"
+      },
+      {
+        "from": "video",
+        "to": "object",
+        "label": "may show",
+        "type": "theory"
+      },
+      {
+        "from": "release",
+        "to": "video",
+        "label": "made public",
+        "type": "fact"
+      },
+      {
+        "from": "ordinary",
+        "to": "video",
+        "label": "might explain",
+        "type": "theory"
+      },
+      {
+        "from": "unknown",
+        "to": "object",
+        "label": "might explain",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Where is the radar data?",
+    "Does the video show the same object that the first crews saw?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Pentagon UFO videos",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Pentagon_UFO_videos"
+    },
+    {
+      "id": "flir",
+      "title": "FLIR1, official footage for public release",
+      "publisher": "US government, on Wikimedia Commons",
+      "year": "",
+      "url": "https://commons.wikimedia.org/wiki/File:FLIR1_Official_UAP_Footage_from_the_USG_for_Public_Release.webm"
+    },
+    {
+      "id": "iflscience",
+      "title": "The Pentagon has officially released three UFO videos",
+      "publisher": "IFLScience",
+      "year": "2020",
+      "url": "https://www.iflscience.com/editors-blog/the-pentagon-has-officially-released-three-ufo-videos/"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:US Navy 100809-N-1739M-003 An F-A-18F Super Hornet launches from the aircraft carrier USS Nimitz (CVN 68).jpg",
+      "caption": "A Super Hornet leaving the USS Nimitz in 2010",
+      "alt": "Grey fighter jet speeding along a carrier deck through steam while crew in coloured jackets watch"
+    }
+  ],
+  "footage": [
+    {
+      "commons": "File:FLIR1 Official UAP Footage from the USG for Public Release.webm",
+      "title": "The FLIR video",
+      "by": "US government",
+      "note": "Infrared film from a Navy jet, 14 November 2004. Public domain."
+    }
+  ],
+  "related": [
+    "tehran-ufo",
+    "kenneth-arnold"
+  ]
+}

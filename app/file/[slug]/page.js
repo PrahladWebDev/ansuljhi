@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Board from "@/components/Board";
+import Footage from "@/components/Footage";
 import Cover from "@/components/Cover";
 import FactsToggle from "@/components/FactsToggle";
 import Register from "@/components/Register";
@@ -77,6 +78,7 @@ export default async function File({ params }) {
             </div>
             <p className="summary">{c.summary}</p>
             <FirstHunch />
+            {c.footage?.length > 0 && <section className="reel"><h2>Watch the footage</h2>{c.footage.map((f) => <Footage key={f.youtube || f.commons} item={f} still={photos[0]?.file} />)}</section>}
             <FactsToggle total={all.length} facts={facts} />
             {c.sections.map((s, i) => {
               const start = n; n += s.claims.length;
