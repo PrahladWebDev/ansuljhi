@@ -25,41 +25,13 @@ npm run dev
 
 ## Put it on the VPS
 
-Point an A record for `ansuljhi` at the VPS first. Check that port 3060 is free:
-
-```bash
-ss -ltnp | grep 3060
-```
-
-No output means it's free. If it's taken, change 3060 in `package.json`, `deploy/ecosystem.config.cjs` and `deploy/nginx.conf`.
-
-```bash
-cd /var/www/projects
-git clone YOUR_REPO_URL ansuljhi
-cd ansuljhi
-npm ci
-cp .env.example .env
-openssl rand -hex 32
-nano .env
-npm run build
-npm run seed
-npm run admin
-pm2 start deploy/ecosystem.config.cjs
-pm2 save
-sudo cp deploy/nginx.conf /etc/nginx/sites-available/ansuljhi
-sudo ln -s /etc/nginx/sites-available/ansuljhi /etc/nginx/sites-enabled/
-sudo nginx -t
-sudo systemctl reload nginx
-sudo certbot --nginx -d ansuljhi.prahladsingh.in
-```
-
-Port 3060 stays private behind Nginx, so ufw needs no change.
+Follow **[deploy/DEPLOY.md](deploy/DEPLOY.md)**: DNS, MongoDB, build, PM2, Nginx and SSL once, then GitHub Actions deploys every push to `main` by itself.
 
 ### Moving from the India-only version
 
 Run `npm run seed` once after the new build. It sets the country on your existing files, adds the evidence boards and the four world cases and leaves your edits alone.
 
-To update later: `git pull`, `npm ci`, `npm run build`, `pm2 restart ansuljhi`.
+To update later: push to `main` and GitHub Actions deploys it (`.github/workflows/deploy.yml`). By hand: `git pull`, `npm ci`, `npm run build`, `pm2 reload ansuljhi`.
 
 Pictures are saved in `storage/images`, which is not in Git. Include it in your backups together with MongoDB.
 
