@@ -29,7 +29,7 @@ export async function generateMetadata({ params }) {
 
 function Photo({ img }) {
   return (
-    <figure className="photo">
+    <figure className="photo" style={img.width < 700 ? { maxWidth: `${Math.max(300, Math.round(img.width * 1.25))}px` } : undefined}>
       <img src={`/media/${img.file}`} width={img.width} height={img.height} alt={img.alt} loading="lazy" />
       <figcaption>{img.caption}<small>Photo: <a href={img.page} rel="noopener">{img.author}</a>, {img.licenseUrl ? <a href={img.licenseUrl} rel="license noopener">{img.license}</a> : img.license}</small></figcaption>
     </figure>

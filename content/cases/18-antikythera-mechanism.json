@@ -1,0 +1,393 @@
+{
+  "slug": "antikythera-mechanism",
+  "title": "The Antikythera mechanism",
+  "titleHi": "एंटीकिथेरा यंत्र",
+  "category": "ancient",
+  "status": "open",
+  "statusNote": "What it did is mostly known. Who built it, and how well it worked, isn't.",
+  "tags": [
+    "shipwreck",
+    "technology",
+    "astronomy"
+  ],
+  "place": "Off the island of Antikythera",
+  "state": "Attica",
+  "country": "Greece",
+  "year": -150,
+  "yearLabel": "About 200 to 60 BCE",
+  "art": "waves",
+  "question": "Who built a gear-driven model of the sky two thousand years ago?",
+  "summary": "In 1901 divers brought up a lump of green bronze from a Roman-era shipwreck. Inside were gears. It was a machine for following the Sun, Moon and eclipses, and nothing else like it has survived from that time.",
+  "sections": [
+    {
+      "heading": "The find",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Sponge divers from Symi found the wreck off Antikythera in 1900. The mechanism came up in 1901.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 1902 Spyridon Stais noticed a gear wheel in one of the pieces.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "There are 82 fragments today. Scans in 2005 suggested about 35 bronze gears, and 30 can still be seen.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It is kept at the National Archaeological Museum in Athens. The ship sank around 70 to 60 BCE.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What it did",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "X-ray scans let researchers read writing hidden inside. The dials followed the calendar and predicted eclipses.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A British team published a full model in 2021. In it, the front also showed the planets known at the time.",
+          "sources": [
+            "freeth",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "None of the planet gears has survived, so that part is a reconstruction.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A computer study in 2025 found that small errors in the gears could have made it jam often. Its authors said the errors measured may not match the original.",
+          "sources": [
+            "szig",
+            "gizmodo",
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Who made it",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "It may come from Rhodes. The ship carried pottery from there, and the island had famous astronomers.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "A 2008 study pointed to the tradition of Archimedes in Syracuse. A 2017 study said the calendar doesn't fit Syracuse and looks Corinthian.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Experts date its design to between 205 BCE and 87 BCE.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "The Roman writer Cicero described machines by Archimedes and Posidonius that showed the movements of the sky.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Some online posts say it is alien or far too advanced for its age. The writing on it is Greek, and it uses astronomy known to the Greeks.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "About 205 to 87 BCE",
+      "text": "The range of dates proposed for its design.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "About 70 to 60 BCE",
+      "text": "The ship sinks.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1901",
+      "text": "The mechanism is brought up.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1971",
+      "text": "X-ray pictures show the gears inside.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2005",
+      "text": "Better scans reveal more writing.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "March 2021",
+      "text": "A full model is published.",
+      "sources": [
+        "freeth"
+      ]
+    },
+    {
+      "date": "April 2025",
+      "text": "A study asks if it could have run smoothly.",
+      "sources": [
+        "szig"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "rhodes",
+      "name": "Made in Rhodes",
+      "summary": "It came from a workshop linked to the island's astronomers.",
+      "for": [
+        "The ship carried goods in Rhodian style.",
+        "It uses a theory of the Moon linked to Hipparchus, who worked there."
+      ],
+      "against": [
+        "The calendar on it isn't from Rhodes."
+      ]
+    },
+    {
+      "id": "archimedes",
+      "name": "The school of Archimedes",
+      "summary": "It followed designs that began in Syracuse.",
+      "for": [
+        "Ancient writers say Archimedes built such machines."
+      ],
+      "against": [
+        "A later study said the calendar doesn't match Syracuse."
+      ]
+    },
+    {
+      "id": "toy",
+      "name": "For show or teaching",
+      "summary": "It was made to impress or teach, not to calculate exactly.",
+      "for": [
+        "Computer tests suggest that it would jam."
+      ],
+      "against": [
+        "The damage of 2,000 years may have distorted the gears that were measured."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "mech",
+        "kind": "object",
+        "label": "The mechanism",
+        "note": "82 fragments of bronze with gears and Greek writing.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Antikythera Mechanism - National Archaeological Museum, Athens by Joy of Museum.jpg"
+      },
+      {
+        "id": "wreck",
+        "kind": "place",
+        "label": "The Antikythera wreck",
+        "note": "Found by sponge divers in 1900.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "stais",
+        "kind": "person",
+        "label": "Spyridon Stais",
+        "note": "Noticed a gear in 1902.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "scan",
+        "kind": "document",
+        "label": "The 2005 scans",
+        "note": "Let researchers read the writing inside.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "model",
+        "kind": "document",
+        "label": "The 2021 model",
+        "note": "Shows how the front could have displayed the planets.",
+        "sources": [
+          "freeth"
+        ]
+      },
+      {
+        "id": "jam",
+        "kind": "document",
+        "label": "The 2025 study",
+        "note": "Found that errors in the gears could make it jam.",
+        "sources": [
+          "szig",
+          "gizmodo"
+        ]
+      },
+      {
+        "id": "rho",
+        "kind": "theory",
+        "label": "Made in Rhodes",
+        "note": "The ship carried pottery from there.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "arch",
+        "kind": "theory",
+        "label": "The school of Archimedes",
+        "note": "A 2017 study counted against it.",
+        "sources": [
+          "wiki"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "mech",
+        "to": "wreck",
+        "label": "was found in",
+        "type": "fact"
+      },
+      {
+        "from": "stais",
+        "to": "mech",
+        "label": "saw a gear in",
+        "type": "fact"
+      },
+      {
+        "from": "scan",
+        "to": "mech",
+        "label": "looked inside",
+        "type": "fact"
+      },
+      {
+        "from": "scan",
+        "to": "model",
+        "label": "gave the data for",
+        "type": "fact"
+      },
+      {
+        "from": "jam",
+        "to": "mech",
+        "label": "questioned how well people could use",
+        "type": "fact"
+      },
+      {
+        "from": "rho",
+        "to": "mech",
+        "label": "may explain the origin of",
+        "type": "theory"
+      },
+      {
+        "from": "arch",
+        "to": "mech",
+        "label": "may explain the origin of",
+        "type": "theory"
+      },
+      {
+        "from": "rho",
+        "to": "wreck",
+        "label": "is suggested by goods on",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Were there others like it, and where did they go?",
+    "Did it really show the planets?",
+    "Who ordered it, and where was the ship taking it?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Antikythera mechanism",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+    },
+    {
+      "id": "freeth",
+      "title": "A Model of the Cosmos in the ancient Greek Antikythera Mechanism",
+      "publisher": "Freeth and others, Scientific Reports",
+      "year": "2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7955085"
+    },
+    {
+      "id": "szig",
+      "title": "The Impact of Triangular-Toothed Gears on the Functionality of the Antikythera Mechanism",
+      "publisher": "Szigety and Arenas, arXiv",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2504.00327"
+    },
+    {
+      "id": "gizmodo",
+      "title": "The famous Antikythera mechanism was a mechanical disaster, new research suggests",
+      "publisher": "Gizmodo",
+      "year": "2025",
+      "url": "https://gizmodo.com/the-famous-antikythera-mechanism-was-a-mechanical-disaster-new-research-suggests-2000588031"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Antikythera Mechanism - National Archaeological Museum, Athens by Joy of Museum.jpg",
+      "caption": "The main fragments in Athens",
+      "alt": "Three pieces of green corroded bronze in a museum case, the middle one with a large gear wheel"
+    }
+  ],
+  "related": [
+    "voynich-manuscript",
+    "dwarka"
+  ]
+}

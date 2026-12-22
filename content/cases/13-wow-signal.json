@@ -1,0 +1,366 @@
+{
+  "slug": "wow-signal",
+  "title": "The Wow! signal",
+  "titleHi": "वाव! सिग्नल",
+  "category": "sky",
+  "status": "open",
+  "statusNote": "A natural explanation was proposed in 2024. It hasn't been proved, and the signal never came back.",
+  "tags": [
+    "space",
+    "radio",
+    "aliens"
+  ],
+  "place": "Big Ear telescope, Delaware, Ohio",
+  "state": "Ohio",
+  "country": "United States",
+  "year": 1977,
+  "yearLabel": "15 August 1977",
+  "art": "rings",
+  "question": "What sent a 72-second radio burst that nobody has heard again?",
+  "summary": "On 15 August 1977 a radio telescope in Ohio picked up a strong signal from the direction of Sagittarius. An astronomer circled it on the printout and wrote one word. It has never been detected again.",
+  "sections": [
+    {
+      "heading": "The signal",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The Big Ear telescope recorded it on 15 August 1977. It lasted 72 seconds, the full time the telescope could look at one spot.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Jerry Ehman noticed it on a printout a few days later. He circled the characters 6EQUJ5 and wrote “Wow!” beside them.",
+          "sources": [
+            "natgeo",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Those characters are not a message. They show how strong the signal was from moment to moment. The peak, U, was about 30 times above the normal background variation.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The frequency was very close to that of hydrogen, the most common element in space. Some scientists think a civilisation might choose it to get noticed.",
+          "sources": [
+            "mendez",
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Looking for it again",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Searches in 1987, 1989, 1995, 1996 and 1999 found nothing like it. A targeted search in 2022 found nothing either.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A 2022 paper listed three stars like our Sun in that part of the sky. The best known is about 1,800 light years away.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Possible answers",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "In 2024 a team using old Arecibo data suggested that a cold cloud of hydrogen suddenly brightened, set off by a burst from an object such as a magnetar.",
+          "sources": [
+            "phl",
+            "mendez"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The same team found weaker narrow signals near the hydrogen frequency in data recorded in 2020.",
+          "sources": [
+            "alert",
+            "mendez"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2017 two comets were blamed. Astronomers rejected this, because the comets were not in the right place at the time.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Ehman once suggested the signal bounced off space debris. He later withdrew that idea.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Many articles call it a message from aliens. Nothing in the record contains a message.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "15 August 1977",
+      "text": "Big Ear records the signal.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "Days later",
+      "text": "Jerry Ehman writes “Wow!” on the printout.",
+      "sources": [
+        "natgeo"
+      ]
+    },
+    {
+      "date": "1987 to 1999",
+      "text": "Several searches find nothing.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "The comet idea is proposed and rejected.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "August 2024",
+      "text": "The hydrogen cloud idea is published.",
+      "sources": [
+        "mendez"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "cloud",
+      "name": "A flash from a hydrogen cloud",
+      "summary": "A rare burst made a cold cloud shine for a moment.",
+      "for": [
+        "Similar but weaker signals were found in 2020.",
+        "It explains why the frequency was so close to hydrogen's."
+      ],
+      "against": [
+        "Nobody has seen such a flash this strong.",
+        "The source of the burst hasn't been found."
+      ]
+    },
+    {
+      "id": "aliens",
+      "name": "A signal from another world",
+      "summary": "Someone sent it, on purpose or by accident.",
+      "for": [
+        "It was strong and narrow, near the frequency researchers expected."
+      ],
+      "against": [
+        "It never repeated.",
+        "Careful searches found nothing."
+      ]
+    },
+    {
+      "id": "earth",
+      "name": "Interference from Earth",
+      "summary": "A transmitter, satellite or reflection fooled the telescope.",
+      "for": [
+        "Illegal transmissions in this protected band have been recorded."
+      ],
+      "against": [
+        "The signal rose and fell the way a fixed point in the sky would."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "ear",
+        "kind": "place",
+        "label": "Big Ear telescope",
+        "note": "A radio telescope at Delaware, Ohio, used to search for signals from space.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "wow",
+        "kind": "event",
+        "label": "The signal",
+        "note": "72 seconds long, on 15 August 1977.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "print",
+        "kind": "document",
+        "label": "The printout",
+        "note": "The characters 6EQUJ5 show how the strength rose and fell.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Wow signal.jpg"
+      },
+      {
+        "id": "ehman",
+        "kind": "person",
+        "label": "Jerry Ehman",
+        "note": "The astronomer who spotted it and wrote “Wow!”.",
+        "sources": [
+          "natgeo"
+        ]
+      },
+      {
+        "id": "search",
+        "kind": "event",
+        "label": "Later searches",
+        "note": "At least six attempts between 1987 and 2022. None heard it.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "are",
+        "kind": "document",
+        "label": "Arecibo data from 2020",
+        "note": "Contains weaker signals near the same frequency.",
+        "sources": [
+          "mendez",
+          "alert"
+        ]
+      },
+      {
+        "id": "cloud",
+        "kind": "theory",
+        "label": "A hydrogen cloud",
+        "note": "Brightened for a moment by a burst from a dead star.",
+        "sources": [
+          "phl"
+        ]
+      },
+      {
+        "id": "alien",
+        "kind": "theory",
+        "label": "Another civilisation",
+        "note": "Can't be ruled out, but nothing supports it beyond the signal itself.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "ear",
+        "to": "wow",
+        "label": "recorded",
+        "type": "fact"
+      },
+      {
+        "from": "print",
+        "to": "wow",
+        "label": "shows",
+        "type": "fact"
+      },
+      {
+        "from": "ehman",
+        "to": "print",
+        "label": "wrote on",
+        "type": "fact"
+      },
+      {
+        "from": "search",
+        "to": "wow",
+        "label": "failed to find again",
+        "type": "fact"
+      },
+      {
+        "from": "are",
+        "to": "cloud",
+        "label": "supports",
+        "type": "theory"
+      },
+      {
+        "from": "cloud",
+        "to": "wow",
+        "label": "may explain",
+        "type": "theory"
+      },
+      {
+        "from": "alien",
+        "to": "wow",
+        "label": "is claimed to have sent",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Will it ever repeat?",
+    "Can anyone catch a hydrogen cloud flashing this brightly?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Wow! signal",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Wow!_signal"
+    },
+    {
+      "id": "mendez",
+      "title": "Arecibo Wow! I: An Astrophysical Explanation for the Wow! Signal",
+      "publisher": "Méndez, Ortiz Ceballos and Zuluaga, arXiv",
+      "year": "2024",
+      "url": "https://arxiv.org/html/2408.08513v2"
+    },
+    {
+      "id": "phl",
+      "title": "The Arecibo Observatory Reveals New Explanation for the Wow! Signal",
+      "publisher": "Planetary Habitability Laboratory, University of Puerto Rico",
+      "year": "2024",
+      "url": "https://phl.upr.edu/wow/summary"
+    },
+    {
+      "id": "natgeo",
+      "title": "This mysterious radio signal has puzzled astronomers for nearly 50 years",
+      "publisher": "National Geographic",
+      "year": "2026",
+      "url": "https://www.nationalgeographic.com/science/article/wow-radio-signal-aliens-mystery"
+    },
+    {
+      "id": "alert",
+      "title": "The mysterious Wow signal may have been a rare quantum phenomenon in space",
+      "publisher": "ScienceAlert",
+      "year": "",
+      "url": "https://sciencealert.com/the-mysterious-wow-signal-may-have-been-a-rare-quantum-phenomenon-in-space"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Wow signal.jpg",
+      "caption": "The printout with Jerry Ehman's note",
+      "alt": "A computer printout of numbers with 6EQUJ5 circled in red and the word Wow written beside it"
+    }
+  ],
+  "related": [
+    "roswell",
+    "kerala-red-rain"
+  ]
+}

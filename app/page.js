@@ -12,7 +12,7 @@ export default async function Home() {
       <div className="sheet">
         <section id="register" className="wrap">
           <h2 className="title">The register</h2>
-          {cases.length ? <Register cases={cases.slice(0, 10)} /> : <p>No files are published yet. Run <code>npm run seed</code> to add the first ten.</p>}
+          {cases.length ? <Register cases={cases.slice(0, 10)} /> : <p>No files are published yet. Run <code>npm run seed</code> to add the case files.</p>}
           {cases.length > 10 && <p><Link className="btn" href="/files">See all {cases.length} files</Link></p>}
         </section>
         <section className="wrap demo-sec">

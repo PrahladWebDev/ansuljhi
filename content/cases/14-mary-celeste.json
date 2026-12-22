@@ -1,0 +1,413 @@
+{
+  "slug": "mary-celeste",
+  "title": "The empty ship Mary Celeste",
+  "titleHi": "मैरी सेलेस्टे: वीरान जहाज़",
+  "category": "unsolved",
+  "status": "open",
+  "statusNote": "Most writers think the captain ordered everyone off. Why he did it isn't known.",
+  "tags": [
+    "sea",
+    "disappearance",
+    "ghost ship"
+  ],
+  "place": "Between the Azores and Portugal",
+  "state": "Atlantic Ocean",
+  "country": "International waters",
+  "year": 1872,
+  "yearLabel": "1872",
+  "art": "waves",
+  "question": "Why would ten people leave a ship that wasn't sinking?",
+  "summary": "In December 1872 a ship was found sailing on the Atlantic with nobody on board. The cargo and the crew's belongings were still there. The lifeboat and the ten people were gone.",
+  "sections": [
+    {
+      "heading": "The voyage",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The Mary Celeste left New York for Genoa on 7 November 1872 with 1,701 barrels of alcohol.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Ten people were aboard: Captain Benjamin Briggs, his wife Sarah, their two-year-old daughter Sophia and seven crew.",
+          "sources": [
+            "smith",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The last entry in the log is from the morning of 25 November, within sight of the island of Santa Maria in the Azores.",
+          "sources": [
+            "history",
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How she was found",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Another ship, the Dei Gratia, came across her nine or ten days later. Accounts give the date as 4 or 5 December.",
+          "sources": [
+            "wiki",
+            "ati"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "She could still sail. There was about 3.5 feet of water in the hold, and some sails and rigging were damaged.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The lifeboat, the navigation instruments and most of the ship's papers were missing. Personal belongings had been left behind.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "One of the pumps had been taken apart.",
+          "sources": [
+            "ebsco"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The inquiry and after",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The court at Gibraltar suspected violence. Stains thought to be blood were tested and were not blood.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 1884 Arthur Conan Doyle published a story about a ship called Marie Celeste with an invented plot. It gave many readers the wrong name for the ship.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Stories of warm tea and half-eaten meals on the table are often repeated. We found no support for them in the sources here.",
+          "sources": []
+        },
+        {
+          "type": "theory",
+          "text": "Alcohol fumes may have caused a frightening blast. In 2006 a chemist showed that such a flash can leave no burn marks.",
+          "sources": [
+            "ucl"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "A documentary team suggested that the captain misjudged his position and couldn't tell how much water was coming in, because the pump was clogged with coal dust.",
+          "sources": [
+            "smith2",
+            "history"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "7 November 1872",
+      "text": "The ship leaves New York.",
+      "sources": [
+        "smith",
+        "wiki"
+      ]
+    },
+    {
+      "date": "25 November 1872",
+      "text": "The last log entry, near Santa Maria.",
+      "sources": [
+        "history",
+        "wiki"
+      ]
+    },
+    {
+      "date": "4 or 5 December 1872",
+      "text": "The Dei Gratia finds her empty.",
+      "sources": [
+        "wiki",
+        "ati"
+      ]
+    },
+    {
+      "date": "April 1873",
+      "text": "The Gibraltar court makes a salvage award of £1,700.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "January 1885",
+      "text": "A later captain wrecks the ship on purpose near Haiti.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "fumes",
+      "name": "Fear of an explosion",
+      "summary": "Alcohol vapour flashed or rumbled, and the captain moved everyone to the lifeboat.",
+      "for": [
+        "Nine barrels were empty.",
+        "A test showed a flash can leave no marks."
+      ],
+      "against": [
+        "No witness or log entry mentions a blast."
+      ]
+    },
+    {
+      "id": "water",
+      "name": "Fear of sinking",
+      "summary": "With a clogged pump, the captain thought the ship was going down.",
+      "for": [
+        "There was water in the hold.",
+        "A pump had been taken apart.",
+        "Land was in sight that morning."
+      ],
+      "against": [
+        "The captain was experienced and the ship stayed afloat."
+      ]
+    },
+    {
+      "id": "crime",
+      "name": "Murder or piracy",
+      "summary": "The crew, pirates or the rescuers attacked.",
+      "for": [
+        "The court suspected it at first."
+      ],
+      "against": [
+        "Valuables were left behind.",
+        "The stains were not blood."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "ship",
+        "kind": "object",
+        "label": "Mary Celeste",
+        "note": "Found sailing with nobody on board, and still able to float.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Mary Celeste as Amazon in 1861.jpg"
+      },
+      {
+        "id": "briggs",
+        "kind": "person",
+        "label": "Captain Benjamin Briggs",
+        "note": "An experienced and respected captain, sailing with his wife and daughter.",
+        "sources": [
+          "smith"
+        ]
+      },
+      {
+        "id": "dei",
+        "kind": "object",
+        "label": "Dei Gratia",
+        "note": "The ship that found her and took her to Gibraltar.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "log",
+        "kind": "document",
+        "label": "The last log entry",
+        "note": "25 November 1872, within sight of land.",
+        "sources": [
+          "history",
+          "wiki"
+        ]
+      },
+      {
+        "id": "maria",
+        "kind": "place",
+        "label": "Santa Maria, Azores",
+        "note": "The last land for hundreds of miles.",
+        "sources": [
+          "smith3"
+        ]
+      },
+      {
+        "id": "boat",
+        "kind": "object",
+        "label": "The missing lifeboat",
+        "note": "Gone, along with the navigation instruments.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "pump",
+        "kind": "object",
+        "label": "The pump",
+        "note": "Found taken apart.",
+        "sources": [
+          "ebsco"
+        ]
+      },
+      {
+        "id": "sink",
+        "kind": "theory",
+        "label": "Fear of sinking",
+        "note": "They may have left because they couldn't tell how fast she was filling.",
+        "sources": [
+          "smith2"
+        ]
+      },
+      {
+        "id": "blast",
+        "kind": "theory",
+        "label": "Fear of an explosion",
+        "note": "Alcohol fumes could flash without leaving a mark.",
+        "sources": [
+          "ucl"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "briggs",
+        "to": "ship",
+        "label": "commanded",
+        "type": "fact"
+      },
+      {
+        "from": "dei",
+        "to": "ship",
+        "label": "found",
+        "type": "fact"
+      },
+      {
+        "from": "log",
+        "to": "maria",
+        "label": "was written within sight of",
+        "type": "fact"
+      },
+      {
+        "from": "log",
+        "to": "ship",
+        "label": "is the last record from",
+        "type": "fact"
+      },
+      {
+        "from": "boat",
+        "to": "ship",
+        "label": "was missing from",
+        "type": "fact"
+      },
+      {
+        "from": "pump",
+        "to": "sink",
+        "label": "supports the idea of",
+        "type": "theory"
+      },
+      {
+        "from": "sink",
+        "to": "boat",
+        "label": "would explain",
+        "type": "theory"
+      },
+      {
+        "from": "blast",
+        "to": "boat",
+        "label": "would explain",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "What happened between 25 November and the day she was found?",
+    "Did the lifeboat come loose, or was it cut away?"
+  ],
+  "sources": [
+    {
+      "id": "smith",
+      "title": "Abandoned Ship: The Mary Celeste",
+      "publisher": "Smithsonian Magazine",
+      "year": "2007",
+      "url": "https://www.smithsonianmag.com/history/abandoned-ship-mary-celeste-174488104/"
+    },
+    {
+      "id": "smith2",
+      "title": "An Abandoned Merchant Ship Was Discovered Floating in the Atlantic in 1872",
+      "publisher": "Smithsonian Magazine",
+      "year": "",
+      "url": "https://www.smithsonianmag.com/smart-news/an-abandoned-merchant-ship-was-discovered-floating-in-the-atlantic-in-1872-the-mystery-of-its-missing-crew-was-never-solved-180985547/"
+    },
+    {
+      "id": "smith3",
+      "title": "Abandoned Ship: The Mary Celeste, full story",
+      "publisher": "Smithsonian Magazine",
+      "year": "2007",
+      "url": "https://www.smithsonianmag.com/history/abandoned-ship-the-mary-celeste-174488104/?c=y&story=fullstory"
+    },
+    {
+      "id": "ucl",
+      "title": "Solved: the mystery of the Mary Celeste",
+      "publisher": "University College London",
+      "year": "2006",
+      "url": "https://www.ucl.ac.uk/news/2006/may/solved-mystery-mary-celeste"
+    },
+    {
+      "id": "history",
+      "title": "What happened to the Mary Celeste?",
+      "publisher": "History",
+      "year": "",
+      "url": "https://www.history.com/news/what-happened-to-the-mary-celeste"
+    },
+    {
+      "id": "ebsco",
+      "title": "Mary Celeste mystery",
+      "publisher": "EBSCO Research Starters",
+      "year": "",
+      "url": "https://www.ebsco.com/research-starters/social-sciences-and-humanities/mary-celeste-mystery"
+    },
+    {
+      "id": "ati",
+      "title": "The chilling mystery of the Mary Celeste",
+      "publisher": "All That's Interesting",
+      "year": "",
+      "url": "https://allthatsinteresting.com/mary-celeste"
+    },
+    {
+      "id": "wiki",
+      "title": "Mary Celeste",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Mary_Celeste"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Mary Celeste as Amazon in 1861.jpg",
+      "caption": "The ship in 1861, when she was called Amazon",
+      "alt": "A painting of a two-masted sailing ship on a blue sea"
+    }
+  ],
+  "related": [
+    "bermuda-triangle",
+    "roanoke"
+  ]
+}

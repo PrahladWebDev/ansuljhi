@@ -1,0 +1,387 @@
+{
+  "slug": "loch-ness",
+  "title": "The Loch Ness Monster",
+  "titleHi": "लॉख नेस का दानव",
+  "category": "paranormal",
+  "status": "explained",
+  "statusNote": "No reptile DNA was found and the most famous photo was a hoax. Eels are still possible.",
+  "tags": [
+    "creature",
+    "lake",
+    "hoax",
+    "dna"
+  ],
+  "place": "Loch Ness",
+  "state": "Scotland",
+  "country": "United Kingdom",
+  "year": 1933,
+  "yearLabel": "Since 1933",
+  "art": "lake",
+  "question": "After ninety years of looking, is anything big living in the lake?",
+  "summary": "Since 1933 people have reported a large creature in a deep Scottish lake. The best photograph was faked. In 2018 scientists tested the water itself for traces of whatever lives there.",
+  "sections": [
+    {
+      "heading": "How it started",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "A book about Saint Columba, written around the 600s, tells of a water beast in the River Ness. Critics say such tales were common in stories about saints.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The modern story began in 1933. A local newspaper reported Aldie Mackay's sighting on 2 May that year.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Footprints found in the 1930s turned out to be made with a hippopotamus foot.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The famous “surgeon's photograph” of 1934 was a hoax. A man involved admitted it in 1991. It showed a toy submarine.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The searches",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 1987 a line of 24 boats scanned the lake with sonar. In 2003 the BBC used 600 sonar beams and found no large animal.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2018 Professor Neil Gemmell's team took 250 water samples and looked for DNA left by living things.",
+          "sources": [
+            "otago"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They found no reptile DNA, and none from sharks, sturgeon or catfish.",
+          "sources": [
+            "otago2",
+            "wef"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They found a very large amount of eel DNA. It can't show how big the eels are.",
+          "sources": [
+            "otago",
+            "otago3"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Another large search in August 2023 found nothing conclusive.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What people may be seeing",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "Giant eels remain possible, according to Gemmell. He said it needs more investigation.",
+          "sources": [
+            "otago"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Waves, floating logs, birds, otters and boat wakes can all look like something alive from far away.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "The idea of a plesiosaur, a reptile from the time of the dinosaurs, is the most popular. The DNA results count against it.",
+          "sources": [
+            "otago2"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "About the 600s",
+      "text": "A saint's life mentions a beast in the River Ness.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2 May 1933",
+      "text": "A newspaper report starts the modern legend.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "21 April 1934",
+      "text": "The surgeon's photograph is published.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1987",
+      "text": "Operation Deepscan.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1991",
+      "text": "The photograph is admitted to be fake.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "September 2019",
+      "text": "The DNA results are announced.",
+      "sources": [
+        "otago"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "mistake",
+      "name": "Ordinary things, misjudged",
+      "summary": "Waves, logs, birds and wakes, seen by people who hope for more.",
+      "for": [
+        "Large searches found no big animal.",
+        "The best-known photo and footprints were fakes."
+      ],
+      "against": [
+        "Some witnesses are certain of what they saw."
+      ]
+    },
+    {
+      "id": "eel",
+      "name": "A very large eel",
+      "summary": "An eel far bigger than usual.",
+      "for": [
+        "A very large amount of eel DNA was found."
+      ],
+      "against": [
+        "No giant eel has been caught there.",
+        "DNA doesn't show size."
+      ]
+    },
+    {
+      "id": "reptile",
+      "name": "A surviving reptile",
+      "summary": "A small group of ancient reptiles lives in the lake.",
+      "for": [
+        "It matches the long-necked picture people know."
+      ],
+      "against": [
+        "No reptile DNA was found.",
+        "The long-necked photo was a fake."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "loch",
+        "kind": "place",
+        "label": "Loch Ness",
+        "note": "A very deep lake in the Scottish Highlands.",
+        "sources": [
+          "otago"
+        ],
+        "image": "File:The Loch Ness and Urquhart castle.jpg"
+      },
+      {
+        "id": "news",
+        "kind": "document",
+        "label": "The 1933 news report",
+        "note": "The start of the modern legend.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "photo",
+        "kind": "document",
+        "label": "The surgeon's photograph",
+        "note": "Published in 1934 and later admitted to be a toy submarine.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "sonar",
+        "kind": "event",
+        "label": "The sonar searches",
+        "note": "1987 and 2003. No large animal was found.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "gem",
+        "kind": "person",
+        "label": "Neil Gemmell",
+        "note": "Led the DNA survey of the lake.",
+        "sources": [
+          "otago"
+        ]
+      },
+      {
+        "id": "dna",
+        "kind": "document",
+        "label": "The DNA survey",
+        "note": "250 water samples. No reptiles, many eels.",
+        "sources": [
+          "otago",
+          "otago2"
+        ]
+      },
+      {
+        "id": "eel",
+        "kind": "theory",
+        "label": "A giant eel",
+        "note": "Can't be ruled out from the DNA.",
+        "sources": [
+          "otago"
+        ]
+      },
+      {
+        "id": "nes",
+        "kind": "theory",
+        "label": "A surviving reptile",
+        "note": "The popular idea. The evidence counts against it.",
+        "sources": [
+          "otago2"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "news",
+        "to": "loch",
+        "label": "made the world look at",
+        "type": "fact"
+      },
+      {
+        "from": "photo",
+        "to": "nes",
+        "label": "shaped the picture of",
+        "type": "fact"
+      },
+      {
+        "from": "sonar",
+        "to": "loch",
+        "label": "scanned",
+        "type": "fact"
+      },
+      {
+        "from": "gem",
+        "to": "dna",
+        "label": "led",
+        "type": "fact"
+      },
+      {
+        "from": "dna",
+        "to": "loch",
+        "label": "tested the water of",
+        "type": "fact"
+      },
+      {
+        "from": "dna",
+        "to": "nes",
+        "label": "found no trace of",
+        "type": "fact"
+      },
+      {
+        "from": "dna",
+        "to": "eel",
+        "label": "leaves room for",
+        "type": "theory"
+      },
+      {
+        "from": "eel",
+        "to": "loch",
+        "label": "may live in",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "How large do eels in the lake really grow?",
+    "What did the first witnesses in 1933 see?"
+  ],
+  "sources": [
+    {
+      "id": "otago",
+      "title": "First eDNA study of Loch Ness points to something fishy",
+      "publisher": "University of Otago",
+      "year": "2019",
+      "url": "https://www.otago.ac.nz/about/news/newsroom/first-edna-study-of-loch-ness-points-to-something-fishy"
+    },
+    {
+      "id": "otago2",
+      "title": "First eDNA study of Loch Ness, newsroom version",
+      "publisher": "University of Otago",
+      "year": "2019",
+      "url": "https://www.otago.ac.nz/news/newsroom/first-edna-study-of-loch-ness-points-to-something-fishy"
+    },
+    {
+      "id": "otago3",
+      "title": "Otago scientist reveals Loch Ness Monster could be a giant eel",
+      "publisher": "University of Otago",
+      "year": "2019",
+      "url": "https://www.otago.ac.nz/about/news/newsroom/otago-scientist-reveals-loch-ness-monster-could-be-a-giant-eel"
+    },
+    {
+      "id": "wef",
+      "title": "Scientists survey Loch Ness for the monster",
+      "publisher": "World Economic Forum",
+      "year": "2019",
+      "url": "https://weforum.org/agenda/2019/09/scientists-kill-loch-ness-monster"
+    },
+    {
+      "id": "wiki",
+      "title": "Loch Ness Monster",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Loch_Ness_Monster"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:The Loch Ness and Urquhart castle.jpg",
+      "caption": "Loch Ness and Urquhart Castle",
+      "alt": "A wide grey lake under heavy cloud, with a ruined castle on the right bank"
+    }
+  ],
+  "related": [
+    "delhi-monkey-man",
+    "bermuda-triangle"
+  ]
+}

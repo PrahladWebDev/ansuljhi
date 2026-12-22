@@ -1,0 +1,334 @@
+{
+  "slug": "delhi-monkey-man",
+  "title": "The Monkey Man of Delhi",
+  "titleHi": "दिल्ली का मंकी मैन",
+  "category": "paranormal",
+  "status": "explained",
+  "statusNote": "Doctors found accidental injuries and mass panic. No creature was ever caught.",
+  "tags": [
+    "panic",
+    "media",
+    "creature"
+  ],
+  "place": "East Delhi",
+  "state": "Delhi",
+  "country": "India",
+  "year": 2001,
+  "yearLabel": "May 2001",
+  "art": "threads",
+  "question": "What was scratching people on Delhi's rooftops in the dark?",
+  "summary": "In May 2001 people in Delhi said a hairy creature was attacking them at night. There were more than 350 sightings and people died running from it. A medical board then looked at the wounds.",
+  "sections": [
+    {
+      "heading": "The panic",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Reports of a monkey-like attacker spread through Delhi in May 2001. More than 350 sightings were counted, about 60 of them with injuries.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Most witnesses described something about four feet tall with thick black hair. Some added a metal helmet, metal claws, glowing red eyes and three buttons on its chest.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Others said it was up to eight feet tall and jumped from building to building.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "At least two people died after falling from rooftops or down stairs in the panic. Some reports say three.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Police released sketches based on what witnesses said.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What doctors found",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "A medical board examined the victims as part of the hunt for the attacker. Two forensic doctors published a study of the cases in 2003.",
+          "sources": [
+            "study"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Most of the victims were adult men with low incomes and little schooling.",
+          "sources": [
+            "study"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Most incidents happened at night during power cuts.",
+          "sources": [
+            "study"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The type and position of the wounds pointed to accidents, not attacks.",
+          "sources": [
+            "study"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What it may have been",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "The doctors called it an outbreak of mass hysteria. Fear spread, and ordinary cuts and falls were blamed on a creature.",
+          "sources": [
+            "study"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "The doctors also discussed the part the press played in such outbreaks.",
+          "sources": [
+            "study"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Robots, aliens and trained attackers were all suggested. We found no evidence offered for any of them.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "April to May 2001",
+      "text": "The first reports of a night attacker.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "May 2001",
+      "text": "Sightings spread across Delhi. A medical board examines victims.",
+      "sources": [
+        "wiki",
+        "study"
+      ]
+    },
+    {
+      "date": "August 2003",
+      "text": "The doctors' study is published.",
+      "sources": [
+        "study"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "panic",
+      "name": "Mass panic",
+      "summary": "Fear, darkness and news reports turned small accidents into attacks.",
+      "for": [
+        "The wounds looked accidental.",
+        "Most cases came during power cuts.",
+        "Descriptions didn't agree with each other."
+      ],
+      "against": [
+        "It doesn't tell us what started the first report."
+      ]
+    },
+    {
+      "id": "animal",
+      "name": "A real monkey",
+      "summary": "Ordinary monkeys scratched some people and rumour did the rest.",
+      "for": [
+        "Monkeys do live in Delhi."
+      ],
+      "against": [
+        "The study didn't point to animal attacks.",
+        "It wouldn't explain helmets and buttons."
+      ]
+    },
+    {
+      "id": "prank",
+      "name": "Pranksters",
+      "summary": "People dressed up or used the panic as cover.",
+      "for": [
+        "Teenagers in monkey costumes were caught stealing in Delhi in 2002."
+      ],
+      "against": [
+        "That was a year later.",
+        "Nobody was shown to be behind the 2001 reports."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "beast",
+        "kind": "event",
+        "label": "The night attacks",
+        "note": "More than 350 sightings were reported in Delhi.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "east",
+        "kind": "place",
+        "label": "East Delhi",
+        "note": "The area where the medical board studied victims.",
+        "sources": [
+          "study"
+        ]
+      },
+      {
+        "id": "dark",
+        "kind": "object",
+        "label": "Power cuts",
+        "note": "Most incidents happened at night when the electricity had failed.",
+        "sources": [
+          "study"
+        ]
+      },
+      {
+        "id": "sketch",
+        "kind": "document",
+        "label": "Police sketches",
+        "note": "Drawn from witness accounts that often didn't match.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "board",
+        "kind": "document",
+        "label": "The doctors' study",
+        "note": "Found that the wounds looked accidental.",
+        "sources": [
+          "study"
+        ]
+      },
+      {
+        "id": "falls",
+        "kind": "event",
+        "label": "The deaths",
+        "note": "At least two people fell while trying to escape.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "fear",
+        "kind": "theory",
+        "label": "Mass panic",
+        "note": "The doctors' explanation for the whole outbreak.",
+        "sources": [
+          "study"
+        ]
+      },
+      {
+        "id": "cre",
+        "kind": "theory",
+        "label": "A real creature",
+        "note": "Nothing was ever caught, and no proof was found.",
+        "sources": [
+          "wiki"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "beast",
+        "to": "east",
+        "label": "were reported in",
+        "type": "fact"
+      },
+      {
+        "from": "dark",
+        "to": "beast",
+        "label": "came at the same time as",
+        "type": "fact"
+      },
+      {
+        "from": "sketch",
+        "to": "cre",
+        "label": "tried to picture",
+        "type": "witness"
+      },
+      {
+        "from": "board",
+        "to": "east",
+        "label": "examined victims from",
+        "type": "fact"
+      },
+      {
+        "from": "beast",
+        "to": "falls",
+        "label": "led to",
+        "type": "fact"
+      },
+      {
+        "from": "board",
+        "to": "fear",
+        "label": "argued for",
+        "type": "theory"
+      },
+      {
+        "from": "fear",
+        "to": "beast",
+        "label": "would explain",
+        "type": "theory"
+      },
+      {
+        "from": "cre",
+        "to": "beast",
+        "label": "was blamed for",
+        "type": "witness"
+      }
+    ]
+  },
+  "unanswered": [
+    "What was the very first incident, and what caused it?",
+    "Would it have spread without the power cuts?"
+  ],
+  "sources": [
+    {
+      "id": "study",
+      "title": "A study on mass hysteria (monkey men?) victims in East Delhi",
+      "publisher": "Verma and Srivastava, Indian Journal of Medical Sciences",
+      "year": "2003",
+      "url": "https://imsear.searo.who.int/handle/123456789/67288"
+    },
+    {
+      "id": "wiki",
+      "title": "Monkey-man of Delhi",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Monkey-man_of_Delhi"
+    }
+  ],
+  "images": [],
+  "related": [
+    "shanti-devi",
+    "loch-ness"
+  ]
+}

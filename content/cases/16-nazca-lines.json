@@ -1,0 +1,393 @@
+{
+  "slug": "nazca-lines",
+  "title": "The Nazca lines",
+  "titleHi": "नाज़्का की रेखाएँ",
+  "category": "ancient",
+  "status": "disputed",
+  "statusNote": "Who made them and how is well understood. Why is still argued.",
+  "tags": [
+    "desert",
+    "archaeology",
+    "aliens"
+  ],
+  "place": "Nazca desert",
+  "state": "Ica Region",
+  "country": "Peru",
+  "year": -500,
+  "yearLabel": "About 500 BCE to 500 CE",
+  "art": "ruins",
+  "question": "Why draw animals so large that you can only see them whole from high up?",
+  "summary": "A desert in Peru is covered with straight lines, shapes and giant animals, made by moving stones aside. In 2024 artificial intelligence helped find 303 more figures and offered a new clue to what they were for.",
+  "sections": [
+    {
+      "heading": "What is there",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The lines were made between about 500 BCE and 500 CE.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "People removed the dark stones on the surface to show the lighter ground below. The marks are usually only 10 to 15 cm deep.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Joined together, the lines would run for more than 1,300 km. The hummingbird is 93 metres long and the condor 134 metres.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Wooden stakes were found at the ends of some lines. They suggest simple surveying tools.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the new search found",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 2024 a team reported 303 new figures, found in six months with the help of artificial intelligence. About 430 had been known before.",
+          "sources": [
+            "pnas",
+            "smith"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "There are two kinds. The large line figures average 90 metres and mostly show wild animals. The small raised ones mostly show people and things people changed, such as farm animals.",
+          "sources": [
+            "pnas",
+            "dlr"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The small figures lie an average of 43 metres from old footpaths, close enough to be seen by someone walking past.",
+          "sources": [
+            "dlr"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What they were for",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "The 2024 team thinks the small figures shared stories with people on the paths, and the giant ones were used by the whole community for ceremonies.",
+          "sources": [
+            "adsabs",
+            "dlr"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Maria Reiche and Paul Kosok believed they marked the movements of the Sun and stars. A later study found too little evidence for that.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Others link them to water, which is precious in a desert.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Erich von Däniken wrote in 1968 that they were landing places for visitors from space. Researchers showed that small teams with simple tools can make the figures in days.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "About 500 BCE",
+      "text": "The earliest figures are made.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1553",
+      "text": "A Spanish writer describes the lines as trail markers.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1927",
+      "text": "The lines are recorded by a modern archaeologist.",
+      "sources": [
+        "smith",
+        "wiki"
+      ]
+    },
+    {
+      "date": "1940s",
+      "text": "Paul Kosok studies them from the air.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1994",
+      "text": "UNESCO lists them as World Heritage.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "September 2024",
+      "text": "303 new figures are announced.",
+      "sources": [
+        "pnas"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "ritual",
+      "name": "Ceremonies and walking",
+      "summary": "People gathered at them and walked along them.",
+      "for": [
+        "The small ones sit beside footpaths.",
+        "The big ones are tied to networks of straight lines."
+      ],
+      "against": [
+        "No written record explains the ceremonies."
+      ]
+    },
+    {
+      "id": "sky",
+      "name": "A calendar in the desert",
+      "summary": "The lines pointed to the Sun and stars on important days.",
+      "for": [
+        "Some lines do point to the sunset at the solstice."
+      ],
+      "against": [
+        "With so many lines, some will match by chance.",
+        "A detailed study found too little evidence."
+      ]
+    },
+    {
+      "id": "water",
+      "name": "Calls for water",
+      "summary": "They pointed to water or asked the gods for it.",
+      "for": [
+        "The area is extremely dry."
+      ],
+      "against": [
+        "Only some lines seem to follow water."
+      ]
+    },
+    {
+      "id": "space",
+      "name": "Signs for visitors from space",
+      "summary": "They were made for, or by, someone in the sky.",
+      "for": [
+        "The largest figures are easiest to see from above."
+      ],
+      "against": [
+        "Simple tools are enough to make them.",
+        "No trace of any such visitor has been found."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "bird",
+        "kind": "object",
+        "label": "The giant figures",
+        "note": "Mostly wild animals, about 90 metres long on average.",
+        "sources": [
+          "pnas",
+          "dlr"
+        ],
+        "image": "File:Líneas de Nazca, Nazca, Perú, 2015-07-29, DD 52.JPG"
+      },
+      {
+        "id": "small",
+        "kind": "object",
+        "label": "The small raised figures",
+        "note": "Mostly people and farm animals. 303 new ones were found by 2024.",
+        "sources": [
+          "pnas",
+          "dlr"
+        ]
+      },
+      {
+        "id": "paths",
+        "kind": "place",
+        "label": "The old footpaths",
+        "note": "Pass an average of 43 metres from the small figures.",
+        "sources": [
+          "dlr"
+        ]
+      },
+      {
+        "id": "stakes",
+        "kind": "object",
+        "label": "Wooden stakes",
+        "note": "Found at the ends of lines. They point to simple surveying.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "reiche",
+        "kind": "person",
+        "label": "Maria Reiche",
+        "note": "Spent years studying the lines and believed they matched the sky.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "ai",
+        "kind": "document",
+        "label": "The 2024 study",
+        "note": "Used artificial intelligence to search photos taken from the air.",
+        "sources": [
+          "pnas"
+        ]
+      },
+      {
+        "id": "cer",
+        "kind": "theory",
+        "label": "Ceremonies",
+        "note": "The giant figures may have been used by whole communities.",
+        "sources": [
+          "adsabs"
+        ]
+      },
+      {
+        "id": "star",
+        "kind": "theory",
+        "label": "A star calendar",
+        "note": "Later tests found little support for it.",
+        "sources": [
+          "wiki"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "ai",
+        "to": "small",
+        "label": "found many of",
+        "type": "fact"
+      },
+      {
+        "from": "small",
+        "to": "paths",
+        "label": "lie beside",
+        "type": "fact"
+      },
+      {
+        "from": "stakes",
+        "to": "bird",
+        "label": "help explain how people made",
+        "type": "theory"
+      },
+      {
+        "from": "reiche",
+        "to": "bird",
+        "label": "studied",
+        "type": "fact"
+      },
+      {
+        "from": "reiche",
+        "to": "star",
+        "label": "believed in",
+        "type": "witness"
+      },
+      {
+        "from": "star",
+        "to": "bird",
+        "label": "may explain some of",
+        "type": "theory"
+      },
+      {
+        "from": "cer",
+        "to": "bird",
+        "label": "may explain",
+        "type": "theory"
+      },
+      {
+        "from": "ai",
+        "to": "cer",
+        "label": "suggested",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Why were the animals made too large to see whole from the ground?",
+    "How many figures are still waiting to be found?"
+  ],
+  "sources": [
+    {
+      "id": "pnas",
+      "title": "AI-accelerated Nazca survey nearly doubles the number of known figurative geoglyphs and sheds light on their purpose",
+      "publisher": "Sakai and others, PNAS",
+      "year": "2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208"
+    },
+    {
+      "id": "dlr",
+      "title": "Nazca survey, study summary",
+      "publisher": "German Aerospace Center",
+      "year": "2024",
+      "url": "https://elib.dlr.de/206765/"
+    },
+    {
+      "id": "adsabs",
+      "title": "Nazca survey, abstract",
+      "publisher": "Astrophysics Data System",
+      "year": "2024",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024PNAS..12107652S"
+    },
+    {
+      "id": "smith",
+      "title": "See Newly Discovered Nazca Drawings",
+      "publisher": "Smithsonian Magazine",
+      "year": "2024",
+      "url": "https://www.smithsonianmag.com/smart-news/see-newly-discovered-nazca-drawings-depict-llamas-human-sacrifices-more-180985133/"
+    },
+    {
+      "id": "wiki",
+      "title": "Nazca lines",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Nazca_Lines"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Líneas de Nazca, Nazca, Perú, 2015-07-29, DD 52.JPG",
+      "caption": "The hummingbird from the air",
+      "alt": "An outline of a hummingbird with a long beak drawn in pale lines on dark desert ground"
+    }
+  ],
+  "related": [
+    "dwarka",
+    "antikythera-mechanism"
+  ]
+}

@@ -19,7 +19,7 @@ npm run admin
 npm run dev
 ```
 
-- `seed` adds and publishes the ten files in `content/cases`, and downloads their pictures. It never overwrites a file that is already there.
+- `seed` adds and publishes the case files in `content/cases`, and downloads their pictures. It never overwrites a file that is already there.
 - `admin` asks for a name and password.
 - Site: http://localhost:3060. Admin: http://localhost:3060/admin
 

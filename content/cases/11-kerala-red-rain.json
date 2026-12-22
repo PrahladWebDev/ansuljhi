@@ -1,0 +1,369 @@
+{
+  "slug": "kerala-red-rain",
+  "title": "The red rain of Kerala",
+  "titleHi": "केरल की लाल बारिश",
+  "category": "sky",
+  "status": "explained",
+  "statusNote": "Algae spores fit the evidence. How so many got into the clouds at once is less clear.",
+  "tags": [
+    "rain",
+    "science",
+    "space"
+  ],
+  "place": "Kottayam and Idukki",
+  "state": "Kerala",
+  "country": "India",
+  "year": 2001,
+  "yearLabel": "July to September 2001",
+  "art": "rings",
+  "question": "What turned the monsoon red, and did any of it come from space?",
+  "summary": "For two months in 2001, rain the colour of blood fell on parts of Kerala. A government study blamed spores from a local alga. Two physicists said the particles were cells from a comet.",
+  "sections": [
+    {
+      "heading": "What fell",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Red rain fell on and off from 25 July to 23 September 2001. It began in Kottayam and Idukki districts.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Each shower usually lasted under 20 minutes and covered a few square kilometres at most.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A millilitre of the water held about 9 million red particles. Scaled up, that means about 50,000 kg of them fell.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Coloured rain was not new to Kerala. Reports go back to 1818.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The official answer",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Two research centres studied the rain for the government and reported in November 2001. They said the colour came from spores of a local alga called Trentepohlia.",
+          "sources": [
+            "wiki",
+            "schools"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They grew the spores in a laboratory, and found the alga covering trees, rocks and lamp posts in the area.",
+          "sources": [
+            "schools",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The same team had first suggested an exploding meteor. They withdrew that idea.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Heavy rain in the weeks before may have caused a burst of growth, which released a huge number of spores.",
+          "sources": [
+            "schools"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The space claim",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Physicists Godfrey Louis and Santhosh Kumar published a paper in 2006. It discussed whether the particles came from pieces of a comet, because of a suspected link with a meteor blast.",
+          "sources": [
+            "louis"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They had reported finding no DNA. Other scientists later found DNA in the particles.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Their claims have not been confirmed by other peer-reviewed work.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Headlines about alien rain made the case famous in 2006. The evidence since then points to something that grows in Kerala.",
+          "sources": [
+            "schools",
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1818",
+      "text": "The earliest report of coloured rain in Kerala that we found.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "25 July 2001",
+      "text": "Red rain begins in Kottayam and Idukki.",
+      "sources": [
+        "wiki",
+        "louis"
+      ]
+    },
+    {
+      "date": "November 2001",
+      "text": "The government study names algae spores.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "April 2006",
+      "text": "The comet paper appears in a scientific journal.",
+      "sources": [
+        "louis"
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "Another team confirms DNA in the particles.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "algae",
+      "name": "Spores of a local alga",
+      "summary": "Trentepohlia released masses of red spores, which rain washed out of the air.",
+      "for": [
+        "Spores from the rain matched algae growing nearby.",
+        "They were grown in a laboratory.",
+        "DNA was found."
+      ],
+      "against": [
+        "It is hard to explain how such a large amount reached the clouds together."
+      ]
+    },
+    {
+      "id": "comet",
+      "name": "Cells from a comet",
+      "summary": "A meteor broke up over Kerala and scattered living cells.",
+      "for": [
+        "A loud blast was suspected around the time it began."
+      ],
+      "against": [
+        "DNA was found, which the original claim denied.",
+        "No independent team has confirmed it.",
+        "The rain went on for two months."
+      ]
+    },
+    {
+      "id": "dust",
+      "name": "Desert dust or volcanic ash",
+      "summary": "Wind carried red dust to Kerala from far away.",
+      "for": [
+        "Coloured rain elsewhere is often caused by dust."
+      ],
+      "against": [
+        "Laboratory tests ruled out both desert dust and volcanic ash."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "rain",
+        "kind": "event",
+        "label": "The red rain",
+        "note": "Fell on parts of Kerala between 25 July and 23 September 2001.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:WaterSample.jpg"
+      },
+      {
+        "id": "dots",
+        "kind": "object",
+        "label": "The red particles",
+        "note": "Tiny and round, 4 to 10 thousandths of a millimetre wide. About 9 million in each millilitre.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "study",
+        "kind": "document",
+        "label": "The government study",
+        "note": "Two Kerala research centres named algae spores in November 2001.",
+        "sources": [
+          "wiki",
+          "schools"
+        ]
+      },
+      {
+        "id": "trees",
+        "kind": "place",
+        "label": "Trees of Kottayam",
+        "note": "Investigators found the alga covering trees, rocks and lamp posts.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "louis",
+        "kind": "person",
+        "label": "Godfrey Louis",
+        "note": "The physicist who argued, with Santhosh Kumar, for an origin in space.",
+        "sources": [
+          "louis"
+        ]
+      },
+      {
+        "id": "dna",
+        "kind": "document",
+        "label": "Later DNA tests",
+        "note": "Found DNA that the space theory had said was missing.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "algae",
+        "kind": "theory",
+        "label": "Algae spores",
+        "note": "The explanation that most of the evidence supports.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "comet",
+        "kind": "theory",
+        "label": "Cells from a comet",
+        "note": "Not confirmed by any independent team.",
+        "sources": [
+          "louis",
+          "wiki"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "dots",
+        "to": "rain",
+        "label": "gave the colour to",
+        "type": "fact"
+      },
+      {
+        "from": "study",
+        "to": "dots",
+        "label": "identified",
+        "type": "fact"
+      },
+      {
+        "from": "study",
+        "to": "trees",
+        "label": "took samples from the",
+        "type": "fact"
+      },
+      {
+        "from": "algae",
+        "to": "dots",
+        "label": "would explain",
+        "type": "theory"
+      },
+      {
+        "from": "trees",
+        "to": "algae",
+        "label": "support the idea of",
+        "type": "theory"
+      },
+      {
+        "from": "louis",
+        "to": "comet",
+        "label": "argued for",
+        "type": "witness"
+      },
+      {
+        "from": "dna",
+        "to": "dots",
+        "label": "found DNA in",
+        "type": "fact"
+      },
+      {
+        "from": "dna",
+        "to": "comet",
+        "label": "counts against",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "How did tonnes of spores get into the clouds at the same time?",
+    "Why does it happen in some years and not in others?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Red rain in Kerala",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Red_rain_in_Kerala"
+    },
+    {
+      "id": "schools",
+      "title": "Red rain in Kerala",
+      "publisher": "Schools Wikipedia Selection, EPFL",
+      "year": "2007",
+      "url": "https://dlab.epfl.ch/wikispeedia/wpcd/wp/r/Red_rain_in_Kerala.htm"
+    },
+    {
+      "id": "louis",
+      "title": "The Red Rain Phenomenon of Kerala and its Possible Extraterrestrial Origin",
+      "publisher": "Astrophysics and Space Science",
+      "year": "2006",
+      "url": "https://ui.adsabs.harvard.edu/abs/2006Ap%26SS.302..175L/abstract"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:WaterSample.jpg",
+      "caption": "Samples of the red rain and the material left behind",
+      "alt": "Two glass bottles of reddish liquid beside a glass dish with a dark red stain"
+    }
+  ],
+  "related": [
+    "jodhpur-boom",
+    "wow-signal"
+  ]
+}

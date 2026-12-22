@@ -1,0 +1,388 @@
+{
+  "slug": "voynich-manuscript",
+  "title": "The book nobody can read",
+  "titleHi": "वह किताब जिसे कोई पढ़ नहीं पाया",
+  "category": "unsolved",
+  "status": "open",
+  "statusNote": "The age of the pages is known. The writing isn't.",
+  "tags": [
+    "manuscript",
+    "code",
+    "language"
+  ],
+  "place": "Villa Mondragone, near Rome",
+  "state": "Lazio",
+  "country": "Italy",
+  "year": 1420,
+  "yearLabel": "Early 1400s",
+  "art": "threads",
+  "question": "Is it a code, a lost language, or nothing at all?",
+  "summary": "About 240 pages of unknown writing, strange plants and star charts. The skin it was written on is about 600 years old. Codebreakers, linguists and computers have all failed to read it.",
+  "sections": [
+    {
+      "heading": "The book",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The Voynich manuscript is kept at Yale University's Beinecke Library. About 240 pages survive out of an estimated 272.",
+          "sources": [
+            "yale",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Almost every page has drawings of plants or scientific diagrams in green, brown, yellow, blue and red.",
+          "sources": [
+            "yale"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It is named after Wilfrid Voynich, a book dealer who bought it in 1912. It was given to Yale in 1969.",
+          "sources": [
+            "yale",
+            "ku"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How old it is",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Scientists at the University of Arizona dated the animal skin pages to between 1404 and 1438.",
+          "sources": [
+            "daily",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Yale's own web page gives a later date for the writing, the end of the 1400s or the 1500s. The dating test covers the skin, not the ink.",
+          "sources": [
+            "beinecke",
+            "daily"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A letter dated 1665 or 1666 came with the book. It says the book once belonged to Emperor Rudolf II.",
+          "sources": [
+            "wiki",
+            "yale"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Trying to read it",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The words follow patterns seen in real languages. Yet the letters are more predictable than in any natural language it has been compared with.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "At least nine claimed solutions have been published since 1921. None has been confirmed by other experts.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In one test, people asked to write meaningless text produced patterns like those in the book.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "The 1600s letter suggests that the author was Roger Bacon, a thinker of the 1200s. The skin is too young for him to have written these pages.",
+          "sources": [
+            "wiki",
+            "daily"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Aliens and time travellers appear in online theories. No evidence is offered for them.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1404 to 1438",
+      "text": "The animals whose skin was used died in these years.",
+      "sources": [
+        "daily",
+        "wiki"
+      ]
+    },
+    {
+      "date": "1639",
+      "text": "The earliest confirmed mention, in a letter by Georg Baresch.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1665 or 1666",
+      "text": "Marci sends the book to Athanasius Kircher in Rome.",
+      "sources": [
+        "wiki",
+        "yale"
+      ]
+    },
+    {
+      "date": "1912",
+      "text": "Wilfrid Voynich buys it near Rome.",
+      "sources": [
+        "daily"
+      ]
+    },
+    {
+      "date": "1969",
+      "text": "It is given to Yale.",
+      "sources": [
+        "ku"
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "Samples are taken for dating.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "code",
+      "name": "A code",
+      "summary": "Real text hidden with a cipher.",
+      "for": [
+        "It was made at a time when secret writing was in use.",
+        "The text looks organised."
+      ],
+      "against": [
+        "It doesn't fit the common ciphers of its time.",
+        "Trained codebreakers have failed."
+      ]
+    },
+    {
+      "id": "language",
+      "name": "An unknown language",
+      "summary": "A real or invented language in its own alphabet.",
+      "for": [
+        "Word patterns look like a language."
+      ],
+      "against": [
+        "The letters are too predictable.",
+        "No other text in this script is known."
+      ]
+    },
+    {
+      "id": "nonsense",
+      "name": "Meaningless writing",
+      "summary": "It was made to look valuable, or was written for its own sake.",
+      "for": [
+        "People can produce similar text without meaning."
+      ],
+      "against": [
+        "It is a lot of careful work for nothing.",
+        "Some researchers see signs of meaning in how words are grouped."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "book",
+        "kind": "object",
+        "label": "The manuscript",
+        "note": "About 240 pages in a script found nowhere else.",
+        "sources": [
+          "yale",
+          "wiki"
+        ],
+        "image": "File:Voynich Manuscript (32).jpg"
+      },
+      {
+        "id": "voy",
+        "kind": "person",
+        "label": "Wilfrid Voynich",
+        "note": "The book dealer who bought it in 1912.",
+        "sources": [
+          "yale"
+        ]
+      },
+      {
+        "id": "rudolf",
+        "kind": "person",
+        "label": "Emperor Rudolf II",
+        "note": "Said to have owned it, according to a letter from the 1660s.",
+        "sources": [
+          "wiki",
+          "yale"
+        ]
+      },
+      {
+        "id": "letter",
+        "kind": "document",
+        "label": "Marci's letter",
+        "note": "Sent with the book to Athanasius Kircher in 1665 or 1666.",
+        "sources": [
+          "wiki",
+          "yale"
+        ]
+      },
+      {
+        "id": "lab",
+        "kind": "document",
+        "label": "The Arizona dating test",
+        "note": "Placed the animal skin between 1404 and 1438.",
+        "sources": [
+          "daily",
+          "wiki"
+        ]
+      },
+      {
+        "id": "yale",
+        "kind": "place",
+        "label": "Beinecke Library, Yale",
+        "note": "Its home since 1969.",
+        "sources": [
+          "ku"
+        ]
+      },
+      {
+        "id": "code",
+        "kind": "theory",
+        "label": "A code",
+        "note": "No key has been found.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "non",
+        "kind": "theory",
+        "label": "Meaningless writing",
+        "note": "People can produce similar patterns without meaning anything.",
+        "sources": [
+          "wiki"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "voy",
+        "to": "book",
+        "label": "bought",
+        "type": "fact"
+      },
+      {
+        "from": "letter",
+        "to": "book",
+        "label": "came with",
+        "type": "fact"
+      },
+      {
+        "from": "letter",
+        "to": "rudolf",
+        "label": "names an earlier owner:",
+        "type": "fact"
+      },
+      {
+        "from": "rudolf",
+        "to": "book",
+        "label": "is said to have owned",
+        "type": "witness"
+      },
+      {
+        "from": "lab",
+        "to": "book",
+        "label": "dated the pages of",
+        "type": "fact"
+      },
+      {
+        "from": "yale",
+        "to": "book",
+        "label": "holds",
+        "type": "fact"
+      },
+      {
+        "from": "code",
+        "to": "book",
+        "label": "may explain",
+        "type": "theory"
+      },
+      {
+        "from": "non",
+        "to": "book",
+        "label": "may explain",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Who wrote it, and where?",
+    "Is the writing as old as the skin?",
+    "Does any other page in this script exist?"
+  ],
+  "sources": [
+    {
+      "id": "yale",
+      "title": "Cipher manuscript, catalogue record",
+      "publisher": "Yale University Library",
+      "year": "",
+      "url": "https://collections.library.yale.edu/catalog/2002046"
+    },
+    {
+      "id": "beinecke",
+      "title": "Voynich Manuscript",
+      "publisher": "Beinecke Rare Book and Manuscript Library",
+      "year": "",
+      "url": "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript"
+    },
+    {
+      "id": "daily",
+      "title": "Mysterious Voynich manuscript dates back to early 15th century, researchers find",
+      "publisher": "University of Arizona via ScienceDaily",
+      "year": "2011",
+      "url": "https://www.sciencedaily.com/releases/2011/02/110210153016.htm"
+    },
+    {
+      "id": "ku",
+      "title": "The mysterious Voynich manuscript: Collaboration yields new insight",
+      "publisher": "University of Copenhagen",
+      "year": "",
+      "url": "https://nors.ku.dk/cc/wednesday-2-april/paula-zyats/"
+    },
+    {
+      "id": "wiki",
+      "title": "Voynich manuscript",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Voynich_manuscript"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Voynich Manuscript (32).jpg",
+      "caption": "A page from the plant section",
+      "alt": "An old page with lines of unknown writing and a drawing of a plant with one blue and four red flowers"
+    }
+  ],
+  "related": [
+    "antikythera-mechanism",
+    "roanoke"
+  ]
+}
