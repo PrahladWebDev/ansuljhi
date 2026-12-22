@@ -27,8 +27,8 @@ Give this to Claude (chat or the CLI on the VPS) with a topic:
 
 - pin `kind`: person, place, document, object, event, theory
 
-- `category`: unsolved, sky, paranormal, ancient
-- `status`: open, disputed, explained, solved
+- `category`: unsolved, sky, paranormal, ancient, crime
+- `status`: open, disputed, explained, solved, court (a court decided it; readers do not vote on these)
 - `art`: peak, lake, waves, rings, threads, ruins
 - `country`: full name in English, such as India or United States. Use International waters for the open sea.
 - `map`: `{ "lat": 26.24, "lng": 73.02 }`, the place most closely tied to the story. Minus is south for `lat` and west for `lng`. Leave `map` out if there is no such place.

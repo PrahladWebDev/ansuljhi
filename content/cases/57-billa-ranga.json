@@ -1,0 +1,390 @@
+{
+  "category": "crime",
+  "slug": "billa-ranga",
+  "title": "The Billa and Ranga case",
+  "titleHi": "बिल्ला और रंगा",
+  "status": "court",
+  "statusNote": "Both men were convicted of murder and hanged in 1982. The courts did not settle which of them did the killing.",
+  "tags": [
+    "delhi",
+    "kidnapping",
+    "murder",
+    "trial"
+  ],
+  "place": "New Delhi",
+  "state": "Delhi",
+  "country": "India",
+  "map": {
+    "lat": 28.6289,
+    "lng": 77.2065
+  },
+  "year": 1978,
+  "yearLabel": "26 August 1978",
+  "art": "threads",
+  "question": "How did two children vanish from a busy Delhi road while people were calling the police?",
+  "summary": "Geeta and Sanjay Chopra set out for a radio programme and never arrived. Passers-by saw them struggling in a car and reported it within minutes. The case shook Delhi, and two men were hanged for the murders.",
+  "sections": [
+    {
+      "heading": "The evening of 26 August",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Geeta Chopra, 16, and her brother Sanjay, 14, left home at Dhaula Kuan at about 6:15 pm. They were due at All India Radio by 7 pm.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A doctor gave them a lift and dropped them at Gole Dak Khana.",
+          "sources": [
+            "hc",
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Passers-by said they saw a boy and a girl struggling inside a mustard-coloured Fiat. One tried to stop it.",
+          "sources": [
+            "wiki",
+            "hc"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "A young engineer followed the car. He lost it when it went through a red light, and he gave the number to the police.",
+          "sources": [
+            "wiki",
+            "hc"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Their father came to collect them at the radio office that night. He was told that they had never arrived.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the police missed",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "One caller gave the number as HRK 8930. The control room wrote down MRK 8930.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The High Court criticised the delay in passing on the reports. It said that the police had shown complete apathy.",
+          "sources": [
+            "hc"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "That same night one of the men was treated at Willingdon Hospital for a head wound, under a false name. Police spoke to both men there and later let them out of sight.",
+          "sources": [
+            "wiki",
+            "hc"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The bodies were found on the Delhi Ridge two days later.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The arrest and the trial",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The stolen car was found in Majlis Park on 31 August with false number plates.",
+          "sources": [
+            "hc",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "On 8 September soldiers on the Kalka Mail recognised the two men near Agra. One had seen a photo in a newspaper.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Kuljeet Singh, called Ranga, and Jasbir Singh, called Billa, were convicted of kidnapping and murder and sentenced to death.",
+          "sources": [
+            "hc",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The Delhi High Court upheld the sentences on 16 November 1979, and the Supreme Court did so on 21 April 1981.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The court did not decide which man did the killing. In law both were responsible.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Both were hanged at Tihar Jail on 31 January 1982.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How they are remembered",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Geeta and Sanjay were given the Kirti Chakra, a national award for bravery, in 1981.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Two national bravery awards for children carry their names. They began in 1978.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "26 August 1978",
+      "text": "The children are taken.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "28 August 1978",
+      "text": "Their bodies are found on the Ridge.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "8 September 1978",
+      "text": "The two men are caught on a train.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "16 November 1979",
+      "text": "The High Court upholds the death sentences.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "31 January 1982",
+      "text": "Both men are hanged.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "case",
+      "name": "What the prosecution proved",
+      "summary": "The two men took the children and killed them.",
+      "for": [
+        "Fingerprints, hair and blood in the car.",
+        "Hospital records and an X-ray placed them in Delhi that night.",
+        "Hotel registers and witnesses tracked their movements."
+      ],
+      "against": [
+        "The courts left open who did the killing."
+      ]
+    },
+    {
+      "id": "defence",
+      "name": "What the men said",
+      "summary": "They denied it and took back their confessions.",
+      "for": [
+        "Billa named witnesses who, he said, had seen him in Bombay.",
+        "Ranga said that evidence was planted."
+      ],
+      "against": [
+        "The court found the Bombay story false.",
+        "The hospital record put Billa in Delhi that night."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "radio",
+        "kind": "place",
+        "label": "All India Radio",
+        "note": "The children were due here by 7 pm.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Akashvani Bhavan in New Delhi.jpg"
+      },
+      {
+        "id": "kids",
+        "kind": "person",
+        "label": "Geeta and Sanjay",
+        "note": "16 and 14 years old.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "gole",
+        "kind": "place",
+        "label": "Gole Dak Khana",
+        "note": "Where the lift ended.",
+        "sources": [
+          "hc"
+        ]
+      },
+      {
+        "id": "fiat",
+        "kind": "object",
+        "label": "The mustard Fiat",
+        "note": "Stolen, with false plates.",
+        "sources": [
+          "hc"
+        ]
+      },
+      {
+        "id": "call",
+        "kind": "event",
+        "label": "The first calls",
+        "note": "Made within minutes.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "hosp",
+        "kind": "document",
+        "label": "The hospital record",
+        "note": "A false name and an X-ray.",
+        "sources": [
+          "hc"
+        ]
+      },
+      {
+        "id": "train",
+        "kind": "place",
+        "label": "The Kalka Mail",
+        "note": "Soldiers caught them here.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "men",
+        "kind": "person",
+        "label": "Ranga and Billa",
+        "note": "Convicted and hanged.",
+        "sources": [
+          "hc"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "kids",
+        "to": "radio",
+        "label": "were going to",
+        "type": "fact"
+      },
+      {
+        "from": "kids",
+        "to": "gole",
+        "label": "were dropped at",
+        "type": "fact"
+      },
+      {
+        "from": "call",
+        "to": "fiat",
+        "label": "reported",
+        "type": "fact"
+      },
+      {
+        "from": "kids",
+        "to": "fiat",
+        "label": "were seen in",
+        "type": "witness"
+      },
+      {
+        "from": "fiat",
+        "to": "men",
+        "label": "had fingerprints of",
+        "type": "fact"
+      },
+      {
+        "from": "hosp",
+        "to": "men",
+        "label": "places in Delhi",
+        "type": "fact"
+      },
+      {
+        "from": "train",
+        "to": "men",
+        "label": "is where they caught",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "Would a correct number and a faster reply have saved them?",
+    "Which of the two men did the killing?"
+  ],
+  "sources": [
+    {
+      "id": "hc",
+      "title": "State v. Jasbir Singh alias Billa and Kuljeet Singh alias Ranga",
+      "publisher": "Delhi High Court, on Indian Kanoon",
+      "year": "1979",
+      "url": "https://indiankanoon.org/doc/1359524/"
+    },
+    {
+      "id": "wiki",
+      "title": "Geeta and Sanjay Chopra kidnapping case",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Geeta_and_Sanjay_Chopra_kidnapping_case"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Akashvani Bhavan in New Delhi.jpg",
+      "caption": "All India Radio in New Delhi, where the children were expected",
+      "alt": "City view over green trees, with a tall radio mast on a grey and red office block"
+    }
+  ],
+  "related": [
+    "raman-raghav",
+    "nanavati-case"
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "category": "crime",
+  "slug": "stoneman",
+  "title": "The Stoneman of Calcutta",
+  "titleHi": "स्टोनमैन",
+  "status": "open",
+  "statusNote": "Nobody has ever been charged. Police could not say if it was one killer or several.",
+  "tags": [
+    "kolkata",
+    "mumbai",
+    "serial killer"
+  ],
+  "place": "Central Kolkata",
+  "state": "West Bengal",
+  "country": "India",
+  "map": {
+    "lat": 22.5851,
+    "lng": 88.3468
+  },
+  "year": 1989,
+  "yearLabel": "1989",
+  "art": "threads",
+  "question": "Who was killing people as they slept on the streets of Calcutta?",
+  "summary": "In 1989 people who slept alone on the pavements of Calcutta were killed at night, each with a heavy stone. A few years earlier the same thing had happened in Bombay. Nobody was ever charged for either.",
+  "sections": [
+    {
+      "heading": "Calcutta, 1989",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The first death was in June 1989. Twelve more murders followed over the next six months.",
+          "sources": [
+            "hm",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Another account counts at least 12 deaths, from June 1989 to February 1990.",
+          "sources": [
+            "home"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "All the victims were homeless and slept alone in badly lit places. Most were killed in central Calcutta, near the Howrah Bridge.",
+          "sources": [
+            "wiki",
+            "hm"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The weapon was always a heavy stone or a slab of concrete. There were no witnesses.",
+          "sources": [
+            "home"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Newspapers in the city gave the killer the name Stoneman.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Bombay, a few years before",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "From 1985 twelve similar murders took place around Sion and King's Circle in Bombay.",
+          "sources": [
+            "wiki",
+            "hm"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They stopped by the middle of 1988. That case is unsolved too.",
+          "sources": [
+            "hm"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "No link between the two cities has ever been confirmed.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Who was it?",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Nobody was charged. Police could not tell whether one person or a group was behind the murders.",
+          "sources": [
+            "hm"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "The same person may have moved from Bombay to Calcutta.",
+          "sources": [
+            "wiki",
+            "hm"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Some of the murders may be the work of people copying the first ones.",
+          "sources": [
+            "lv"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1985",
+      "text": "The first of twelve murders in Bombay.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "Mid-1988",
+      "text": "The Bombay murders stop.",
+      "sources": [
+        "hm"
+      ]
+    },
+    {
+      "date": "June 1989",
+      "text": "The first death in Calcutta.",
+      "sources": [
+        "hm"
+      ]
+    },
+    {
+      "date": "Early 1990",
+      "text": "The Calcutta murders have stopped.",
+      "sources": [
+        "home"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "one",
+      "name": "One killer in two cities",
+      "summary": "He left Bombay and went on in Calcutta.",
+      "for": [
+        "The same weapon and the same kind of victim.",
+        "Bombay stopped before Calcutta began."
+      ],
+      "against": [
+        "No evidence ties the two series together."
+      ]
+    },
+    {
+      "id": "two",
+      "name": "Two different killers",
+      "summary": "The cities are far apart and the cases are separate.",
+      "for": [
+        "About a year lies between them.",
+        "News of the first could have given someone the idea."
+      ],
+      "against": [
+        "The likeness is very strong."
+      ]
+    },
+    {
+      "id": "group",
+      "name": "A group or copycats",
+      "summary": "Several people were behind the Calcutta murders.",
+      "for": [
+        "Police never ruled it out."
+      ],
+      "against": [
+        "Nobody has ever named a group or a reason."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "cal",
+        "kind": "place",
+        "label": "Central Calcutta",
+        "note": "Most victims were near the bridge.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Howrah bridge of Kolkata at night in May 2005.jpg"
+      },
+      {
+        "id": "bom",
+        "kind": "place",
+        "label": "Sion and King's Circle",
+        "note": "Twelve murders in Bombay.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "stone",
+        "kind": "object",
+        "label": "The stone",
+        "note": "The same weapon each time.",
+        "sources": [
+          "home"
+        ]
+      },
+      {
+        "id": "vic",
+        "kind": "person",
+        "label": "The victims",
+        "note": "Homeless people, asleep and alone.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "press",
+        "kind": "document",
+        "label": "The newspapers",
+        "note": "They made up the name.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "one",
+        "kind": "theory",
+        "label": "One killer",
+        "note": "Moved between cities.",
+        "sources": []
+      },
+      {
+        "id": "copy",
+        "kind": "theory",
+        "label": "Copycats",
+        "note": "Followed the news.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "vic",
+        "to": "cal",
+        "label": "slept in",
+        "type": "fact"
+      },
+      {
+        "from": "vic",
+        "to": "bom",
+        "label": "slept in",
+        "type": "fact"
+      },
+      {
+        "from": "stone",
+        "to": "cal",
+        "label": "was used in",
+        "type": "fact"
+      },
+      {
+        "from": "stone",
+        "to": "one",
+        "label": "hints at",
+        "type": "theory"
+      },
+      {
+        "from": "bom",
+        "to": "one",
+        "label": "came first in",
+        "type": "theory"
+      },
+      {
+        "from": "press",
+        "to": "copy",
+        "label": "may have inspired",
+        "type": "theory"
+      },
+      {
+        "from": "copy",
+        "to": "cal",
+        "label": "may explain some in",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Were Bombay and Calcutta linked?",
+    "Why did the murders stop?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Stoneman",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Stoneman"
+    },
+    {
+      "id": "home",
+      "title": "Stoneman: the 1980s serial killer who killed a dozen homeless people in Kolkata",
+      "publisher": "Homegrown",
+      "year": "",
+      "url": "https://homegrown.co.in/homegrown-voices/stoneman-the-1980s-serial-killer-who-killed-a-dozen-homeless-people-in-kolkata"
+    },
+    {
+      "id": "hm",
+      "title": "Stoneman",
+      "publisher": "Historic Mysteries",
+      "year": "",
+      "url": "https://www.historicmysteries.com/major-crimes/stoneman/28378/"
+    },
+    {
+      "id": "lv",
+      "title": "10 more serial killers who were never identified",
+      "publisher": "Listverse",
+      "year": "2013",
+      "url": "https://listverse.com/2013/07/13/10-more-serial-killers-who-were-never-identified"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Howrah bridge of Kolkata at night in May 2005.jpg",
+      "caption": "The Howrah Bridge at night. Most of the murders were near it",
+      "alt": "Long steel bridge lit pink over dark water, with a small boat tied up in front"
+    }
+  ],
+  "related": [
+    "raman-raghav",
+    "jack-the-ripper"
+  ]
+}

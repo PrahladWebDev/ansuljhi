@@ -1,0 +1,354 @@
+{
+  "category": "crime",
+  "slug": "zodiac-killer",
+  "title": "The Zodiac Killer",
+  "titleHi": "ज़ोडियक किलर",
+  "status": "open",
+  "statusNote": "His longest-hidden code was broken in 2020. It didn't say who he was.",
+  "tags": [
+    "california",
+    "cipher",
+    "serial killer",
+    "fbi"
+  ],
+  "place": "San Francisco",
+  "state": "California",
+  "country": "United States",
+  "map": {
+    "lat": 37.7887,
+    "lng": -122.4571
+  },
+  "year": 1969,
+  "yearLabel": "1968 to 1969",
+  "art": "rings",
+  "question": "Who wrote the coded letters, and what do the last two say?",
+  "summary": "A killer in California sent letters and puzzles to newspapers. One code was broken in days by a couple at home. Another took 51 years. Two are still unread, and nobody knows his name.",
+  "sections": [
+    {
+      "heading": "The attacks",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Four attacks between December 1968 and October 1969 are confirmed. Five people died and two survived.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The last was a taxi driver, shot in San Francisco on 11 October 1969. Witnesses helped the police to draw a man's face.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The codes",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "On 1 August 1969 three newspapers each got a letter with part of a code. Donald and Bettye Harden of Salinas solved it within days.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A second code of 340 signs reached the San Francisco Chronicle in November 1969.",
+          "sources": [
+            "wiki",
+            "reg"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "David Oranchak, Sam Blake and Jarl Van Eycke solved it on 5 December 2020. The FBI confirmed the answer.",
+          "sources": [
+            "reg",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It gave no clue to his name.",
+          "sources": [
+            "abc",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Two short codes from 1970 are still unsolved.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where the case stands",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Police publicly named only one suspect. He denied it, was never charged and is dead. A partial DNA profile from 2002 did not match him.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "That DNA may have come from someone who only touched the stamp.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In December 2020 the FBI said that the investigation was still going on.",
+          "sources": [
+            "abc"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In his last known letter, in 1974, he claimed 37 victims.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Books and films name many other men. None has been proved, so this file names nobody.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "20 December 1968",
+      "text": "The first confirmed attack.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1 August 1969",
+      "text": "The first coded letters.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "11 October 1969",
+      "text": "The last confirmed attack.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "29 January 1974",
+      "text": "The last known letter.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "5 December 2020",
+      "text": "The 340-sign code is solved.",
+      "sources": [
+        "reg"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "known",
+      "name": "Police met him and let him go",
+      "summary": "He was among the men they looked at.",
+      "for": [
+        "Police looked at a large number of men."
+      ],
+      "against": [
+        "Partial DNA did not match the one man they named."
+      ]
+    },
+    {
+      "id": "unknown",
+      "name": "He was never on any list",
+      "summary": "He stopped, moved away or died.",
+      "for": [
+        "No confirmed attack came after 1969.",
+        "The letters stopped in 1974."
+      ],
+      "against": [
+        "No body, home or belongings have been tied to him."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "sketch",
+        "kind": "document",
+        "label": "The police sketch",
+        "note": "From witnesses in San Francisco.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Zodiac-Killer.jpg"
+      },
+      {
+        "id": "lets",
+        "kind": "document",
+        "label": "The letters",
+        "note": "Sent to newspapers.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "c408",
+        "kind": "document",
+        "label": "The first code",
+        "note": "Solved within days.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "c340",
+        "kind": "document",
+        "label": "The 340 code",
+        "note": "Solved after 51 years.",
+        "sources": [
+          "reg"
+        ],
+        "image": "File:Zodiac Z340 cipher key.png"
+      },
+      {
+        "id": "hard",
+        "kind": "person",
+        "label": "The Hardens",
+        "note": "They solved the first at home.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "trio",
+        "kind": "person",
+        "label": "Three code breakers",
+        "note": "From three countries.",
+        "sources": [
+          "reg"
+        ]
+      },
+      {
+        "id": "two",
+        "kind": "document",
+        "label": "Two short codes",
+        "note": "Still unread.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "unknown",
+        "kind": "theory",
+        "label": "Never on any list",
+        "note": "Would explain the silence.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "lets",
+        "to": "c408",
+        "label": "carried",
+        "type": "fact"
+      },
+      {
+        "from": "lets",
+        "to": "c340",
+        "label": "carried",
+        "type": "fact"
+      },
+      {
+        "from": "lets",
+        "to": "two",
+        "label": "carried",
+        "type": "fact"
+      },
+      {
+        "from": "hard",
+        "to": "c408",
+        "label": "solved",
+        "type": "fact"
+      },
+      {
+        "from": "trio",
+        "to": "c340",
+        "label": "solved",
+        "type": "fact"
+      },
+      {
+        "from": "sketch",
+        "to": "unknown",
+        "label": "has matched nobody",
+        "type": "theory"
+      },
+      {
+        "from": "two",
+        "to": "unknown",
+        "label": "might settle",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "What do the last two codes say?",
+    "Is the DNA really his?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Zodiac Killer",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Zodiac_Killer"
+    },
+    {
+      "id": "reg",
+      "title": "FBI confirms Zodiac Killer's 340 cipher solved by trio of code breakers",
+      "publisher": "The Register",
+      "year": "2020",
+      "url": "https://www.theregister.com/2020/12/12/zodiac_killers_cipher_solved/"
+    },
+    {
+      "id": "abc",
+      "title": "Zodiac Killer's 340 Cipher reportedly solved by code experts",
+      "publisher": "ABC7 News",
+      "year": "2020",
+      "url": "https://abc7news.com/post/the-zodiac-killer-340-cipher-cypher/8694192/"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Zodiac-Killer.jpg",
+      "caption": "The police sketch from October 1969",
+      "alt": "Pencil sketch of a man with short hair and thick-framed glasses"
+    },
+    {
+      "commons": "File:Zodiac Z340 cipher key.png",
+      "caption": "The key to the 340-sign code, as solved in 2020",
+      "alt": "Letters A to Z in green with rows of odd black symbols under them"
+    }
+  ],
+  "related": [
+    "jack-the-ripper",
+    "voynich-manuscript",
+    "db-cooper"
+  ]
+}

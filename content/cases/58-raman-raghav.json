@@ -1,0 +1,346 @@
+{
+  "category": "crime",
+  "slug": "raman-raghav",
+  "title": "Raman Raghav, the man who walked at night",
+  "titleHi": "रमन राघव",
+  "status": "court",
+  "statusNote": "Convicted in 1969. The High Court later spared his life because of mental illness.",
+  "tags": [
+    "mumbai",
+    "serial killer",
+    "trial"
+  ],
+  "place": "Mumbai suburbs",
+  "state": "Maharashtra",
+  "country": "India",
+  "map": {
+    "lat": 19.186,
+    "lng": 72.8486
+  },
+  "year": 1968,
+  "yearLabel": "1965 to 1968",
+  "art": "threads",
+  "question": "How many people did he kill, and could he understand what he did?",
+  "summary": "People who slept on Mumbai's pavements were being killed at night. A sub-inspector recognised a man from old descriptions and stopped him. He later confessed to 41 murders. Then doctors argued over his mind.",
+  "sections": [
+    {
+      "heading": "Fear in the city",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 1965 and 1966, 19 people were attacked at night in the eastern suburbs. Nine of them died.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Police suspected Raman Raghav then, but let him go because they had no solid evidence.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In August 1968 almost a dozen more people were killed on the edge of the city.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The victims were homeless people and pavement dwellers.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The arrest",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Sub-inspector Alex Fialho recognised him from descriptions on 27 August 1968 and stopped him, with two witnesses.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Ramakant Kulkarni of the Crime Branch led the investigation. Fingerprints matched old police records.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Officers said that he refused to talk until they brought him chicken to eat.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He confessed to 41 murders. He also led police around the city and showed them where he had hidden an iron rod.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A question of the mind",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The police surgeon watched him for about a month and found him fit for trial.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A hospital psychiatrist called by the defence found that he had chronic paranoid schizophrenia.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He pleaded guilty, was sentenced to death on 13 August 1969 and chose not to appeal.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A board of three psychiatrists found that he had lasting delusions. On 4 August 1987 the sentence was changed to life in prison.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He was treated in Pune and died of kidney failure on 7 April 1995.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1965 to 1966",
+      "text": "The first attacks.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "August 1968",
+      "text": "The killings start again.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "27 August 1968",
+      "text": "He is arrested.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "13 August 1969",
+      "text": "He is sentenced to death.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "4 August 1987",
+      "text": "The sentence becomes life in prison.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "7 April 1995",
+      "text": "He dies in Pune.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "fit",
+      "name": "Fit for trial",
+      "summary": "He knew what he was doing and that it was wrong.",
+      "for": [
+        "The police surgeon found no serious illness.",
+        "He had hidden a rod and later showed police where."
+      ],
+      "against": [
+        "A defence psychiatrist and a later medical board found a serious illness."
+      ]
+    },
+    {
+      "id": "ill",
+      "name": "Too ill to be hanged",
+      "summary": "Delusions ruled his mind.",
+      "for": [
+        "A board of three psychiatrists agreed.",
+        "The High Court accepted its report."
+      ],
+      "against": [
+        "The trial court had found him responsible."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "raghav",
+        "kind": "person",
+        "label": "Raman Raghav",
+        "note": "Born in 1929 in Tamil Nadu.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "subs",
+        "kind": "place",
+        "label": "The suburbs",
+        "note": "Where the attacks took place.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "fialho",
+        "kind": "person",
+        "label": "Alex Fialho",
+        "note": "The officer who recognised him.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "prints",
+        "kind": "document",
+        "label": "Fingerprints",
+        "note": "Matched old records.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "conf",
+        "kind": "document",
+        "label": "The confession",
+        "note": "41 murders.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "court",
+        "kind": "place",
+        "label": "Bombay High Court",
+        "note": "Ordered a medical board.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Mumbai 03-2016 40 Bombay High Court.jpg"
+      },
+      {
+        "id": "board",
+        "kind": "document",
+        "label": "The doctors' report",
+        "note": "Lasting delusions.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "ill",
+        "kind": "theory",
+        "label": "Too ill to be hanged",
+        "note": "Accepted in 1987.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "fialho",
+        "to": "raghav",
+        "label": "recognised",
+        "type": "fact"
+      },
+      {
+        "from": "prints",
+        "to": "raghav",
+        "label": "identified",
+        "type": "fact"
+      },
+      {
+        "from": "raghav",
+        "to": "conf",
+        "label": "gave",
+        "type": "fact"
+      },
+      {
+        "from": "conf",
+        "to": "subs",
+        "label": "led police across",
+        "type": "fact"
+      },
+      {
+        "from": "court",
+        "to": "board",
+        "label": "asked for",
+        "type": "fact"
+      },
+      {
+        "from": "board",
+        "to": "ill",
+        "label": "supports",
+        "type": "fact"
+      },
+      {
+        "from": "ill",
+        "to": "raghav",
+        "label": "saved the life of",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "Was 41 the true number?",
+    "Why did changing the sentence take until 1987?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Raman Raghav",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Raman_Raghav"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Mumbai 03-2016 40 Bombay High Court.jpg",
+      "caption": "The Bombay High Court",
+      "alt": "Dark stone court building with a steep red roof, four pointed towers and an Indian flag"
+    }
+  ],
+  "related": [
+    "stoneman",
+    "billa-ranga"
+  ]
+}

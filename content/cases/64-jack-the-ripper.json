@@ -1,0 +1,330 @@
+{
+  "category": "crime",
+  "slug": "jack-the-ripper",
+  "title": "Jack the Ripper",
+  "titleHi": "जैक द रिपर",
+  "status": "open",
+  "statusNote": "Police spoke to more than 2,000 people. The killer was never identified.",
+  "tags": [
+    "london",
+    "serial killer",
+    "police"
+  ],
+  "place": "Whitechapel, London",
+  "state": "England",
+  "country": "United Kingdom",
+  "map": {
+    "lat": 51.5195,
+    "lng": -0.0655
+  },
+  "year": 1888,
+  "yearLabel": "Autumn 1888",
+  "art": "threads",
+  "question": "Who haunted the streets of Whitechapel in the autumn of 1888?",
+  "summary": "Five women were murdered in a poor part of London within ten weeks. Letters to the press and police gave the killer a name. More than a century later nobody knows who he was, whatever the headlines say.",
+  "sections": [
+    {
+      "heading": "Ten weeks",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Five murders are usually linked: Mary Ann Nichols, Annie Chapman, Elizabeth Stride, Catherine Eddowes and Mary Jane Kelly.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They took place between 31 August and 9 November 1888, in and around Whitechapel.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Two of the women were killed on the same night, 30 September.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The hunt",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Police spoke to more than 2,000 people, looked into more than 300 and detained 80.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A man known as Leather Apron was arrested. He had an alibi, and the inspector reported that there was no evidence against him.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The name Jack the Ripper comes from a letter dated 25 September 1888.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Many people at the time thought that the letter was a hoax.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Has DNA solved it?",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "A study of a shawl said that it pointed to one of the men the police suspected.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Other scientists could not repeat the result, and the original data could not be found.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2024 the Journal of Forensic Sciences published a formal expression of concern about the study.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Artists, doctors and others have been accused in books. The evidence is weak, so this file names none of them.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "31 August 1888",
+      "text": "The first of the five murders.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "25 September 1888",
+      "text": "The date on the letter that gave the name.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "30 September 1888",
+      "text": "Two murders in one night.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "9 November 1888",
+      "text": "The last of the five.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "A journal raises doubts about the DNA study.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "local",
+      "name": "A local man nobody noticed",
+      "summary": "He lived nearby and could slip home.",
+      "for": [
+        "All five murders were within a small area.",
+        "He was never caught, though more than 2,000 people were interviewed."
+      ],
+      "against": [
+        "Nothing ties any known man to the murders."
+      ]
+    },
+    {
+      "id": "more",
+      "name": "Not one killer for all five",
+      "summary": "Some of the murders may be separate crimes.",
+      "for": [
+        "The killer was never identified, so nobody can be sure.",
+        "No evidence links any one man to all five."
+      ],
+      "against": [
+        "The dates and places are very close together."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "wh",
+        "kind": "place",
+        "label": "Whitechapel",
+        "note": "A poor and crowded district.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "five",
+        "kind": "person",
+        "label": "The five women",
+        "note": "Killed between August and November.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "letter",
+        "kind": "document",
+        "label": "The letter",
+        "note": "It gave the killer a name.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "cartoon",
+        "kind": "document",
+        "label": "The Punch drawing",
+        "note": "September 1888.",
+        "sources": [
+          "punch"
+        ],
+        "image": "File:John Tenniel - Punch - The Nemesis of Neglect.jpg"
+      },
+      {
+        "id": "police",
+        "kind": "event",
+        "label": "The police hunt",
+        "note": "2,000 people questioned.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "shawl",
+        "kind": "object",
+        "label": "The shawl",
+        "note": "A disputed DNA test.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "local",
+        "kind": "theory",
+        "label": "A local man",
+        "note": "Never named.",
+        "sources": []
+      },
+      {
+        "id": "more",
+        "kind": "theory",
+        "label": "More than one killer",
+        "note": "Some of the five may be separate.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "five",
+        "to": "wh",
+        "label": "lived and died in",
+        "type": "fact"
+      },
+      {
+        "from": "police",
+        "to": "wh",
+        "label": "searched",
+        "type": "fact"
+      },
+      {
+        "from": "letter",
+        "to": "police",
+        "label": "was sent during",
+        "type": "fact"
+      },
+      {
+        "from": "cartoon",
+        "to": "wh",
+        "label": "was about",
+        "type": "fact"
+      },
+      {
+        "from": "shawl",
+        "to": "five",
+        "label": "is said to belong to one of",
+        "type": "theory"
+      },
+      {
+        "from": "local",
+        "to": "five",
+        "label": "may have killed",
+        "type": "theory"
+      },
+      {
+        "from": "more",
+        "to": "five",
+        "label": "may explain some of",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Did the killer write any of the letters?",
+    "Why did the murders stop?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Jack the Ripper",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Jack_the_Ripper"
+    },
+    {
+      "id": "punch",
+      "title": "The Nemesis of Neglect, by John Tenniel",
+      "publisher": "Punch, on Wikimedia Commons",
+      "year": "1888",
+      "url": "https://commons.wikimedia.org/wiki/File:John_Tenniel_-_Punch_-_The_Nemesis_of_Neglect.jpg"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:John Tenniel - Punch - The Nemesis of Neglect.jpg",
+      "caption": "Crime as a phantom in the slums. Punch magazine, 29 September 1888",
+      "alt": "Old ink drawing of a ghostly figure in a sheet with a knife, drifting through a dark alley"
+    }
+  ],
+  "related": [
+    "stoneman",
+    "zodiac-killer"
+  ]
+}

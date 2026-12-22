@@ -1,0 +1,338 @@
+{
+  "category": "crime",
+  "slug": "gardner-museum-theft",
+  "title": "The empty frames of the Gardner Museum",
+  "titleHi": "ख़ाली फ़्रेम",
+  "status": "open",
+  "statusNote": "In 2013 the FBI said that it knew who the thieves were. The art is still missing.",
+  "tags": [
+    "boston",
+    "art",
+    "theft",
+    "fbi"
+  ],
+  "place": "Boston",
+  "state": "Massachusetts",
+  "country": "United States",
+  "map": {
+    "lat": 42.3382,
+    "lng": -71.0991
+  },
+  "year": 1990,
+  "yearLabel": "18 March 1990",
+  "art": "ruins",
+  "question": "Where are thirteen works of art that vanished in 81 minutes?",
+  "summary": "Two men dressed as police rang the bell of a Boston museum at night. By morning a Vermeer, works by Rembrandt and others were gone. The museum still hangs the empty frames.",
+  "sections": [
+    {
+      "heading": "81 minutes",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "At 1:24 am on 18 March 1990 a guard let in two men in police uniform. They said that they had come about a disturbance.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They tied up both guards in the basement and stayed for 81 minutes.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They took 13 works, including The Concert by Vermeer and The Storm on the Sea of Galilee by Rembrandt.",
+          "sources": [
+            "wiki",
+            "fbi"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They also took an eagle from a Napoleonic flagpole and an old Chinese vessel, but left a famous Titian upstairs.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The search",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The FBI put the value at 200 million dollars in 1990 and 500 million by 2000.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2013 the FBI said that it knew the thieves were part of a criminal group from the north-east United States. It gave no names.",
+          "sources": [
+            "fbi"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It believed that the art went to Connecticut and Philadelphia, and that some was offered for sale there about ten years before.",
+          "sources": [
+            "fbi"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2015 it said that both thieves were dead.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The museum offers a reward of 10 million dollars.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Theories",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "The art may have been taken to trade for a prisoner's release.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The FBI looked for a link to Irish militants and found no evidence.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "One guard was suspected for years because he had opened the door. He always said that he was innocent and was never charged.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "18 March 1990",
+      "text": "The theft.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "18 March 2013",
+      "text": "The FBI says that it knows who did it.",
+      "sources": [
+        "fbi"
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "It says that both thieves are dead.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "The reward goes up to 10 million dollars.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "mob",
+      "name": "A local crime group",
+      "summary": "The thieves worked for gangsters who then couldn't sell the art.",
+      "for": [
+        "The FBI says so.",
+        "Some of it was seen for sale in Philadelphia, the FBI believes."
+      ],
+      "against": [
+        "Nothing has been recovered."
+      ]
+    },
+    {
+      "id": "inside",
+      "name": "Help from inside",
+      "summary": "Someone who knew the museum helped.",
+      "for": [
+        "The thieves knew how to get in.",
+        "They took their time."
+      ],
+      "against": [
+        "Nobody from the museum was ever charged."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "museum",
+        "kind": "place",
+        "label": "The Gardner Museum",
+        "note": "The frames still hang there.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Empty Frames at Isabella Stewart Gardner Museum.jpg"
+      },
+      {
+        "id": "storm",
+        "kind": "object",
+        "label": "The Storm on the Sea of Galilee",
+        "note": "A painting by Rembrandt.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Rembrandt Christ in the Storm on the Lake of Galilee.jpg"
+      },
+      {
+        "id": "concert",
+        "kind": "object",
+        "label": "The Concert",
+        "note": "A painting by Vermeer.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "men",
+        "kind": "person",
+        "label": "Two men in uniform",
+        "note": "They said they were police.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "fbi",
+        "kind": "document",
+        "label": "The FBI statement",
+        "note": "Knew the group, gave no names.",
+        "sources": [
+          "fbi"
+        ]
+      },
+      {
+        "id": "phil",
+        "kind": "place",
+        "label": "Philadelphia",
+        "note": "Where some was offered.",
+        "sources": [
+          "fbi"
+        ]
+      },
+      {
+        "id": "mob",
+        "kind": "theory",
+        "label": "A crime group",
+        "note": "What the FBI believes.",
+        "sources": []
+      },
+      {
+        "id": "inside",
+        "kind": "theory",
+        "label": "Help from inside",
+        "note": "Never shown.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "men",
+        "to": "museum",
+        "label": "talked their way into",
+        "type": "fact"
+      },
+      {
+        "from": "storm",
+        "to": "museum",
+        "label": "was taken from",
+        "type": "fact"
+      },
+      {
+        "from": "concert",
+        "to": "museum",
+        "label": "was taken from",
+        "type": "fact"
+      },
+      {
+        "from": "fbi",
+        "to": "mob",
+        "label": "points to",
+        "type": "fact"
+      },
+      {
+        "from": "mob",
+        "to": "men",
+        "label": "may have sent",
+        "type": "theory"
+      },
+      {
+        "from": "fbi",
+        "to": "phil",
+        "label": "traces the art to",
+        "type": "fact"
+      },
+      {
+        "from": "inside",
+        "to": "men",
+        "label": "may have helped",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Where is the art now?",
+    "Why did they leave a famous Titian behind?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Isabella Stewart Gardner Museum theft",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft"
+    },
+    {
+      "id": "fbi",
+      "title": "FBI provides new information regarding the 1990 Isabella Stewart Gardner Museum art heist",
+      "publisher": "FBI Boston",
+      "year": "2013",
+      "url": "https://archives.fbi.gov/archives/boston/press-releases/2013/fbi-provides-new-information-regarding-the-1990-isabella-stewart-gardner-museum-art-heist"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Empty Frames at Isabella Stewart Gardner Museum.jpg",
+      "caption": "An empty frame still hangs where the Rembrandt was",
+      "alt": "Green papered room with an empty gold frame between two old portraits, above three pink chairs"
+    },
+    {
+      "commons": "File:Rembrandt Christ in the Storm on the Lake of Galilee.jpg",
+      "caption": "The missing Rembrandt",
+      "alt": "Oil painting of a small ship tipped up by a huge wave, with frightened men holding on"
+    }
+  ],
+  "related": [
+    "opera-house-heist",
+    "db-cooper"
+  ]
+}

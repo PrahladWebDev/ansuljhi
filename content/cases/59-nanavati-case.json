@@ -1,0 +1,341 @@
+{
+  "category": "crime",
+  "slug": "nanavati-case",
+  "title": "The naval officer and the jury: the Nanavati case",
+  "titleHi": "नानावटी केस",
+  "status": "court",
+  "statusNote": "A jury said not guilty. The High Court said murder, and the Supreme Court agreed. Then he was pardoned.",
+  "tags": [
+    "mumbai",
+    "navy",
+    "jury",
+    "trial"
+  ],
+  "place": "Mumbai",
+  "state": "Maharashtra",
+  "country": "India",
+  "map": {
+    "lat": 18.9595,
+    "lng": 72.8075
+  },
+  "year": 1959,
+  "yearLabel": "27 April 1959",
+  "art": "waves",
+  "question": "Three shots in a bedroom: a plan, or a moment of rage?",
+  "summary": "A navy commander learned that his wife loved his friend. Hours later the friend was dead, and the commander walked into a police office. The jury and the judges saw two different stories.",
+  "sections": [
+    {
+      "heading": "One afternoon",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "On 27 April 1959 Commander Kawas Nanavati's wife told him that she loved his friend Prem Ahuja.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He dropped his family at the Metro Cinema. Then he collected a pistol and six bullets from his base, giving a false reason.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He went to Ahuja's flat. Three shots were fired and Ahuja died.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He reported to the navy's Provost Marshal and then gave himself up to the police.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Two stories in court",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "The defence said that the two men struggled and the gun went off by accident.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "The prosecution said that he had planned it. Ahuja's towel was still in place, which didn't suit a struggle.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The jury found him not guilty by eight votes to one.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The judge thought that no reasonable jury could decide that. He sent the case to the Bombay High Court.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The end of the case",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The High Court found him guilty of murder and gave him life in prison. The Supreme Court upheld this on 24 November 1961.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The weekly Blitz campaigned for him, and many people took his side.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "After about three years he was pardoned by the governor, Vijaya Lakshmi Pandit. Ahuja's sister had agreed in writing.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The family moved to Canada, where he died in 2003.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Jury trials were phased out in India soon after. This is often called the last one, but that isn't correct.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "27 April 1959",
+      "text": "Prem Ahuja is shot.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "24 November 1961",
+      "text": "The Supreme Court upholds the conviction.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1973",
+      "text": "A new law leaves jury trials out.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "24 July 2003",
+      "text": "Nanavati dies in Canada.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "plan",
+      "name": "What the higher courts found",
+      "summary": "He went there meaning to kill.",
+      "for": [
+        "He gave a false reason to get the gun.",
+        "The towel suggests that there was no struggle.",
+        "He went to the base for the gun first."
+      ],
+      "against": [
+        "He gave himself up at once."
+      ]
+    },
+    {
+      "id": "rage",
+      "name": "What the defence said",
+      "summary": "It was an accident during a sudden fight.",
+      "for": [
+        "He had just heard painful news.",
+        "The jury believed it, eight to one."
+      ],
+      "against": [
+        "The High Court and the Supreme Court rejected it."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "nan",
+        "kind": "person",
+        "label": "Kawas Nanavati",
+        "note": "A commander in the Indian Navy.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "ahuja",
+        "kind": "person",
+        "label": "Prem Ahuja",
+        "note": "His friend, who was killed.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "gun",
+        "kind": "object",
+        "label": "The pistol",
+        "note": "Taken from the base.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "towel",
+        "kind": "object",
+        "label": "The towel",
+        "note": "Still in place.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "jury",
+        "kind": "event",
+        "label": "The jury's verdict",
+        "note": "Not guilty, 8 to 1.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "hc",
+        "kind": "place",
+        "label": "Bombay High Court",
+        "note": "Guilty of murder.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Mumbai 03-2016 40 Bombay High Court.jpg"
+      },
+      {
+        "id": "blitz",
+        "kind": "document",
+        "label": "Blitz",
+        "note": "The weekly that backed him.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "pardon",
+        "kind": "document",
+        "label": "The pardon",
+        "note": "After about three years.",
+        "sources": [
+          "wiki"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "nan",
+        "to": "gun",
+        "label": "collected",
+        "type": "fact"
+      },
+      {
+        "from": "gun",
+        "to": "ahuja",
+        "label": "killed",
+        "type": "fact"
+      },
+      {
+        "from": "towel",
+        "to": "ahuja",
+        "label": "was worn by",
+        "type": "fact"
+      },
+      {
+        "from": "towel",
+        "to": "hc",
+        "label": "helped convince",
+        "type": "fact"
+      },
+      {
+        "from": "jury",
+        "to": "nan",
+        "label": "cleared",
+        "type": "fact"
+      },
+      {
+        "from": "hc",
+        "to": "jury",
+        "label": "overturned",
+        "type": "fact"
+      },
+      {
+        "from": "blitz",
+        "to": "pardon",
+        "label": "campaigned for",
+        "type": "fact"
+      },
+      {
+        "from": "pardon",
+        "to": "nan",
+        "label": "freed",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "What was said in the room before the shots?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "K. M. Nanavati v. State of Maharashtra",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/K._M._Nanavati_v._State_of_Maharashtra"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Mumbai 03-2016 40 Bombay High Court.jpg",
+      "caption": "The Bombay High Court",
+      "alt": "Dark stone court building with a steep red roof, four pointed towers and an Indian flag"
+    }
+  ],
+  "related": [
+    "bhawal-sannyasi",
+    "billa-ranga"
+  ]
+}

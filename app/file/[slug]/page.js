@@ -39,7 +39,7 @@ function Photo({ img }) {
 export default async function File({ params }) {
   const c = await load((await params).slug);
   if (!c) notFound();
-  const cat = CATEGORIES[c.category];
+  const cat = CATEGORIES[c.category], judged = c.status === "court"; // no reader votes on a real person’s guilt
   const order = Object.fromEntries(c.sources.map((s, i) => [s.id, i + 1]));
   const all = c.sections.flatMap((s) => s.claims);
   const facts = all.filter((x) => x.type === "fact").length;
@@ -77,7 +77,7 @@ export default async function File({ params }) {
               <div className="status-box"><Stamp status={c.status} big /><p>{c.statusNote}</p></div>
             </div>
             <p className="summary">{c.summary}</p>
-            <FirstHunch />
+            {!judged && <FirstHunch />}
             {c.footage?.length > 0 && <section className="reel"><h2>Watch the footage</h2>{c.footage.map((f) => <Footage key={f.youtube || f.commons} item={f} still={photos[0]?.file} />)}</section>}
             <FactsToggle total={all.length} facts={facts} />
             {c.sections.map((s, i) => {
@@ -100,7 +100,7 @@ export default async function File({ params }) {
               <Board board={c.board} photos={Object.fromEntries(photos.map((p) => [p.commons, `/media/${p.file}`]))} sources={Object.fromEntries(c.sources.map((s, i) => [s.id, { n: i + 1, title: s.title, url: s.url }]))} />
             </section>}
 
-            <section><h2>The explanations</h2>
+            <section><h2>{judged ? "What each side said" : "The explanations"}</h2>
               <div className="theories">{c.theories.map((t) => (
                 <details key={t.id} name="theory">
                   <summary><b>{t.name}</b><span>{t.summary}</span></summary>
@@ -112,7 +112,7 @@ export default async function File({ params }) {
               ))}</div>
             </section>
 
-            <FinalVerdict />
+            {!judged && <FinalVerdict />}
 
             {c.unanswered.length > 0 && <section><h2>Still unanswered</h2><ul className="unanswered">{c.unanswered.map((u) => <li key={u}>{u}</li>)}</ul></section>}
 

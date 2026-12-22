@@ -1,0 +1,341 @@
+{
+  "category": "crime",
+  "slug": "nagarwala-case",
+  "title": "The phone call worth 60 lakh: the Nagarwala case",
+  "titleHi": "नागरवाला कांड",
+  "status": "disputed",
+  "statusNote": "A man was convicted in ten minutes. A later inquiry said that his confession should have been rejected.",
+  "tags": [
+    "delhi",
+    "bank",
+    "fraud",
+    "indira gandhi"
+  ],
+  "place": "New Delhi",
+  "state": "Delhi",
+  "country": "India",
+  "map": {
+    "lat": 28.6204,
+    "lng": 77.2137
+  },
+  "year": 1971,
+  "yearLabel": "24 May 1971",
+  "art": "rings",
+  "question": "Did one man fool the State Bank by copying Indira Gandhi's voice?",
+  "summary": "The head cashier of a Delhi bank took a call. The voice said that it was the Prime Minister. He packed 60 lakh rupees, gave them to a stranger in a taxi, and then went to ask for a receipt.",
+  "sections": [
+    {
+      "heading": "The call",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "On 24 May 1971 Ved Prakash Malhotra, head cashier at the State Bank of India, received a phone call.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "He said that the voice was Indira Gandhi's. She needed 60 lakh rupees for secret work linked to Bangladesh.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He handed the money to a man who said he was the Prime Minister's courier. Then he went to her house for a receipt.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He was told that nobody there had asked for money. He went to the police.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A very fast trial",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Rustom Sohrab Nagarwala was arrested within about a day. Most of the money was found.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Police said that he confessed to copying the voice himself.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "His trial lasted ten minutes. He was given four years.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "From jail he wrote that he wanted to tell the truth and that it would open the nation's eyes. He died in custody.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The inquiry",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 1977 a new government asked Justice P. Jaganmohan Reddy to look into the case. His report ran to 820 pages.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He found that the confession had no support and should have been rejected.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He found that Nagarwala died of a heart attack, with no reason to suspect foul play.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He found no evidence that Indira Gandhi kept money at the bank in this way. He also said that her office got in the way of the police.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "In 1977 India Today suggested that Nagarwala was an undercover courier taking money to fighters in Bangladesh.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "24 May 1971",
+      "text": "The call, and the money is handed over.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "26 May 1971",
+      "text": "Nagarwala is said to confess.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1977",
+      "text": "The Reddy Commission is set up.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1978",
+      "text": "It reports.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "fraud",
+      "name": "A clever fraud",
+      "summary": "He copied a famous voice and took his chance.",
+      "for": [
+        "He was caught with most of the money.",
+        "He is said to have confessed."
+      ],
+      "against": [
+        "The inquiry said that the confession should have been rejected.",
+        "Some doubted that he could copy her voice."
+      ]
+    },
+    {
+      "id": "courier",
+      "name": "A secret errand that went wrong",
+      "summary": "The money was meant for Bangladesh, and the state then denied it.",
+      "for": [
+        "The cashier obeyed without checking first.",
+        "The trial was unusually short."
+      ],
+      "against": [
+        "The inquiry found no evidence that Mrs Gandhi kept money there.",
+        "No paper showing such an errand is known."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "call",
+        "kind": "event",
+        "label": "The phone call",
+        "note": "A voice asks for 60 lakh.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "mal",
+        "kind": "person",
+        "label": "Ved Prakash Malhotra",
+        "note": "The head cashier.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "nag",
+        "kind": "person",
+        "label": "Rustom Nagarwala",
+        "note": "Convicted of the fraud.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "cash",
+        "kind": "object",
+        "label": "60 lakh rupees",
+        "note": "Most of it was found.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "pm",
+        "kind": "place",
+        "label": "The Prime Minister's house",
+        "note": "Nobody there had asked.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "trial",
+        "kind": "event",
+        "label": "The ten-minute trial",
+        "note": "Four years in prison.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "reddy",
+        "kind": "document",
+        "label": "The Reddy report",
+        "note": "820 pages.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "fraud",
+        "kind": "theory",
+        "label": "A clever fraud",
+        "note": "What the court accepted.",
+        "sources": []
+      },
+      {
+        "id": "courier",
+        "kind": "theory",
+        "label": "A secret errand",
+        "note": "What a magazine suggested.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "call",
+        "to": "mal",
+        "label": "reached",
+        "type": "fact"
+      },
+      {
+        "from": "mal",
+        "to": "cash",
+        "label": "packed",
+        "type": "fact"
+      },
+      {
+        "from": "cash",
+        "to": "nag",
+        "label": "was handed to",
+        "type": "fact"
+      },
+      {
+        "from": "mal",
+        "to": "pm",
+        "label": "asked for a receipt at",
+        "type": "fact"
+      },
+      {
+        "from": "nag",
+        "to": "trial",
+        "label": "was convicted at",
+        "type": "fact"
+      },
+      {
+        "from": "trial",
+        "to": "fraud",
+        "label": "accepted",
+        "type": "fact"
+      },
+      {
+        "from": "reddy",
+        "to": "trial",
+        "label": "criticised",
+        "type": "fact"
+      },
+      {
+        "from": "call",
+        "to": "courier",
+        "label": "might fit",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Whose voice was on the phone?",
+    "Why did the cashier obey?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "1971 Nagarwala scandal",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/1971_Nagarwala_scandal"
+    }
+  ],
+  "images": [],
+  "related": [
+    "opera-house-heist",
+    "netaji-bose"
+  ]
+}

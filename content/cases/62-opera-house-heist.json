@@ -1,0 +1,333 @@
+{
+  "category": "crime",
+  "slug": "opera-house-heist",
+  "title": "The fake CBI raid at Opera House",
+  "titleHi": "ओपेरा हाउस की नकली रेड",
+  "status": "open",
+  "statusNote": "The man behind it has never been found.",
+  "tags": [
+    "mumbai",
+    "robbery",
+    "cbi",
+    "special 26"
+  ],
+  "place": "Opera House, Mumbai",
+  "state": "Maharashtra",
+  "country": "India",
+  "map": {
+    "lat": 18.9557,
+    "lng": 72.8165
+  },
+  "year": 1987,
+  "yearLabel": "19 March 1987",
+  "art": "rings",
+  "question": "Who hired a team of honest people to rob a jewellery shop?",
+  "summary": "A newspaper advert offered jobs for intelligence officers. The people who were picked thought that they were on a practice raid. They were helping to rob one of Bombay's best-known jewellers. The film Special 26 is based on it.",
+  "sections": [
+    {
+      "heading": "The job advert",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "On 17 March 1987 an advert in The Times of India asked graduates to apply for posts as intelligence and security officers.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A man met the applicants at the Taj hotel. He gave his name as Mon Singh or Mohan Singh.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He picked at least 26 people and told them that they would take part in a mock raid.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Forty-five minutes",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "At about 2:15 pm on 19 March they went into Tribhovandas Bhimji Zaveri at Opera House with a search warrant.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He had the cameras switched off, took away the shop's licensed revolver and stopped all phone calls.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Jewellery was sealed in bags as samples, and cash was collected too.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He left with the cases, saying that he had to check on another raid. The recruits stayed to guard the shop.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The owners called the police about an hour later. Reports of the loss go from about 23 to 35 lakh rupees.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A cold trail",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "He took a taxi to Vile Parle and then an auto-rickshaw. That is the last anyone saw of him.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Police followed leads to Kerala and Dubai. A man arrested in Kerala had nothing to do with it.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A similar advert had brought about 150 people to the Taj in October 1986, but nobody came to interview them.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "That may have been his rehearsal.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "October 1986",
+      "text": "A first advert. Nobody turns up to interview.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "17 March 1987",
+      "text": "The second advert.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "19 March 1987",
+      "text": "The fake raid.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "The film Special 26 comes out.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "solo",
+      "name": "One very careful man",
+      "summary": "He planned it alone and used strangers as cover.",
+      "for": [
+        "The recruits knew nothing.",
+        "He carried off the bags without any known partner."
+      ],
+      "against": [
+        "Two men loaded the cases, so he may have had help."
+      ]
+    },
+    {
+      "id": "gang",
+      "name": "A small gang",
+      "summary": "Others worked behind him.",
+      "for": [
+        "He needed an office, papers and a bus.",
+        "He vanished cleanly."
+      ],
+      "against": [
+        "No partner was ever found."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "ad",
+        "kind": "document",
+        "label": "The advert",
+        "note": "Jobs for intelligence officers.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "taj",
+        "kind": "place",
+        "label": "The Taj hotel",
+        "note": "Where he met the applicants.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "singh",
+        "kind": "person",
+        "label": "Mohan Singh",
+        "note": "A name on a register.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "crew",
+        "kind": "person",
+        "label": "The 26 recruits",
+        "note": "They thought it was practice.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "shop",
+        "kind": "place",
+        "label": "The shop at Opera House",
+        "note": "The Opera House branch.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Royal Opera House, Mumbai (38967).jpg"
+      },
+      {
+        "id": "cases",
+        "kind": "object",
+        "label": "The cases",
+        "note": "Jewellery and cash.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "vile",
+        "kind": "place",
+        "label": "Vile Parle",
+        "note": "The last sighting.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "gang",
+        "kind": "theory",
+        "label": "A small gang",
+        "note": "Never shown.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "ad",
+        "to": "crew",
+        "label": "brought in",
+        "type": "fact"
+      },
+      {
+        "from": "singh",
+        "to": "taj",
+        "label": "stayed at",
+        "type": "fact"
+      },
+      {
+        "from": "singh",
+        "to": "crew",
+        "label": "hired",
+        "type": "fact"
+      },
+      {
+        "from": "crew",
+        "to": "shop",
+        "label": "raided",
+        "type": "fact"
+      },
+      {
+        "from": "singh",
+        "to": "cases",
+        "label": "left with",
+        "type": "fact"
+      },
+      {
+        "from": "cases",
+        "to": "shop",
+        "label": "came from",
+        "type": "fact"
+      },
+      {
+        "from": "singh",
+        "to": "vile",
+        "label": "was last seen at",
+        "type": "fact"
+      },
+      {
+        "from": "gang",
+        "to": "singh",
+        "label": "may have helped",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Who was he?",
+    "Where did the jewellery go?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "1987 Opera House heist",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/1987_Opera_House_heist"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Royal Opera House, Mumbai (38967).jpg",
+      "caption": "The Royal Opera House, which gives the area its name",
+      "alt": "White and brown stone theatre front with arched doors, trees and parked cars"
+    }
+  ],
+  "related": [
+    "nagarwala-case",
+    "gardner-museum-theft",
+    "db-cooper"
+  ]
+}

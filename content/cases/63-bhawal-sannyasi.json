@@ -1,0 +1,392 @@
+{
+  "category": "crime",
+  "slug": "bhawal-sannyasi",
+  "title": "The prince who came back: the Bhawal sannyasi",
+  "titleHi": "भवाल संन्यासी",
+  "status": "disputed",
+  "statusNote": "Three courts accepted that he was the prince. Doubts have never gone away.",
+  "tags": [
+    "bengal",
+    "identity",
+    "trial",
+    "poison"
+  ],
+  "place": "Joydebpur, Gazipur",
+  "state": "Dhaka Division",
+  "country": "Bangladesh",
+  "map": {
+    "lat": 23.9995,
+    "lng": 90.4203
+  },
+  "year": 1921,
+  "yearLabel": "1909 to 1946",
+  "art": "ruins",
+  "question": "Was the holy man covered in ash really a prince who had been cremated 12 years before?",
+  "summary": "A prince of Bengal died in Darjeeling in 1909. Twelve years later a wandering holy man said that he was that prince. His own wife called him an impostor. The case went all the way to London.",
+  "sections": [
+    {
+      "heading": "A death in Darjeeling",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Ramendra Narayan Roy, the second prince of the Bhawal estate, went to Darjeeling for his health in 1909 with his wife and her brother.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He was reported dead there in May 1909, aged about 25.",
+          "sources": [
+            "wiki",
+            "star"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Some said that a storm broke up the cremation and that the body disappeared.",
+          "sources": [
+            "wiki",
+            "star"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The holy man",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "A sannyasi appeared in Dhaka around 1920 and 1921. People said that he looked like the dead prince.",
+          "sources": [
+            "wiki",
+            "star"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "He said that he had been poisoned and left at the cremation ground. Holy men had rescued him, and he had lost his memory for years.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "He named the prince's wet nurse, which few people knew.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In June 1921 the Board of Revenue declared him an impostor.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The prince's sister supported him. His wife refused to accept him.",
+          "sources": [
+            "wiki",
+            "star"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sixteen years in court",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "He went to court in 1930. The two sides called hundreds of witnesses, who often contradicted each other.",
+          "sources": [
+            "star"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Experts compared 21 marks on his body with those of the prince. One account says that 19 matched.",
+          "sources": [
+            "star",
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "A guru said that he was really a man from Punjab called Mal Singh.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He won in Dhaka in 1936, in Calcutta in 1940 and at the Privy Council in London on 30 July 1946.",
+          "sources": [
+            "wiki",
+            "star"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He had a stroke and died within days of the last verdict.",
+          "sources": [
+            "star",
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Some said that the prince's wife had tried to poison him. That was never proved.",
+          "sources": [
+            "star"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "May 1909",
+      "text": "The prince is reported dead.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1921",
+      "text": "The sannyasi says who he is.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "24 April 1930",
+      "text": "He goes to court.",
+      "sources": [
+        "star"
+      ]
+    },
+    {
+      "date": "24 August 1936",
+      "text": "He wins the first case.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "30 July 1946",
+      "text": "The Privy Council rules for him.",
+      "sources": [
+        "star"
+      ]
+    },
+    {
+      "date": "August 1946",
+      "text": "He dies.",
+      "sources": [
+        "star"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "prince",
+      "name": "He was the prince",
+      "summary": "He survived and found his way home.",
+      "for": [
+        "Many marks on his body matched.",
+        "His sister knew him.",
+        "Three courts ruled for him."
+      ],
+      "against": [
+        "One High Court judge rejected the rescue story.",
+        "His wife never accepted him."
+      ]
+    },
+    {
+      "id": "fake",
+      "name": "He was an impostor",
+      "summary": "A man who looked like the prince was taught the part.",
+      "for": [
+        "Witnesses said that his Bengali was poor.",
+        "A guru gave him another name.",
+        "A cremation was recorded."
+      ],
+      "against": [
+        "It is hard to copy so many scars and marks."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "prince",
+        "kind": "person",
+        "label": "The second prince",
+        "note": "Reported dead in 1909.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Bhawal King Ramendra Narayon Roy.jpg"
+      },
+      {
+        "id": "san",
+        "kind": "person",
+        "label": "The sannyasi",
+        "note": "Came to Dhaka covered in ash.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "dar",
+        "kind": "place",
+        "label": "Darjeeling",
+        "note": "The cremation ground.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "sis",
+        "kind": "person",
+        "label": "The sister",
+        "note": "She said it was him.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "wife",
+        "kind": "person",
+        "label": "The wife",
+        "note": "She called him a fake.",
+        "sources": [
+          "star"
+        ]
+      },
+      {
+        "id": "marks",
+        "kind": "document",
+        "label": "21 marks",
+        "note": "Scars, teeth and more.",
+        "sources": [
+          "star"
+        ]
+      },
+      {
+        "id": "guru",
+        "kind": "person",
+        "label": "The guru",
+        "note": "Gave another name.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "pc",
+        "kind": "place",
+        "label": "The Privy Council",
+        "note": "The last court, in London.",
+        "sources": [
+          "star"
+        ]
+      },
+      {
+        "id": "fake",
+        "kind": "theory",
+        "label": "An impostor",
+        "note": "What the wife's side argued.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "prince",
+        "to": "dar",
+        "label": "was said to die in",
+        "type": "fact"
+      },
+      {
+        "from": "san",
+        "to": "prince",
+        "label": "said he was",
+        "type": "witness"
+      },
+      {
+        "from": "sis",
+        "to": "san",
+        "label": "supported",
+        "type": "fact"
+      },
+      {
+        "from": "wife",
+        "to": "fake",
+        "label": "argued for",
+        "type": "fact"
+      },
+      {
+        "from": "marks",
+        "to": "san",
+        "label": "were checked on",
+        "type": "fact"
+      },
+      {
+        "from": "marks",
+        "to": "prince",
+        "label": "mostly match",
+        "type": "fact"
+      },
+      {
+        "from": "guru",
+        "to": "fake",
+        "label": "supports",
+        "type": "witness"
+      },
+      {
+        "from": "pc",
+        "to": "san",
+        "label": "ruled for",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "What happened at the cremation?",
+    "Where was he for twelve years?"
+  ],
+  "sources": [
+    {
+      "id": "star",
+      "title": "The legendary tale of the Bhawal sannyasi",
+      "publisher": "The Daily Star",
+      "year": "2018",
+      "url": "https://www.thedailystar.net/in-focus/news/the-legendary-tale-the-bhawal-sannyasi-1668169"
+    },
+    {
+      "id": "wiki",
+      "title": "Bhawal case",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Bhawal_case"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:BhawalRajbari.jpg",
+      "caption": "The palace of the Bhawal estate",
+      "alt": "White two-storey palace behind tall trees and a green garden"
+    },
+    {
+      "commons": "File:Bhawal King Ramendra Narayon Roy.jpg",
+      "caption": "The second prince after a tiger hunt, as captioned on Wikimedia Commons",
+      "alt": "Old brown photo of a man with a gun and a cartridge belt standing over a dead tiger"
+    }
+  ],
+  "related": [
+    "shanti-devi",
+    "netaji-bose",
+    "nanavati-case"
+  ]
+}
