@@ -1,6 +1,7 @@
 "use client";
 import { useLayoutEffect, useEffect, useRef, useState } from "react";
 import { FPS, HOLD, TRACK } from "@/lib/cover-track";
+import { playOpening } from "@/lib/open-sound";
 const useIso = typeof window === "undefined" ? useEffect : useLayoutEffect;
 const W = 1280, H = 800;
 
@@ -15,14 +16,15 @@ function quad(w, h, [x0, y0, x1, y1, x2, y2, x3, y3]) {
    The title is live text: TRACK holds where the paper label is in every frame. */
 export default function Cover({ slug, number, title, titleHi, place, yearLabel }) {
   const [on, setOn] = useState(true), [out, setOut] = useState(false);
-  const box = useRef(null), film = useRef(null), label = useRef(null);
+  const box = useRef(null), film = useRef(null), label = useRef(null), skip = useRef(() => {});
   useIso(() => {
     const k = `seen:${slug}`, v = film.current, el = box.current, l = label.current;
     let seen = matchMedia("(prefers-reduced-motion: reduce)").matches;
     try { seen ||= !!sessionStorage.getItem(k); } catch {}
     if (seen) { setOn(false); return; }
-    let raf, end, started = false;
+    let raf, end, started = false, hush = () => {};
     const done = () => { try { sessionStorage.setItem(k, "1"); } catch {} setOut(true); clearTimeout(end); end = setTimeout(() => setOn(false), 380); };
+    const key = () => { hush(); done(); };
     const pin = (time) => {
       const t = TRACK[Math.min(TRACK.length - 1, Math.max(0, Math.round(time * FPS) - HOLD + 1))];
       l.style.visibility = t ? "visible" : "hidden";
@@ -32,7 +34,7 @@ export default function Cover({ slug, number, title, titleHi, place, yearLabel }
     };
     const exact = "requestVideoFrameCallback" in v;
     const step = exact ? (_, m) => { pin(m.mediaTime); raf = v.requestVideoFrameCallback(step); } : () => { pin(v.currentTime); raf = requestAnimationFrame(step); };
-    const playing = () => { started = true; };
+    const playing = () => { if (!started) hush = playOpening(v); started = true; };
     pin(0);
     raf = exact ? v.requestVideoFrameCallback(step) : requestAnimationFrame(step);
     v.muted = true;
@@ -40,16 +42,18 @@ export default function Cover({ slug, number, title, titleHi, place, yearLabel }
     v.play().catch(done);
     // A slow connection never keeps anyone waiting for the film.
     const late = setTimeout(() => { if (!started) done(); }, 2000), stop = setTimeout(done, 6000);
-    addEventListener("keydown", done);
+    skip.current = () => hush();
+    addEventListener("keydown", key);
     return () => {
-      clearTimeout(late); clearTimeout(stop); clearTimeout(end); removeEventListener("keydown", done);
+      hush();
+      clearTimeout(late); clearTimeout(stop); clearTimeout(end); removeEventListener("keydown", key);
       v.removeEventListener("playing", playing); v.removeEventListener("ended", done); v.removeEventListener("error", done);
       if (exact) v.cancelVideoFrameCallback(raf); else cancelAnimationFrame(raf);
     };
   }, [slug]);
   if (!on) return null;
   return (
-    <div className={`cover-wrap${out ? " out" : ""}`} ref={box} onClick={() => setOn(false)} aria-hidden="true">
+    <div className={`cover-wrap${out ? " out" : ""}`} ref={box} onClick={() => { skip.current(); setOn(false); }} aria-hidden="true">
       <video ref={film} src="/scene/open-1.mp4" poster="/scene/open-1.jpg" muted playsInline preload="auto" disablePictureInPicture />
       <div className="cover-label" ref={label}>
         <span>File no. {number}</span>

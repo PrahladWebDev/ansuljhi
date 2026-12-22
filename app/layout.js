@@ -7,6 +7,7 @@ import "@fontsource/kalam/latin-400.css";
 import "@fontsource/kalam/latin-700.css";
 import "./globals.css";
 import Link from "next/link";
+import SoundToggle from "@/components/SoundToggle";
 import ThemeToggle from "@/components/ThemeToggle";
 
 const site = process.env.SITE_URL || "http://localhost:3060";
@@ -30,7 +31,7 @@ export default function Layout({ children }) {
         <a className="skip" href="#main">Skip to content</a>
         <header className="top">
           <Link href="/" className="logo"><span lang="hi">अनसुलझी</span> Ansuljhi</Link>
-          <nav><Link href="/files">All files</Link><Link href="/map">Map</Link><Link href="/method">How we label claims</Link><ThemeToggle /></nav>
+          <nav><Link href="/files">All files</Link><Link href="/map">Map</Link><Link href="/method">How we label claims</Link><SoundToggle /><ThemeToggle /></nav>
         </header>
         <main id="main">{children}</main>
         <footer className="foot">
