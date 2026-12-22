@@ -2,13 +2,13 @@ import Link from "next/link";
 import RecordRoom from "@/components/RecordRoom";
 import Register from "@/components/Register";
 import Demo from "@/components/Demo";
-import { listCases, mixCountries } from "@/lib/cases";
+import { listCases, mixCountries, anyRack } from "@/lib/cases";
 export const dynamic = "force-dynamic";
 export default async function Home() {
   const cases = await listCases();
   return (
     <>
-      <RecordRoom cases={mixCountries(cases)} />
+      <RecordRoom cases={mixCountries(cases)} start={anyRack(cases.length)} />
       <div className="sheet">
         <section id="register" className="wrap">
           <h2 className="title">The register</h2>
