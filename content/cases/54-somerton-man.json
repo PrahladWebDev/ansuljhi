@@ -1,0 +1,374 @@
+{
+  "slug": "somerton-man",
+  "title": "The Somerton Man",
+  "titleHi": "समुद्र तट का अनजान आदमी",
+  "category": "unsolved",
+  "status": "disputed",
+  "statusNote": "Researchers gave him a name in 2022. The police have not confirmed it, and nobody knows how he died.",
+  "tags": [
+    "identity",
+    "code",
+    "dna"
+  ],
+  "place": "Somerton Park beach, Adelaide",
+  "state": "South Australia",
+  "country": "Australia",
+  "map": {
+    "lat": -34.997,
+    "lng": 138.512
+  },
+  "year": 1948,
+  "yearLabel": "1 December 1948",
+  "art": "waves",
+  "question": "Who was the well-dressed man on the beach?",
+  "summary": "He was found on a beach near Adelaide with no name and no clear cause of death. A scrap of paper hidden in his pocket carried two Persian words: it is finished. It took more than seventy years to find a likely name.",
+  "sections": [
+    {
+      "heading": "On the beach",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The body was found on 1 December 1948 at Somerton Park.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The post-mortem could not settle how he died.",
+          "sources": [
+            "cnn"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "The doctor suspected poison, but none was found.",
+          "sources": [
+            "hm"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He was buried under a stone that calls him the unknown man.",
+          "sources": [
+            "grave"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The scrap and the book",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Months later a rolled-up scrap was found in a small pocket. It reads Tamám Shud, Persian for: it is finished.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It had been torn from the last page of a book of poems by Omar Khayyam. Police found that copy after a public appeal.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Inside the back cover were a phone number and rows of letters that looked like a code.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Experts in codes say the letters are probably not a code. Derek Abbott thinks they may stand for names of racehorses.",
+          "sources": [
+            "si"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A name",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 2022 Abbott, of the University of Adelaide, and the genealogist Colleen Fitzpatrick named him as Carl Webb, an engineer born in Melbourne in 1905. They used DNA from hairs caught in his plaster death mask.",
+          "sources": [
+            "wiki",
+            "si"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "There is no record of Webb after April 1947.",
+          "sources": [
+            "si"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Police had dug up the body in 2021 for their own tests. South Australia Police have not verified the name.",
+          "sources": [
+            "cnn",
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "For decades people said that he was a Soviet spy or a dancer. Nothing has shown either.",
+          "sources": [
+            "smith"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1 December 1948",
+      "text": "The body is found.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1949",
+      "text": "The scrap of paper and the book are linked.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "May 2021",
+      "text": "Police exhume the body.",
+      "sources": [
+        "cnn"
+      ]
+    },
+    {
+      "date": "26 July 2022",
+      "text": "Abbott and Fitzpatrick announce a name.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "webb",
+      "name": "He was Carl Webb",
+      "summary": "An engineer from Melbourne who had left his old life.",
+      "for": [
+        "The DNA led to his family on both sides.",
+        "He has no recorded date of death."
+      ],
+      "against": [
+        "The police laboratory has not confirmed it.",
+        "It doesn't explain how he died."
+      ]
+    },
+    {
+      "id": "spy",
+      "name": "He was a spy",
+      "summary": "The letters are a secret message.",
+      "for": [
+        "The Cold War had begun.",
+        "He carried nothing that named him."
+      ],
+      "against": [
+        "No agency or file has linked him to spying.",
+        "The letters may not be a code at all."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "man",
+        "kind": "person",
+        "label": "The unknown man",
+        "note": "Found on 1 December 1948.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "beach",
+        "kind": "place",
+        "label": "Somerton Park beach",
+        "note": "A suburb of Adelaide.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "scrap",
+        "kind": "object",
+        "label": "Tamám Shud",
+        "note": "The scrap from his pocket.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Actual-tamam-shud.jpg"
+      },
+      {
+        "id": "book",
+        "kind": "document",
+        "label": "The book of poems",
+        "note": "The scrap was torn from its last page.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "code",
+        "kind": "document",
+        "label": "The rows of letters",
+        "note": "Found inside the back cover.",
+        "sources": [
+          "si"
+        ]
+      },
+      {
+        "id": "mask",
+        "kind": "object",
+        "label": "The death mask",
+        "note": "It still held some of his hair.",
+        "sources": [
+          "si"
+        ]
+      },
+      {
+        "id": "webb",
+        "kind": "theory",
+        "label": "Carl Webb",
+        "note": "Named from DNA in 2022. Not confirmed by police.",
+        "sources": []
+      },
+      {
+        "id": "spy",
+        "kind": "theory",
+        "label": "A spy",
+        "note": "The old favourite. No evidence.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "man",
+        "to": "beach",
+        "label": "was found on",
+        "type": "fact"
+      },
+      {
+        "from": "scrap",
+        "to": "man",
+        "label": "was in the pocket of",
+        "type": "fact"
+      },
+      {
+        "from": "scrap",
+        "to": "book",
+        "label": "was torn from",
+        "type": "fact"
+      },
+      {
+        "from": "code",
+        "to": "book",
+        "label": "was written in",
+        "type": "fact"
+      },
+      {
+        "from": "mask",
+        "to": "man",
+        "label": "was cast from",
+        "type": "fact"
+      },
+      {
+        "from": "mask",
+        "to": "webb",
+        "label": "gave DNA that points to",
+        "type": "fact"
+      },
+      {
+        "from": "webb",
+        "to": "man",
+        "label": "may be",
+        "type": "theory"
+      },
+      {
+        "from": "code",
+        "to": "spy",
+        "label": "started talk of",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "How did he die?",
+    "Why was he in Adelaide?",
+    "Will the police confirm the name?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Somerton Man",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Somerton_Man"
+    },
+    {
+      "id": "si",
+      "title": "Have scholars finally identified the mysterious Somerton Man?",
+      "publisher": "Smithsonian Magazine",
+      "year": "2022",
+      "url": "https://www.smithsonianmag.com/smart-news/mystery-somerton-man-finally-solved-180980540/"
+    },
+    {
+      "id": "smith",
+      "title": "The enduring mystery of the Somerton Man",
+      "publisher": "Smithsonian Magazine",
+      "year": "",
+      "url": "https://www.smithsonianmag.com/history/somerton-man-50795611/"
+    },
+    {
+      "id": "cnn",
+      "title": "Somerton man mystery solved, professor claims",
+      "publisher": "CNN, copy at the Doe Network",
+      "year": "2022",
+      "url": "https://www.doenetwork.org/closed/articles/2602UMSAU_article.pdf"
+    },
+    {
+      "id": "hm",
+      "title": "Somerton Man",
+      "publisher": "Historic Mysteries",
+      "year": "",
+      "url": "https://www.historicmysteries.com/unexplained-mysteries/somerton-man/26084/"
+    },
+    {
+      "id": "grave",
+      "title": "Photograph of the grave",
+      "publisher": "Wikimedia Commons",
+      "year": "",
+      "url": "https://commons.wikimedia.org/wiki/File:SomertonManGrave.jpg"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Actual-tamam-shud.jpg",
+      "caption": "The scrap of paper found in his pocket",
+      "alt": "Small torn piece of cream paper with the words Tamám Shud printed in dark ornamental letters"
+    },
+    {
+      "commons": "File:SomertonManGrave.jpg",
+      "caption": "His grave in Adelaide",
+      "alt": "Gravel-covered grave with a small stone that reads: here lies the unknown man who was found at Somerton Beach"
+    }
+  ],
+  "related": [
+    "voynich-manuscript",
+    "amelia-earhart"
+  ]
+}

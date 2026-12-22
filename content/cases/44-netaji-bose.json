@@ -1,0 +1,367 @@
+{
+  "slug": "netaji-bose",
+  "title": "What happened to Netaji?",
+  "titleHi": "नेताजी का क्या हुआ?",
+  "category": "unsolved",
+  "status": "disputed",
+  "statusNote": "Two inquiries say he died after a plane crash. A third said he did not, and the government rejected it.",
+  "tags": [
+    "freedom struggle",
+    "plane crash",
+    "inquiry"
+  ],
+  "place": "Taihoku airfield, now Taipei",
+  "state": "Taipei",
+  "country": "Taiwan",
+  "map": {
+    "lat": 25.0697,
+    "lng": 121.5517
+  },
+  "year": 1945,
+  "yearLabel": "18 August 1945",
+  "art": "peak",
+  "question": "Did Subhas Chandra Bose die in a plane crash in August 1945?",
+  "summary": "Three days after Japan announced its surrender, a bomber crashed on take-off in Taiwan. Subhas Chandra Bose was reported to have died of burns that night. Many people in India did not believe it. Three official inquiries followed.",
+  "sections": [
+    {
+      "heading": "The report",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "On 18 August 1945 a Japanese army bomber crashed on take-off at Taihoku, now Taipei.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A Japanese news agency announced his death on 23 August.",
+          "sources": [
+            "scroll"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Colonel Habib ur Rahman, who was on the plane and was burned, later testified about the crash and the death.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Ashes said to be his are kept at Renkoji temple in Tokyo.",
+          "sources": [
+            "wiki",
+            "open"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Three inquiries",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The Shah Nawaz Committee of 1956 and the Khosla Commission of 1970 to 1974 both found that he died after the crash.",
+          "sources": [
+            "scroll",
+            "scroll2"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The Mukherjee Commission reported in 2005 that he did not die in the crash and that the ashes were not his.",
+          "sources": [
+            "taipei"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The Government of India did not accept that finding. India and Japan both hold that he died after the crash.",
+          "sources": [
+            "scroll"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The Mukherjee report did not explain what became of him instead.",
+          "sources": [
+            "scroll"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why people doubted",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The Japanese announced the death late and gave no convincing proof at the time. That raised suspicion in India.",
+          "sources": [
+            "taipei"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Some people believe he lived on in India as a holy man known as Gumnami Baba. The Mukherjee Commission did not find that this was Bose.",
+          "sources": [
+            "outlook"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Others say that he reached the Soviet Union. The Mukherjee report found the other stories about his death false.",
+          "sources": [
+            "scroll2"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "18 August 1945",
+      "text": "The bomber crashes at Taihoku.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "23 August 1945",
+      "text": "His death is announced.",
+      "sources": [
+        "scroll"
+      ]
+    },
+    {
+      "date": "1956",
+      "text": "First inquiry: he died after the crash.",
+      "sources": [
+        "scroll2"
+      ]
+    },
+    {
+      "date": "1974",
+      "text": "Second inquiry agrees.",
+      "sources": [
+        "scroll2"
+      ]
+    },
+    {
+      "date": "2005",
+      "text": "Third inquiry disagrees. The government rejects it.",
+      "sources": [
+        "open"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "crash",
+      "name": "He died after the crash",
+      "summary": "He was badly burned and died in hospital that night.",
+      "for": [
+        "A survivor and hospital staff gave evidence.",
+        "Two inquiries accepted it, as do both governments."
+      ],
+      "against": [
+        "There was no quick, open proof in 1945.",
+        "A third inquiry rejected it."
+      ]
+    },
+    {
+      "id": "escape",
+      "name": "The crash was a cover",
+      "summary": "He used the story to slip away.",
+      "for": [
+        "The Mukherjee Commission did not accept the crash death.",
+        "He had escaped from house arrest in 1941."
+      ],
+      "against": [
+        "No proof of him alive after August 1945 has been accepted by an inquiry."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "bose",
+        "kind": "person",
+        "label": "Subhas Chandra Bose",
+        "note": "Leader of the Indian National Army.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Subhas Chandra Bose NRB.jpg"
+      },
+      {
+        "id": "crash",
+        "kind": "event",
+        "label": "The Taihoku crash",
+        "note": "18 August 1945, on take-off.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "rahman",
+        "kind": "person",
+        "label": "Habib ur Rahman",
+        "note": "His chief of staff. He survived.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "ashes",
+        "kind": "place",
+        "label": "Renkoji temple",
+        "note": "Ashes said to be his are kept here.",
+        "sources": [
+          "open"
+        ]
+      },
+      {
+        "id": "two",
+        "kind": "document",
+        "label": "The first two inquiries",
+        "note": "1956 and 1974. Both accept the crash death.",
+        "sources": [
+          "scroll2"
+        ]
+      },
+      {
+        "id": "three",
+        "kind": "document",
+        "label": "The Mukherjee report",
+        "note": "2005. It does not.",
+        "sources": [
+          "taipei"
+        ]
+      },
+      {
+        "id": "died",
+        "kind": "theory",
+        "label": "Died after the crash",
+        "note": "The official position.",
+        "sources": []
+      },
+      {
+        "id": "escaped",
+        "kind": "theory",
+        "label": "Escaped",
+        "note": "Never shown.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "bose",
+        "to": "crash",
+        "label": "was reported aboard at",
+        "type": "fact"
+      },
+      {
+        "from": "rahman",
+        "to": "crash",
+        "label": "survived",
+        "type": "fact"
+      },
+      {
+        "from": "rahman",
+        "to": "died",
+        "label": "gave evidence for",
+        "type": "witness"
+      },
+      {
+        "from": "two",
+        "to": "died",
+        "label": "support",
+        "type": "fact"
+      },
+      {
+        "from": "three",
+        "to": "died",
+        "label": "rejects",
+        "type": "fact"
+      },
+      {
+        "from": "three",
+        "to": "ashes",
+        "label": "doubted",
+        "type": "fact"
+      },
+      {
+        "from": "ashes",
+        "to": "bose",
+        "label": "are said to belong to",
+        "type": "witness"
+      },
+      {
+        "from": "escaped",
+        "to": "bose",
+        "label": "is believed by some of",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Could a DNA test of the ashes settle it?",
+    "Why was the news so slow to come out?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Death of Subhas Chandra Bose",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Death_of_Subhas_Chandra_Bose"
+    },
+    {
+      "id": "scroll",
+      "title": "Article on the inquiries into Bose's death",
+      "publisher": "Scroll.in",
+      "year": "",
+      "url": "https://scroll.in/article/909116/scroll_in"
+    },
+    {
+      "id": "scroll2",
+      "title": "Article on the three commissions",
+      "publisher": "Scroll.in",
+      "year": "",
+      "url": "https://scroll.in/article/869642/scroll_in"
+    },
+    {
+      "id": "taipei",
+      "title": "Taiwan in time: Aug. 17 to Aug. 23",
+      "publisher": "Taipei Times",
+      "year": "2026",
+      "url": "https://www.taipeitimes.com/News/feat/archives/2026/08/16/2003862564"
+    },
+    {
+      "id": "open",
+      "title": "Netaji Subhas Chandra Bose: facts, findings and unanswered questions",
+      "publisher": "Open",
+      "year": "",
+      "url": "https://openthemagazine.com/india/netaji-subhas-chandra-bose-facts-findings-and-unanswered-questions"
+    },
+    {
+      "id": "outlook",
+      "title": "The mystery of Netaji's disappearance",
+      "publisher": "Outlook",
+      "year": "",
+      "url": "https://www.outlookindia.com/amp/story/brand-studio/the-mystery-of-netajis-disappearance-what-we-know-and-what-remains-unknown"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Subhas Chandra Bose NRB.jpg",
+      "caption": "Subhas Chandra Bose",
+      "alt": "Black and white portrait of a man with round glasses and a pale shawl with a patterned border, looking up to one side"
+    }
+  ],
+  "related": [
+    "amelia-earhart",
+    "shanti-devi"
+  ]
+}

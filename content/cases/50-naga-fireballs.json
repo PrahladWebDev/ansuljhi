@@ -1,0 +1,342 @@
+{
+  "slug": "naga-fireballs",
+  "title": "The Naga fireballs of the Mekong",
+  "titleHi": "मेकोंग नदी के नाग गोले",
+  "category": "sky",
+  "status": "disputed",
+  "statusNote": "Scientists in Bangkok say they are shots from the far bank. Officials in Laos deny it.",
+  "tags": [
+    "river",
+    "lights",
+    "thailand"
+  ],
+  "place": "Phon Phisai, Mekong River",
+  "state": "Nong Khai",
+  "country": "Thailand",
+  "map": {
+    "lat": 18.02,
+    "lng": 103.08
+  },
+  "year": 1985,
+  "yearLabel": "Every October",
+  "art": "waves",
+  "question": "What shoots up from the Mekong on one night every year?",
+  "summary": "At the end of the Buddhist rains retreat, crowds line the Mekong to see red balls of light rise from the river and vanish. Many believe that a great serpent breathes them out. A scientist says that they come from rifles.",
+  "sections": [
+    {
+      "heading": "The night of the lights",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "People report reddish balls, from sparks up to the size of a basketball. They rise quickly and disappear at a couple of hundred metres.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They are reported mostly around one night in late October, along about 250 km of the river.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Local belief says that they come from the Phaya Nak, a serpent that lives in the river.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They used to be called ghost lights. The present name dates from the 1980s.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Shots in the dark",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 2002 a Thai television documentary showed soldiers in Laos firing tracer bullets into the air across the river.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Jessada Denduangboripant, a scientist at Chulalongkorn University, studied film and photographs. He says the lights are shots fired from the Lao side.",
+          "sources": [
+            "star",
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Officials in Laos looked into it in 2021, during a curfew. They said it was very unlikely that anyone could have fired without their knowing.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Gas from the river",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "Some say that gas from the mud, such as phosphine, bubbles up and catches fire.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Brian Dunning points out that a gas flame would not stay lit at such speed.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "He adds that the river is about half a mile wide. A gunshot would arrive seconds after the light, and the cheering crowd would drown it.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1980s",
+      "text": "The lights are given the serpent's name.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2002",
+      "text": "The television documentary.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "The Lao investigation.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "October 2023",
+      "text": "Jessada repeats that they are bullets.",
+      "sources": [
+        "star"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "shots",
+      "name": "Tracer bullets or flares",
+      "summary": "People on the far bank fire into the air on the festival night.",
+      "for": [
+        "It has been filmed.",
+        "The lights rise straight and fast, and fade like tracers."
+      ],
+      "against": [
+        "Lao officials deny it.",
+        "Stories of the lights are said to be older."
+      ]
+    },
+    {
+      "id": "gas",
+      "name": "Burning river gas",
+      "summary": "Bubbles of gas catch fire as they leave the water.",
+      "for": [
+        "Mud and rotting plants do make gas."
+      ],
+      "against": [
+        "Gas would burn low and slowly.",
+        "It would not keep to one night a year."
+      ]
+    },
+    {
+      "id": "naga",
+      "name": "The serpent",
+      "summary": "The Phaya Nak honours the Buddha.",
+      "for": [
+        "It is a living tradition that brings people together."
+      ],
+      "against": [
+        "It is a matter of faith and can't be tested."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "river",
+        "kind": "place",
+        "label": "The Mekong at Phon Phisai",
+        "note": "The centre of the sightings.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "balls",
+        "kind": "event",
+        "label": "The fireballs",
+        "note": "Red lights that rise and vanish.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Beung Fai Phraya Nag (187) ball.JPG"
+      },
+      {
+        "id": "night",
+        "kind": "event",
+        "label": "The end of the rains retreat",
+        "note": "The night they are expected.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "tv",
+        "kind": "document",
+        "label": "The 2002 documentary",
+        "note": "Filmed tracer fire in Laos.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "jess",
+        "kind": "person",
+        "label": "The Bangkok scientist",
+        "note": "Jessada Denduangboripant. He says they are shots.",
+        "sources": [
+          "star"
+        ]
+      },
+      {
+        "id": "lao",
+        "kind": "document",
+        "label": "The Lao inquiry",
+        "note": "Found no shooting in 2021.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "shots",
+        "kind": "theory",
+        "label": "Tracer bullets",
+        "note": "Filmed, but denied.",
+        "sources": []
+      },
+      {
+        "id": "gas",
+        "kind": "theory",
+        "label": "River gas",
+        "note": "It doesn't fit the speed.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "balls",
+        "to": "river",
+        "label": "are seen over",
+        "type": "witness"
+      },
+      {
+        "from": "balls",
+        "to": "night",
+        "label": "appear on",
+        "type": "witness"
+      },
+      {
+        "from": "tv",
+        "to": "shots",
+        "label": "supports",
+        "type": "fact"
+      },
+      {
+        "from": "jess",
+        "to": "shots",
+        "label": "argues for",
+        "type": "fact"
+      },
+      {
+        "from": "lao",
+        "to": "shots",
+        "label": "denies",
+        "type": "fact"
+      },
+      {
+        "from": "shots",
+        "to": "balls",
+        "label": "would explain",
+        "type": "theory"
+      },
+      {
+        "from": "gas",
+        "to": "balls",
+        "label": "might explain",
+        "type": "theory"
+      },
+      {
+        "from": "river",
+        "to": "gas",
+        "label": "would produce",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "What would cameras on both banks show on the same night?",
+    "How old are the first written reports?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Naga fireball",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Naga_fireball"
+    },
+    {
+      "id": "star",
+      "title": "Scientist insists Naga fireballs are prank by Laos villagers",
+      "publisher": "The Star, from The Nation",
+      "year": "2023",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2023/10/30/scientist-insists-naga-fireballs-are-prank-by-laos-villagers"
+    },
+    {
+      "id": "skeptoid",
+      "title": "The Naga fireballs",
+      "publisher": "Skeptoid",
+      "year": "2009",
+      "url": "https://skeptoid.com/episodes/183"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Beung Fai Phraya Nag (187) ball.JPG",
+      "caption": "A 30-second exposure of the Mekong, 19 October 2013. The photographer labels the rising lights Naga fireballs",
+      "alt": "Night view over a wide river with thin orange light trails in the sky, a bright glow on the near bank and a crowd sitting on the grass"
+    }
+  ],
+  "related": [
+    "chir-batti",
+    "hessdalen-lights"
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "slug": "lonar-lake",
+  "title": "The crater lake that turned pink",
+  "titleHi": "गुलाबी हुई लोणार झील",
+  "category": "unsolved",
+  "status": "explained",
+  "statusNote": "Salt-loving microbes made the colour. The age of the crater is still argued.",
+  "tags": [
+    "lake",
+    "meteorite",
+    "maharashtra"
+  ],
+  "place": "Lonar, Buldhana",
+  "state": "Maharashtra",
+  "country": "India",
+  "map": {
+    "lat": 19.9767,
+    "lng": 76.5072
+  },
+  "year": 2020,
+  "yearLabel": "June 2020",
+  "art": "lake",
+  "question": "What turned a green crater lake pink within days?",
+  "summary": "A meteorite dug this bowl out of solid volcanic rock, and it filled with salty water. In June 2020 the green lake went pink. Satellites saw it happen. Within weeks two laboratories were testing jars of pink water.",
+  "sections": [
+    {
+      "heading": "The crater",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The crater is about 1.8 km across. It was made by a very fast meteorite that struck the volcanic rock of the Deccan.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Scientists disagree about its age. Older tests gave about 52,000 years. A later method gave about 570,000 years, and that result is disputed.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The lake is both salty and alkaline.",
+          "sources": [
+            "wiki",
+            "weather"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The change",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Satellite pictures from 25 May and 10 June 2020 show it changing from green to pink.",
+          "sources": [
+            "nasa"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Local officials noticed it in early June. Water samples went to laboratories in Nagpur and Pune.",
+          "sources": [
+            "weather",
+            "drishti"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "It was reported that the lake had also turned reddish more than twenty years before.",
+          "sources": [
+            "weather"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The answer",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The Agharkar Research Institute in Pune found large numbers of Haloarchaea, microbes that love salt and make a pink pigment.",
+          "sources": [
+            "drishti"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Hot, dry weather had lowered the water and made it saltier, which let them multiply.",
+          "sources": [
+            "nasa",
+            "drishti"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Flamingos feed on the same microbes and get some of their colour from them.",
+          "sources": [
+            "drishti"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Some posts blamed the lockdown, pollution or a bad omen. The samples pointed to microbes.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "52,000 or 570,000 years ago",
+      "text": "A meteorite makes the crater.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "25 May 2020",
+      "text": "The lake looks green from space.",
+      "sources": [
+        "nasa"
+      ]
+    },
+    {
+      "date": "10 June 2020",
+      "text": "It looks pink.",
+      "sources": [
+        "nasa"
+      ]
+    },
+    {
+      "date": "July 2020",
+      "text": "Laboratory findings are reported.",
+      "sources": [
+        "drishti"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "microbes",
+      "name": "Salt-loving microbes",
+      "summary": "Haloarchaea multiplied as the water became saltier.",
+      "for": [
+        "They were found in the samples.",
+        "The colour fades when they die back.",
+        "Lakes in Iran and Australia turn pink for similar reasons."
+      ],
+      "against": [
+        "Exactly why it was so sudden in 2020 is less clear."
+      ]
+    },
+    {
+      "id": "algae",
+      "name": "Red algae",
+      "summary": "Dunaliella algae made the colour.",
+      "for": [
+        "They live in salty lakes and can turn red.",
+        "It was the first guess of several experts."
+      ],
+      "against": [
+        "The Pune laboratory pointed to Haloarchaea instead."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "lake",
+        "kind": "place",
+        "label": "Lonar Lake",
+        "note": "A salty lake in a crater 1.8 km wide.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Lonar Crater seen from above.jpg"
+      },
+      {
+        "id": "rock",
+        "kind": "event",
+        "label": "The meteorite",
+        "note": "Struck volcanic rock at great speed.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "sat",
+        "kind": "document",
+        "label": "Two satellite pictures",
+        "note": "25 May and 10 June 2020.",
+        "sources": [
+          "nasa"
+        ]
+      },
+      {
+        "id": "jars",
+        "kind": "object",
+        "label": "Water samples",
+        "note": "Tested in Nagpur and Pune.",
+        "sources": [
+          "drishti"
+        ]
+      },
+      {
+        "id": "haloa",
+        "kind": "object",
+        "label": "Haloarchaea",
+        "note": "Microbes with a pink pigment.",
+        "sources": [
+          "drishti"
+        ]
+      },
+      {
+        "id": "flam",
+        "kind": "object",
+        "label": "Flamingos",
+        "note": "They eat the microbes.",
+        "sources": [
+          "drishti"
+        ]
+      },
+      {
+        "id": "salt",
+        "kind": "theory",
+        "label": "Rising salt",
+        "note": "Less water, more salt, more microbes.",
+        "sources": []
+      },
+      {
+        "id": "algae",
+        "kind": "theory",
+        "label": "Red algae",
+        "note": "The first guess.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "rock",
+        "to": "lake",
+        "label": "made the bowl of",
+        "type": "fact"
+      },
+      {
+        "from": "sat",
+        "to": "lake",
+        "label": "caught the change in",
+        "type": "fact"
+      },
+      {
+        "from": "jars",
+        "to": "lake",
+        "label": "came from",
+        "type": "fact"
+      },
+      {
+        "from": "haloa",
+        "to": "jars",
+        "label": "were found in",
+        "type": "fact"
+      },
+      {
+        "from": "salt",
+        "to": "haloa",
+        "label": "helped to grow",
+        "type": "theory"
+      },
+      {
+        "from": "flam",
+        "to": "haloa",
+        "label": "feed on",
+        "type": "fact"
+      },
+      {
+        "from": "algae",
+        "to": "lake",
+        "label": "were first blamed for",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "How old is the crater?",
+    "Will the lake turn pink more often as it dries?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Lonar Lake",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Lonar_Lake"
+    },
+    {
+      "id": "nasa",
+      "title": "Lonar Lake tries on a rosy color",
+      "publisher": "NASA Earth Observatory",
+      "year": "2020",
+      "url": "https://earthobservatory.nasa.gov/images/146859/lonar-lake-tries-on-a-rosy-color"
+    },
+    {
+      "id": "drishti",
+      "title": "Reasons behind pink water of Lonar Lake",
+      "publisher": "Drishti IAS",
+      "year": "2020",
+      "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/reasons-behind-pink-water-of-lonar-lake"
+    },
+    {
+      "id": "weather",
+      "title": "Lonar Lake changes colour to pink",
+      "publisher": "The Weather Channel India",
+      "year": "2020",
+      "url": "https://weather.com/en-IN/india/news/news/2020-06-11-maharashtras-lonar-lake-changes-colour-pink-astounds-scientists"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Lonar Crater seen from above.jpg",
+      "caption": "Lonar Lake in its usual green, seen from the rim",
+      "alt": "Green lake below a low wooded crater wall, seen from a slope with dry grass and bushes"
+    }
+  ],
+  "related": [
+    "kerala-red-rain",
+    "tunguska"
+  ]
+}

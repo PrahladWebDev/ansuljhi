@@ -1,0 +1,334 @@
+{
+  "slug": "baghdad-battery",
+  "title": "The Baghdad battery",
+  "titleHi": "बगदाद की बैटरी",
+  "category": "ancient",
+  "status": "explained",
+  "statusNote": "Archaeologists don't think it was a battery. What it was for is still unclear.",
+  "tags": [
+    "artifact",
+    "electricity",
+    "iraq"
+  ],
+  "place": "Khujut Rabu, near Baghdad",
+  "state": "Baghdad",
+  "country": "Iraq",
+  "map": {
+    "lat": 33.2,
+    "lng": 44.52
+  },
+  "year": 100,
+  "yearLabel": "Between 150 BCE and 650 CE",
+  "art": "rings",
+  "question": "Did someone make electricity 1,800 years before the first battery?",
+  "summary": "A clay jar, a copper tube and an iron rod, sealed with tar. Fill a copy with vinegar and it gives a small voltage. That is enough to make a famous mystery, but not enough to show that anyone ever used it that way.",
+  "sections": [
+    {
+      "heading": "The find",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The jar was found in 1936 at Khujut Rabu, near the old city of Ctesiphon in Iraq.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It holds a copper tube and an iron rod, fixed with bitumen, a natural tar.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It belongs to the Parthian or the Sasanian age. Nobody recorded exactly how it was dug up.",
+          "sources": [
+            "wiki",
+            "skeptoid"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The battery idea",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 1938 Wilhelm König, who worked at the museum in Baghdad, suggested that it was a battery for plating objects with gold.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Copies filled with an acid give between 0.8 and 2 volts.",
+          "sources": [
+            "history"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "No electroplated object from that time is known. Paul Craddock of the British Museum said that gold work there was done with ordinary methods.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "No wires have been found with it.",
+          "sources": [
+            "duk"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The plainer idea",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Similar jars were found nearby. Some held copper or bronze tubes with remains of rotted papyrus or plant fibre.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "They may have held sacred scrolls or magic spells, buried for protection.",
+          "sources": [
+            "wiki",
+            "skeptoid"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Most of the objects have been missing since the Iraq Museum was looted in 2003.",
+          "sources": [
+            "wiki",
+            "skeptoid"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1930",
+      "text": "Similar jars are dug up at Seleucia.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1936",
+      "text": "The jar is found at Khujut Rabu.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1938",
+      "text": "König suggests that it was a battery.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2003",
+      "text": "The museum is looted.",
+      "sources": [
+        "skeptoid"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "scroll",
+      "name": "A holder for scrolls or spells",
+      "summary": "The tube protected something written, and the jar was buried.",
+      "for": [
+        "Similar jars had remains of papyrus or fibre.",
+        "The tar seal suits a sealed container."
+      ],
+      "against": [
+        "This jar itself had no scroll left."
+      ]
+    },
+    {
+      "id": "battery",
+      "name": "A battery",
+      "summary": "It powered gold plating or healing shocks.",
+      "for": [
+        "Copies make a small voltage."
+      ],
+      "against": [
+        "Almost any two metals in acid make a voltage.",
+        "No wires or plated objects have been found.",
+        "The seal makes it hard to refill."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "jar",
+        "kind": "object",
+        "label": "The jar",
+        "note": "About 14 cm tall, with a copper tube and an iron rod.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Ironie pile Bagdad.jpg"
+      },
+      {
+        "id": "site",
+        "kind": "place",
+        "label": "Khujut Rabu",
+        "note": "Where it was found in 1936.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "konig",
+        "kind": "person",
+        "label": "Wilhelm König",
+        "note": "First to call it a battery.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "copies",
+        "kind": "event",
+        "label": "Working copies",
+        "note": "They give 0.8 to 2 volts.",
+        "sources": [
+          "history"
+        ]
+      },
+      {
+        "id": "others",
+        "kind": "object",
+        "label": "The other jars",
+        "note": "Some held rotted papyrus.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "loot",
+        "kind": "event",
+        "label": "The looting of 2003",
+        "note": "The jar has been missing since.",
+        "sources": [
+          "skeptoid"
+        ]
+      },
+      {
+        "id": "scroll",
+        "kind": "theory",
+        "label": "A scroll holder",
+        "note": "Fits the other finds.",
+        "sources": []
+      },
+      {
+        "id": "battery",
+        "kind": "theory",
+        "label": "A battery",
+        "note": "Possible in a workshop. No sign of it in the past.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "jar",
+        "to": "site",
+        "label": "was found at",
+        "type": "fact"
+      },
+      {
+        "from": "konig",
+        "to": "battery",
+        "label": "suggested",
+        "type": "fact"
+      },
+      {
+        "from": "copies",
+        "to": "battery",
+        "label": "show it could work as",
+        "type": "theory"
+      },
+      {
+        "from": "others",
+        "to": "scroll",
+        "label": "support",
+        "type": "theory"
+      },
+      {
+        "from": "others",
+        "to": "jar",
+        "label": "are very like",
+        "type": "fact"
+      },
+      {
+        "from": "loot",
+        "to": "jar",
+        "label": "took away",
+        "type": "fact"
+      },
+      {
+        "from": "scroll",
+        "to": "jar",
+        "label": "may explain",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Where is the jar now?",
+    "What was inside it when it was buried?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Baghdad Battery",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Baghdad_Battery"
+    },
+    {
+      "id": "skeptoid",
+      "title": "Draining the Baghdad battery",
+      "publisher": "Skeptoid",
+      "year": "2018",
+      "url": "https://skeptoid.com/episodes/640"
+    },
+    {
+      "id": "history",
+      "title": "Could ancient Mesopotamians have built a battery?",
+      "publisher": "History.com",
+      "year": "2026",
+      "url": "https://www.history.com/articles/baghdad-battery"
+    },
+    {
+      "id": "duk",
+      "title": "The mystery of the Baghdad battery",
+      "publisher": "Discovery UK",
+      "year": "2022",
+      "url": "https://discoveryuk.com/mysteries/the-mystery-of-the-baghdad-battery/"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Ironie pile Bagdad.jpg",
+      "caption": "A drawing of the jar, the copper tube and the iron rod",
+      "alt": "Coloured drawing of a cream clay jar marked 14 cm, beside a dark metal tube and a thin rusted rod"
+    }
+  ],
+  "related": [
+    "antikythera-mechanism",
+    "iron-pillar-delhi"
+  ]
+}

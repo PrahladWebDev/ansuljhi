@@ -1,0 +1,321 @@
+{
+  "slug": "chir-batti",
+  "title": "The ghost lights of the Rann",
+  "titleHi": "छिर बत्ती",
+  "category": "paranormal",
+  "status": "open",
+  "statusNote": "Marsh gas is the usual answer. Nobody has tested it here.",
+  "tags": [
+    "ghost light",
+    "desert",
+    "kutch"
+  ],
+  "place": "Banni grasslands, Kutch",
+  "state": "Gujarat",
+  "country": "India",
+  "map": {
+    "lat": 23.6,
+    "lng": 69.7
+  },
+  "year": 2007,
+  "yearLabel": "Told for centuries",
+  "art": "rings",
+  "question": "What are the balls of light that drift over the salt marsh at night?",
+  "summary": "People in the Banni grasslands talk of a ball of light that floats just above the ground, changes colour and seems to follow travellers. Soldiers and bird scientists say they have seen it. It has never been properly photographed.",
+  "sections": [
+    {
+      "heading": "What people describe",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Chir batti means ghost light in the local Kutchi-Sindhi language.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Witnesses speak of a light as bright as a mercury lamp, blue, red or yellow, moving fast and then stopping.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "They say it stays between two and ten feet above the ground and comes on dark nights.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Some say that it seems to follow people, and that anyone who follows it gets lost.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Who has seen it",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "Border Security Force soldiers and a team of Indian and American bird scientists are said to have seen it.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Jugal Tiwari, a biologist who works in the area, says he has seen it more than 100 times.",
+          "sources": [
+            "wonder"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A newspaper writer who went with a team to record it noted that it still has no reliable photograph and no proper scientific explanation.",
+          "sources": [
+            "dh"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The usual explanation",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "Rotting plants in wet ground give off phosphine and methane. Phosphine can catch fire by itself in air and light the methane.",
+          "sources": [
+            "wiki",
+            "dw"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Banni is a seasonal wetland beside a salt desert.",
+          "sources": [
+            "wiki",
+            "dh"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Folk stories say the lights are spirits.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "For centuries",
+      "text": "Stories of the light are told in the villages.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "August 2007",
+      "text": "The Indian Express reports the sightings.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "gas",
+      "name": "Burning marsh gas",
+      "summary": "Gas from rotting plants glows or burns above the wet ground.",
+      "for": [
+        "The ground floods every year.",
+        "Similar lights are reported over marshes in other countries."
+      ],
+      "against": [
+        "A gas flame would not easily travel fast or follow people.",
+        "No gas has been measured during a sighting."
+      ]
+    },
+    {
+      "id": "lamps",
+      "name": "Distant lamps and warm air",
+      "summary": "Vehicle lights or lamps far away look closer and seem to float.",
+      "for": [
+        "The land is very flat and dark, so light carries far.",
+        "It would explain colour changes and jumps."
+      ],
+      "against": [
+        "People say the lights were seen long before cars."
+      ]
+    },
+    {
+      "id": "spirits",
+      "name": "Spirits",
+      "summary": "The lights are ghosts.",
+      "for": [
+        "It is an old local belief."
+      ],
+      "against": [
+        "Nothing can test it."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "banni",
+        "kind": "place",
+        "label": "Banni grasslands",
+        "note": "A seasonal marsh beside the Rann of Kutch.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Rann of Kutch, India ESA377539.jpg"
+      },
+      {
+        "id": "light",
+        "kind": "event",
+        "label": "The light",
+        "note": "A drifting ball that changes colour.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "bsf",
+        "kind": "person",
+        "label": "Border soldiers",
+        "note": "Said to have seen it on patrol.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "bird",
+        "kind": "person",
+        "label": "Bird scientists",
+        "note": "A local and American team.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "photo",
+        "kind": "document",
+        "label": "The missing photograph",
+        "note": "No reliable picture exists.",
+        "sources": [
+          "dh"
+        ]
+      },
+      {
+        "id": "gas",
+        "kind": "theory",
+        "label": "Marsh gas",
+        "note": "The usual answer. Not tested here.",
+        "sources": []
+      },
+      {
+        "id": "lamps",
+        "kind": "theory",
+        "label": "Distant lamps",
+        "note": "Another ordinary possibility.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "light",
+        "to": "banni",
+        "label": "is reported over",
+        "type": "witness"
+      },
+      {
+        "from": "bsf",
+        "to": "light",
+        "label": "reported",
+        "type": "witness"
+      },
+      {
+        "from": "bird",
+        "to": "light",
+        "label": "reported",
+        "type": "witness"
+      },
+      {
+        "from": "photo",
+        "to": "light",
+        "label": "leaves open what is",
+        "type": "fact"
+      },
+      {
+        "from": "gas",
+        "to": "light",
+        "label": "might explain",
+        "type": "theory"
+      },
+      {
+        "from": "banni",
+        "to": "gas",
+        "label": "has the right ground for",
+        "type": "theory"
+      },
+      {
+        "from": "lamps",
+        "to": "light",
+        "label": "might explain",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Can anyone film it with instruments running?",
+    "Does it appear only after the marsh has flooded?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Chir batti",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Chir_batti"
+    },
+    {
+      "id": "dh",
+      "title": "A unique grassland ecosystem",
+      "publisher": "Deccan Herald",
+      "year": "",
+      "url": "https://www.deccanherald.com/science/unique-grassland-ecosystem-2061207"
+    },
+    {
+      "id": "wonder",
+      "title": "Chir Batti",
+      "publisher": "Wondermondo",
+      "year": "",
+      "url": "https://wondermondo.com/chir-batti"
+    },
+    {
+      "id": "dw",
+      "title": "The Rann of Kutch",
+      "publisher": "Discover Wildlife",
+      "year": "",
+      "url": "https://www.discoverwildlife.com/environment/rann-of-kutch"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Rann of Kutch, India ESA377539.jpg",
+      "caption": "The edge of the Rann of Kutch from space. Plants show up red in this kind of picture",
+      "alt": "Satellite picture of white salt flats, square blue-green salt ponds and brown land with bright red patches"
+    }
+  ],
+  "related": [
+    "hessdalen-lights",
+    "naga-fireballs"
+  ]
+}

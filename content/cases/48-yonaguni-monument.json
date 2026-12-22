@@ -1,0 +1,318 @@
+{
+  "slug": "yonaguni-monument",
+  "title": "The steps under the sea at Yonaguni",
+  "titleHi": "समुद्र के नीचे की सीढ़ियाँ",
+  "category": "ancient",
+  "status": "explained",
+  "statusNote": "Most geologists who studied it say that nature cut it. One professor disagreed for decades.",
+  "tags": [
+    "underwater",
+    "japan",
+    "geology"
+  ],
+  "place": "Off Yonaguni Island",
+  "state": "Okinawa",
+  "country": "Japan",
+  "map": {
+    "lat": 24.4358,
+    "lng": 123.0114
+  },
+  "year": 1986,
+  "yearLabel": "Found in 1986",
+  "art": "waves",
+  "question": "Is it a drowned pyramid, or rock that broke in straight lines?",
+  "summary": "A diver looking for hammerhead sharks found giant steps, flat terraces and sharp corners on the sea floor. One Japanese professor saw a lost city. Other geologists saw sandstone doing what sandstone does.",
+  "sections": [
+    {
+      "heading": "The discovery",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Kihachiro Aratake found it in 1986 while diving off the south coast of Yonaguni.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It is made of sandstone and mudstone laid down about 20 million years ago.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Most of it is one piece with the rock below. It was not put together from blocks.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The case for people",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "Masaaki Kimura of the University of the Ryukyus said that he could see a pyramid, castles, roads and a stadium.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He first said that it was at least 10,000 years old. In 2007 he changed that to between 2,000 and 3,000 years.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Neither the Japanese government's culture agency nor Okinawa Prefecture treats it as a historic site.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The case for nature",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The geologist Robert Schoch dived there. He found that the rock splits easily along flat layers and straight upright cracks.",
+          "sources": [
+            "natgeo",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The same kind of steps can be seen on land at Sanninudai, on the same island.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A Japanese study in 2019 mapped the island's rocks and concluded that the formation is natural.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "It is often linked to the lost continent of Mu. Geologists have found no such continent.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "About 20 million years ago",
+      "text": "The rock is laid down.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1986",
+      "text": "Aratake finds the formation.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "Kimura changes his estimate of its age.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "A mapping study finds it natural.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "natural",
+      "name": "Natural rock",
+      "summary": "Layers and cracks broke in straight lines, and strong currents swept it clean.",
+      "for": [
+        "The same shapes stand on land nearby.",
+        "It is joined to the rock below.",
+        "Earthquakes are common there."
+      ],
+      "against": [
+        "So many odd shapes close together look planned to some divers."
+      ]
+    },
+    {
+      "id": "built",
+      "name": "Shaped by people",
+      "summary": "It was carved when the sea was lower.",
+      "for": [
+        "It has flat terraces and sharp corners.",
+        "There are few loose blocks lying around."
+      ],
+      "against": [
+        "No tools, pottery or writing are accepted as coming from it.",
+        "The strong currents can explain the missing blocks."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "steps",
+        "kind": "place",
+        "label": "The formation",
+        "note": "Terraces and steps under the sea.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Yonaguni Monument Terraces midpart NWW.jpg"
+      },
+      {
+        "id": "diver",
+        "kind": "person",
+        "label": "Kihachiro Aratake",
+        "note": "Found it while looking for sharks.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "kimura",
+        "kind": "person",
+        "label": "Masaaki Kimura",
+        "note": "Saw the work of people.",
+        "sources": [
+          "natgeo"
+        ]
+      },
+      {
+        "id": "schoch",
+        "kind": "person",
+        "label": "Robert Schoch",
+        "note": "Saw natural rock.",
+        "sources": [
+          "natgeo"
+        ]
+      },
+      {
+        "id": "land",
+        "kind": "place",
+        "label": "Sanninudai",
+        "note": "The same steps on dry land.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "study",
+        "kind": "document",
+        "label": "The 2019 study",
+        "note": "Mapped the rock and found it natural.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "natural",
+        "kind": "theory",
+        "label": "Natural rock",
+        "note": "What most geologists say.",
+        "sources": []
+      },
+      {
+        "id": "built",
+        "kind": "theory",
+        "label": "A lost city",
+        "note": "Kimura's reading.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "diver",
+        "to": "steps",
+        "label": "found",
+        "type": "fact"
+      },
+      {
+        "from": "kimura",
+        "to": "built",
+        "label": "argued for",
+        "type": "fact"
+      },
+      {
+        "from": "schoch",
+        "to": "natural",
+        "label": "argues for",
+        "type": "fact"
+      },
+      {
+        "from": "land",
+        "to": "steps",
+        "label": "looks just like",
+        "type": "fact"
+      },
+      {
+        "from": "land",
+        "to": "natural",
+        "label": "supports",
+        "type": "fact"
+      },
+      {
+        "from": "study",
+        "to": "natural",
+        "label": "supports",
+        "type": "fact"
+      },
+      {
+        "from": "built",
+        "to": "steps",
+        "label": "might explain",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Did people ever use the rock while it stood above water?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Yonaguni Monument",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+    },
+    {
+      "id": "natgeo",
+      "title": "Japan's ancient underwater pyramid mystifies scholars",
+      "publisher": "National Geographic",
+      "year": "2007",
+      "url": "https://www.nationalgeographic.com/history/article/yonaguni-jima-japan-underwater-city"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Yonaguni Monument Terraces midpart NWW.jpg",
+      "caption": "Terraces in the middle part of the formation",
+      "alt": "Underwater view, all blue, of wide flat rock steps with straight edges rising to the right"
+    }
+  ],
+  "related": [
+    "dwarka",
+    "bermuda-triangle"
+  ]
+}

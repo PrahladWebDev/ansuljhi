@@ -1,0 +1,390 @@
+{
+  "slug": "padmanabhaswamy-vault",
+  "title": "The vault that stays shut",
+  "titleHi": "पद्मनाभस्वामी मंदिर का बंद तहखाना",
+  "category": "unsolved",
+  "status": "open",
+  "statusNote": "No court team has opened Vault B. An audit says others did.",
+  "tags": [
+    "temple",
+    "treasure",
+    "kerala"
+  ],
+  "place": "Sree Padmanabhaswamy Temple, Thiruvananthapuram",
+  "state": "Kerala",
+  "country": "India",
+  "map": {
+    "lat": 8.4828,
+    "lng": 76.9436
+  },
+  "year": 2011,
+  "yearLabel": "Since 2011",
+  "art": "ruins",
+  "question": "What is inside Vault B, and has it really never been opened?",
+  "summary": "In 2011 a court-ordered team opened the temple's vaults and found one of the largest treasures ever recorded. One chamber stayed shut. Stories say it is sealed by snakes and a curse. An official audit says the door has been opened before.",
+  "sections": [
+    {
+      "heading": "The treasure",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In June 2011 the Supreme Court of India had the temple's vaults opened after a petition asked for openness about how it was run.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Inside were gold crowns, coins, statues, thrones and precious stones.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The vaults are labelled A to F. The team did not open Vault B.",
+          "sources": [
+            "dh",
+            "tnm"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why it stayed shut",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The team planned to use a locksmith to open the door gently. The Travancore royal family got a court order that stopped it.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "The family says that opening it would offend the deity. In 2017 a member said there was a secret passage behind it.",
+          "sources": [
+            "tnm2",
+            "quint"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Popular stories say that cobras guard the door, or that the sea will flood Kerala if it opens.",
+          "sources": [
+            "tribune",
+            "oneindia"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Was it opened before?",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Vinod Rai, a former Comptroller and Auditor General, audited the temple for the court. In 2014 he reported that Vault B had been opened at least seven times since 1990.",
+          "sources": [
+            "tribune",
+            "dh"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "News reports do not agree on the count. Some say once in 1990 and twice in 2002. Others say twice in 1990 and five times in 2002.",
+          "sources": [
+            "tnm",
+            "tnm3"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2020 the Supreme Court upheld the family's role in running the temple. It left the choice about Vault B to the temple's committees.",
+          "sources": [
+            "dh",
+            "tribune2"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "June 2011",
+      "text": "Court-appointed observers open the vaults.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "July 2011",
+      "text": "A court order stops work on Vault B.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "The audit says Vault B has been opened before.",
+      "sources": [
+        "tribune"
+      ]
+    },
+    {
+      "date": "13 July 2020",
+      "text": "The Supreme Court gives its judgment.",
+      "sources": [
+        "tribune2"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "treasure",
+      "name": "More treasure",
+      "summary": "It holds gold and jewels like the other vaults.",
+      "for": [
+        "The other vaults did.",
+        "It is close to the main shrine, like Vault A."
+      ],
+      "against": [
+        "No list of its contents has been made public."
+      ]
+    },
+    {
+      "id": "little",
+      "name": "Less than people hope",
+      "summary": "If it was opened several times, its contents may be known or partly moved.",
+      "for": [
+        "The audit found it had been opened.",
+        "The audit also found poor records and missing gold elsewhere in the temple."
+      ],
+      "against": [
+        "The audit did not say what was inside."
+      ]
+    },
+    {
+      "id": "curse",
+      "name": "A sealed and cursed door",
+      "summary": "It must not be opened.",
+      "for": [
+        "It is a sincere belief for many people."
+      ],
+      "against": [
+        "If the audit is right, the door has been opened without disaster."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "temple",
+        "kind": "place",
+        "label": "The temple",
+        "note": "Dedicated to Vishnu. Often called the richest in the world.",
+        "sources": [
+          "tnm"
+        ],
+        "image": "File:Padmanabhaswamy Temple Gopuram, eastern view.JPG"
+      },
+      {
+        "id": "vaulta",
+        "kind": "place",
+        "label": "Vault A",
+        "note": "Opened on 30 June 2011.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "vaultb",
+        "kind": "place",
+        "label": "Vault B",
+        "note": "The chamber that stayed shut.",
+        "sources": [
+          "dh"
+        ]
+      },
+      {
+        "id": "court",
+        "kind": "event",
+        "label": "The court order of 2011",
+        "note": "Stopped the team before a locksmith came.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "family",
+        "kind": "person",
+        "label": "The Travancore royal family",
+        "note": "Opposed the opening.",
+        "sources": [
+          "quint"
+        ]
+      },
+      {
+        "id": "audit",
+        "kind": "document",
+        "label": "The 2014 audit",
+        "note": "Says Vault B had been opened at least seven times.",
+        "sources": [
+          "tribune"
+        ]
+      },
+      {
+        "id": "rai",
+        "kind": "person",
+        "label": "Vinod Rai",
+        "note": "Former Comptroller and Auditor General.",
+        "sources": [
+          "tribune"
+        ]
+      },
+      {
+        "id": "curse",
+        "kind": "theory",
+        "label": "The curse",
+        "note": "Cobras, a flood, bad luck.",
+        "sources": []
+      },
+      {
+        "id": "known",
+        "kind": "theory",
+        "label": "Opened before",
+        "note": "What the audit's records show.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "temple",
+        "to": "vaulta",
+        "label": "holds",
+        "type": "fact"
+      },
+      {
+        "from": "temple",
+        "to": "vaultb",
+        "label": "holds",
+        "type": "fact"
+      },
+      {
+        "from": "family",
+        "to": "court",
+        "label": "asked for",
+        "type": "fact"
+      },
+      {
+        "from": "court",
+        "to": "vaultb",
+        "label": "protected",
+        "type": "fact"
+      },
+      {
+        "from": "rai",
+        "to": "audit",
+        "label": "wrote",
+        "type": "fact"
+      },
+      {
+        "from": "audit",
+        "to": "known",
+        "label": "supports",
+        "type": "fact"
+      },
+      {
+        "from": "known",
+        "to": "curse",
+        "label": "weakens",
+        "type": "theory"
+      },
+      {
+        "from": "curse",
+        "to": "vaultb",
+        "label": "is told about",
+        "type": "witness"
+      }
+    ]
+  },
+  "unanswered": [
+    "What did the people who opened it see?",
+    "Will the committees ever open it?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Padmanabhaswamy Temple treasure",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Padmanabhaswamy_Temple_treasure"
+    },
+    {
+      "id": "tribune",
+      "title": "SC upholds Shebait rights of Travancore royal family",
+      "publisher": "The Tribune",
+      "year": "2020",
+      "url": "https://www.tribuneindia.com/news/nation/sc-upholds-shebait-rights-of-travancore-royal-family-in-administration-of-sree-padmanabhaswamy-temple-112338/amp"
+    },
+    {
+      "id": "tribune2",
+      "title": "SC to decide whether to open Vault B",
+      "publisher": "The Tribune",
+      "year": "2020",
+      "url": "https://www.tribuneindia.com/news/nation/sc-to-decide-whether-to-open-vault-b-of-shree-padmanabhaswamy-temple-112338"
+    },
+    {
+      "id": "dh",
+      "title": "Mystery over treasure trove of temple's B vault resurfaces",
+      "publisher": "Deccan Herald",
+      "year": "",
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkerala%2Fmystery-over-treasure-trove-of-padmanabhaswamy-temples-b-vault-resurfaces-3672666"
+    },
+    {
+      "id": "tnm",
+      "title": "Will the temple's vault B be opened? SC to decide",
+      "publisher": "The News Minute",
+      "year": "2020",
+      "url": "https://www.thenewsminute.com/article/will-sree-padmanabhaswamy-temple-s-vault-b-be-opened-sc-decide-monday-128466"
+    },
+    {
+      "id": "tnm2",
+      "title": "Vault B should not be opened, it has a secret passage",
+      "publisher": "The News Minute",
+      "year": "2017",
+      "url": "https://www.thenewsminute.com/amp/story/kerala/vault-b-should-not-be-opened-it-has-secret-passage-travancore-royal-family-tnm-64963"
+    },
+    {
+      "id": "tnm3",
+      "title": "The myths of the unopened Vault B",
+      "publisher": "The News Minute",
+      "year": "",
+      "url": "https://www.thenewsminute.com/amp/story/kerala/sree-padmanabha-swamy-temple-and-myths-unopened-vault-b-48325"
+    },
+    {
+      "id": "quint",
+      "title": "World's richest Hindu temple and the myths of the unopened vault",
+      "publisher": "The Quint",
+      "year": "",
+      "url": "https://www.thequint.com/amp/story/news/india/worlds-richest-hindu-temple-and-the-myths-of-the-unopened-vault"
+    },
+    {
+      "id": "oneindia",
+      "title": "Former CAG debunks mystery behind the temple",
+      "publisher": "Oneindia",
+      "year": "2014",
+      "url": "https://www.oneindia.com/feature/former-cag-debunks-mystery-behind-sree-padmanabha-swamy-1501687.html"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Padmanabhaswamy Temple Gopuram, eastern view.JPG",
+      "caption": "The eastern gateway tower of the temple",
+      "alt": "Wide golden temple tower covered in rows of carved figures, with seven finials along the top, against a cloudy sky"
+    }
+  ],
+  "related": [
+    "bhangarh-fort",
+    "oak-island"
+  ]
+}

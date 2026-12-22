@@ -1,0 +1,355 @@
+{
+  "slug": "iron-pillar-delhi",
+  "title": "The iron pillar that will not rust",
+  "titleHi": "दिल्ली का लौह स्तंभ",
+  "category": "ancient",
+  "status": "explained",
+  "statusNote": "Phosphorus in the iron explains most of it. How much Delhi's climate helped is still discussed.",
+  "tags": [
+    "metal",
+    "gupta",
+    "delhi"
+  ],
+  "place": "Qutb complex, Mehrauli",
+  "state": "Delhi",
+  "country": "India",
+  "map": {
+    "lat": 28.5247,
+    "lng": 77.1851
+  },
+  "year": 400,
+  "yearLabel": "About 400 CE",
+  "art": "ruins",
+  "question": "Why has an iron pillar stood in the open for 1,600 years without rusting away?",
+  "summary": "Iron left in the rain should crumble. This pillar has stood outdoors since the Gupta age and still carries readable writing. People have credited lost science, magic and even visitors from space. A metallurgist found the answer in the metal.",
+  "sections": [
+    {
+      "heading": "The pillar",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The pillar is 7.21 metres high and weighs more than six tonnes.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Its oldest inscription is about a king named Chandra. He is generally taken to be the Gupta emperor Chandragupta II, who ruled from about 375 to 415 CE.",
+          "sources": [
+            "wiki",
+            "core"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "It was probably not made for Delhi. The inscription names a hill called Vishnupadagiri, which researchers place at Udayagiri in Madhya Pradesh.",
+          "sources": [
+            "core",
+            "odisha"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What is in the iron",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The iron holds an unusual amount of phosphorus. The smiths did not add limestone when they smelted it, so the phosphorus stayed in the metal.",
+          "sources": [
+            "iupac"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A thin, even layer containing iron phosphate has formed on the surface. It shields the metal below.",
+          "sources": [
+            "wiki",
+            "core"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "R. Balasubramaniam of IIT Kanpur studied the rust itself and worked out how the layer forms.",
+          "sources": [
+            "core",
+            "iupac"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What is still argued",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "One group of researchers gives more weight to Delhi's mild climate than to the metal.",
+          "sources": [
+            "iupac"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The iron pillar at Dhar in Madhya Pradesh resists rust as well.",
+          "sources": [
+            "odisha"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Some websites call it proof of lost technology or alien help. The metal can be explained by the way ancient Indian smiths worked.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "About 400 CE",
+      "text": "The pillar is made in the reign of a king named Chandra.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "11th century",
+      "text": "It is thought to have been moved to Delhi by Anangpal Tomar.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1875",
+      "text": "A corrected reading of the inscription gives the king's name as Chandra.",
+      "sources": [
+        "core2"
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "Balasubramaniam publishes his explanation of the protective layer.",
+      "sources": [
+        "springer"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "metal",
+      "name": "The metal protects itself",
+      "summary": "High phosphorus lets a protective skin grow on the iron.",
+      "for": [
+        "The phosphate layer has been found and studied.",
+        "The old smelting method explains the extra phosphorus."
+      ],
+      "against": [
+        "It does not say how much the climate added."
+      ]
+    },
+    {
+      "id": "climate",
+      "name": "Delhi's weather is kind to iron",
+      "summary": "The air is dry for much of the year, so rust is slow.",
+      "for": [
+        "Iron does rust more slowly in dry air."
+      ],
+      "against": [
+        "It doesn't explain the phosphate layer on this iron."
+      ]
+    },
+    {
+      "id": "lost",
+      "name": "A lost secret",
+      "summary": "Its makers had knowledge that was later forgotten.",
+      "for": [
+        "Making a piece this large by hand took great skill."
+      ],
+      "against": [
+        "The skill is real, but nothing about the metal is beyond explanation."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "pillar",
+        "kind": "object",
+        "label": "The iron pillar",
+        "note": "More than six tonnes, in the open for about 1,600 years.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Iron Pillar, Delhi, May 2008.jpg"
+      },
+      {
+        "id": "king",
+        "kind": "person",
+        "label": "King Chandra",
+        "note": "Named in the inscription. Usually taken to be Chandragupta II.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "text",
+        "kind": "document",
+        "label": "The inscription",
+        "note": "The oldest writing on the pillar.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "hill",
+        "kind": "place",
+        "label": "Udayagiri",
+        "note": "The hill where it may first have stood.",
+        "sources": [
+          "core"
+        ]
+      },
+      {
+        "id": "phos",
+        "kind": "object",
+        "label": "Phosphorus",
+        "note": "Left in the iron because no limestone was used.",
+        "sources": [
+          "iupac"
+        ]
+      },
+      {
+        "id": "bala",
+        "kind": "person",
+        "label": "The metallurgist",
+        "note": "R. Balasubramaniam of IIT Kanpur, who studied its rust.",
+        "sources": [
+          "core"
+        ]
+      },
+      {
+        "id": "skin",
+        "kind": "theory",
+        "label": "A protective skin",
+        "note": "The explanation the tests support.",
+        "sources": []
+      },
+      {
+        "id": "dry",
+        "kind": "theory",
+        "label": "Delhi's climate",
+        "note": "It may help, but the amount is argued.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "text",
+        "to": "pillar",
+        "label": "is cut into",
+        "type": "fact"
+      },
+      {
+        "from": "text",
+        "to": "king",
+        "label": "praises",
+        "type": "fact"
+      },
+      {
+        "from": "hill",
+        "to": "pillar",
+        "label": "may have been the first home of",
+        "type": "theory"
+      },
+      {
+        "from": "phos",
+        "to": "pillar",
+        "label": "is unusually high in",
+        "type": "fact"
+      },
+      {
+        "from": "bala",
+        "to": "skin",
+        "label": "worked out",
+        "type": "fact"
+      },
+      {
+        "from": "phos",
+        "to": "skin",
+        "label": "helps to form",
+        "type": "fact"
+      },
+      {
+        "from": "skin",
+        "to": "pillar",
+        "label": "shields",
+        "type": "fact"
+      },
+      {
+        "from": "dry",
+        "to": "pillar",
+        "label": "may also protect",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "How much does the climate add?",
+    "What stood on top of the pillar?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Iron pillar of Delhi",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi"
+    },
+    {
+      "id": "iupac",
+      "title": "Article on the Delhi iron pillar and its rust",
+      "publisher": "Chemistry International, IUPAC",
+      "year": "2005",
+      "url": "https://old.iupac.org/publications/ci/2005/2706/3_veazey.html"
+    },
+    {
+      "id": "core",
+      "title": "New insights on the Delhi iron pillar, by R. Balasubramaniam",
+      "publisher": "National Metallurgical Laboratory, via CORE",
+      "year": "",
+      "url": "https://core.ac.uk/download/297714691.pdf"
+    },
+    {
+      "id": "core2",
+      "title": "The iron pillar at Delhi",
+      "publisher": "National Metallurgical Laboratory, via CORE",
+      "year": "",
+      "url": "https://core.ac.uk/download/297714682.pdf"
+    },
+    {
+      "id": "odisha",
+      "title": "Iron pillars of India, by Mayadhar Swain",
+      "publisher": "Odisha Review",
+      "year": "2021",
+      "url": "https://magazines.odisha.gov.in/orissareview/2021/August/engpdf/page-26-29.pdf"
+    },
+    {
+      "id": "springer",
+      "title": "Iron pillar at Delhi: list of studies",
+      "publisher": "Springer",
+      "year": "",
+      "url": "https://doi.org/10.1007/978-94-007-7747-7_8658"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Iron Pillar, Delhi, May 2008.jpg",
+      "caption": "The iron pillar in the Qutb complex, May 2008",
+      "alt": "Tall dark iron pillar with a carved top, inside a low metal fence on a paved court, with ruined stone arches behind"
+    }
+  ],
+  "related": [
+    "vaimanika-shastra",
+    "baghdad-battery"
+  ]
+}

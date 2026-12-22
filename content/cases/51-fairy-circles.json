@@ -1,0 +1,357 @@
+{
+  "slug": "fairy-circles",
+  "title": "The fairy circles of Namibia",
+  "titleHi": "नामीबिया के परी घेरे",
+  "category": "unsolved",
+  "status": "disputed",
+  "statusNote": "Two teams have each announced the answer. Their answers are different.",
+  "tags": [
+    "desert",
+    "termites",
+    "plants"
+  ],
+  "place": "Namib Desert",
+  "state": "Namib Desert",
+  "country": "Namibia",
+  "map": {
+    "lat": -25.0,
+    "lng": 15.95
+  },
+  "year": 2013,
+  "yearLabel": "Argued since the 1970s",
+  "art": "rings",
+  "question": "Who draws thousands of bare circles in the desert grass?",
+  "summary": "From the air the edge of the Namib Desert looks spotted. Each spot is a bare circle with a ring of taller grass. One group of scientists blames termites. Another says the grass does it alone. Both have published proof.",
+  "sections": [
+    {
+      "heading": "The circles",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "They are bare patches from 2 to 12 metres wide, often with a ring of taller grass around them.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They dot the dry grasslands of the Namib. Similar ones exist in Western Australia.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Scientists have worked on the question for nearly fifty years.",
+          "sources": [
+            "goe"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Team termite",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 2013 Norbert Jürgens of the University of Hamburg reported that sand termites kill the grass from below.",
+          "sources": [
+            "ham",
+            "natgeo"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "His team found the termites at more than 1,700 circles in Namibia, Angola and South Africa.",
+          "sources": [
+            "phys"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The bare soil stores rain water deep down, which keeps the termites alive.",
+          "sources": [
+            "natgeo",
+            "ham"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Team grass",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 2022 Stephan Getzin of the University of Göttingen reported that the grass inside died soon after rain, with no sign of termite damage to the roots.",
+          "sources": [
+            "ea",
+            "goe"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Sensors measured the soil every 30 minutes. The water inside the circles dropped as the grass around them grew.",
+          "sources": [
+            "goe"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2023 the Hamburg team answered that water can't move sideways that fast in such dry sand.",
+          "sources": [
+            "ham"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Popular accounts call them the footprints of gods or the work of fairies. That is folklore.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2013",
+      "text": "Jürgens publishes the termite explanation.",
+      "sources": [
+        "natgeo"
+      ]
+    },
+    {
+      "date": "October 2022",
+      "text": "Getzin's team publishes against it.",
+      "sources": [
+        "goe"
+      ]
+    },
+    {
+      "date": "July 2023",
+      "text": "The Hamburg team replies that termites are confirmed.",
+      "sources": [
+        "ea2"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "termites",
+      "name": "Sand termites",
+      "summary": "They eat the roots and keep a private store of water.",
+      "for": [
+        "They were found at more than 1,700 circles.",
+        "The soil below does hold water."
+      ],
+      "against": [
+        "The Göttingen team found no root damage in the grass it dug up.",
+        "It must explain the even spacing."
+      ]
+    },
+    {
+      "id": "grass",
+      "name": "Thirsty grass",
+      "summary": "Plants around the edge pull water away, and the middle dies.",
+      "for": [
+        "Sensors saw the water drop as the grass grew.",
+        "It can explain the even pattern."
+      ],
+      "against": [
+        "The other team says that water can't travel that way in dry sand."
+      ]
+    },
+    {
+      "id": "both",
+      "name": "Both together",
+      "summary": "Termites and plants each do a part.",
+      "for": [
+        "Each team has good field data."
+      ],
+      "against": [
+        "Neither team accepts it as the answer in Namibia."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "circles",
+        "kind": "place",
+        "label": "The circles",
+        "note": "Bare patches in the Namib grass.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Aerial view of Fairy circles, Namibia (2017).jpg"
+      },
+      {
+        "id": "jurgens",
+        "kind": "person",
+        "label": "Norbert Jürgens",
+        "note": "University of Hamburg.",
+        "sources": [
+          "ham"
+        ]
+      },
+      {
+        "id": "getzin",
+        "kind": "person",
+        "label": "Stephan Getzin",
+        "note": "University of Göttingen.",
+        "sources": [
+          "ea"
+        ]
+      },
+      {
+        "id": "bugs",
+        "kind": "object",
+        "label": "Sand termites",
+        "note": "Found at more than 1,700 circles.",
+        "sources": [
+          "phys"
+        ]
+      },
+      {
+        "id": "sensor",
+        "kind": "object",
+        "label": "Soil sensors",
+        "note": "A reading every 30 minutes.",
+        "sources": [
+          "goe"
+        ]
+      },
+      {
+        "id": "rain",
+        "kind": "event",
+        "label": "The rain",
+        "note": "New grass grows, then dies in the middle.",
+        "sources": [
+          "goe"
+        ]
+      },
+      {
+        "id": "termites",
+        "kind": "theory",
+        "label": "Termites did it",
+        "note": "The Hamburg answer.",
+        "sources": []
+      },
+      {
+        "id": "grass",
+        "kind": "theory",
+        "label": "Grass did it",
+        "note": "The Göttingen answer.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "jurgens",
+        "to": "termites",
+        "label": "argues for",
+        "type": "fact"
+      },
+      {
+        "from": "getzin",
+        "to": "grass",
+        "label": "argues for",
+        "type": "fact"
+      },
+      {
+        "from": "bugs",
+        "to": "termites",
+        "label": "support",
+        "type": "fact"
+      },
+      {
+        "from": "sensor",
+        "to": "grass",
+        "label": "support",
+        "type": "fact"
+      },
+      {
+        "from": "rain",
+        "to": "circles",
+        "label": "brings grass to the edge of",
+        "type": "fact"
+      },
+      {
+        "from": "termites",
+        "to": "circles",
+        "label": "may explain",
+        "type": "theory"
+      },
+      {
+        "from": "grass",
+        "to": "circles",
+        "label": "may explain",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Can one test satisfy both teams?",
+    "Do the Australian circles have the same cause?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Fairy circle",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Fairy_circle_(arid_grass_formation)"
+    },
+    {
+      "id": "ham",
+      "title": "Fairy circles: termites confirmed as the cause",
+      "publisher": "University of Hamburg",
+      "year": "2023",
+      "url": "https://www.min.uni-hamburg.de/en/ueber-die-fakultaet/aktuelles/2023/0710-feenkreise-ppees.html"
+    },
+    {
+      "id": "ea2",
+      "title": "Termites as cause of fairy circles in Namib Desert confirmed",
+      "publisher": "EurekAlert, University of Hamburg",
+      "year": "2023",
+      "url": "https://www.eurekalert.org/news-releases/995922"
+    },
+    {
+      "id": "phys",
+      "title": "Termites as cause of fairy circles in Namib Desert confirmed",
+      "publisher": "Phys.org",
+      "year": "2023",
+      "url": "https://phys.org/news/2023-07-termites-fairy-circles-namib.pdf"
+    },
+    {
+      "id": "goe",
+      "title": "Secrets of Namibia's fairy circles demystified: plants self-organise",
+      "publisher": "University of Göttingen",
+      "year": "2022",
+      "url": "https://www.uni-goettingen.de/en/891.html?id=6841"
+    },
+    {
+      "id": "ea",
+      "title": "Plant water stress and Namibia's fairy circles",
+      "publisher": "EurekAlert, University of Göttingen",
+      "year": "2022",
+      "url": "https://www.eurekalert.org/news-releases/968613"
+    },
+    {
+      "id": "natgeo",
+      "title": "Africa's weird fairy circles are termite-built water traps",
+      "publisher": "National Geographic",
+      "year": "2013",
+      "url": "https://www.nationalgeographic.com/science/article/africas-weird-fairy-circles-are-termite-built-water-traps"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Aerial view of Fairy circles, Namibia (2017).jpg",
+      "caption": "Fairy circles from the air, Namibia, 2017",
+      "alt": "Orange desert seen from above, dotted with many small dark rings spread evenly between sand dunes"
+    }
+  ],
+  "related": [
+    "sailing-stones",
+    "crop-circles"
+  ]
+}

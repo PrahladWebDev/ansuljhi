@@ -1,0 +1,381 @@
+{
+  "slug": "sailing-stones",
+  "title": "The stones that sail across a desert",
+  "titleHi": "रेगिस्तान में चलने वाले पत्थर",
+  "category": "unsolved",
+  "status": "solved",
+  "statusNote": "Two researchers were standing there when it happened, in December 2013.",
+  "tags": [
+    "desert",
+    "ice",
+    "solved"
+  ],
+  "place": "Racetrack Playa, Death Valley",
+  "state": "California",
+  "country": "United States",
+  "map": {
+    "lat": 36.6813,
+    "lng": -117.5627
+  },
+  "year": 2013,
+  "yearLabel": "1915 to 2014",
+  "art": "lake",
+  "question": "What pushes heavy rocks across a flat, empty desert?",
+  "summary": "Rocks sit at the end of long trails on a dry lake bed, as if they had been dragged. For about a century nobody saw one move. Then two cousins arrived at the right moment and heard the ice begin to crack.",
+  "sections": [
+    {
+      "heading": "The puzzle",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Hundreds of rocks have left trails on Racetrack Playa. Some weigh as much as 320 kg.",
+          "sources": [
+            "scripps"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The first known report dates from 1915.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In the 1970s researchers named and tracked 30 stones for seven years. All but two of them moved, but nobody saw it.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Hurricane winds, dust devils, slippery algae and thick ice were all suggested.",
+          "sources": [
+            "scripps"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The answer",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Richard Norris and his team fitted rocks with GPS trackers and set up a weather station.",
+          "sources": [
+            "plos",
+            "ucsd"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "On 20 December 2013 more than 60 rocks moved.",
+          "sources": [
+            "plos"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Rain leaves a shallow pond, which freezes at night. In the morning sun the thin ice breaks into wide sheets, and a light wind drives them against the rocks.",
+          "sources": [
+            "nps",
+            "plos"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The ice was only 3 to 6 mm thick. The rocks moved at 2 to 5 metres a minute.",
+          "sources": [
+            "pubmed"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why nobody noticed",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "A rock can sit still for ten years or more.",
+          "sources": [
+            "library"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Jim Norris said that visitors may have seen it without knowing. It is hard to tell when all the rocks around are moving too.",
+          "sources": [
+            "nps"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The biggest rocks were not seen moving, so the team left that question open.",
+          "sources": [
+            "scripps"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Older stories blamed magnets, aliens or pranks.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1915",
+      "text": "A prospector reports the trails.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1948",
+      "text": "The first scientific report.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1968 to 1975",
+      "text": "Thirty stones are named and tracked.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "20 December 2013",
+      "text": "More than 60 rocks are seen to move.",
+      "sources": [
+        "plos"
+      ]
+    },
+    {
+      "date": "27 August 2014",
+      "text": "The study is published.",
+      "sources": [
+        "nps"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "ice",
+      "name": "Thin sheets of ice",
+      "summary": "Floating ice pushes the rocks over wet mud.",
+      "for": [
+        "It was seen, photographed and measured with GPS."
+      ],
+      "against": [
+        "The very largest rocks were not seen to move."
+      ]
+    },
+    {
+      "id": "wind",
+      "name": "Strong wind alone",
+      "summary": "Storms blow rocks over slippery mud.",
+      "for": [
+        "Winter gusts there are strong."
+      ],
+      "against": [
+        "The rocks moved in a light wind of about 10 miles an hour."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "playa",
+        "kind": "place",
+        "label": "Racetrack Playa",
+        "note": "A flat, dry lake bed.",
+        "sources": [
+          "nps"
+        ]
+      },
+      {
+        "id": "rock",
+        "kind": "object",
+        "label": "A sailing stone",
+        "note": "At the end of its own trail.",
+        "sources": [
+          "scripps"
+        ],
+        "image": "File:Racetrack Playa in Death Valley National Park.jpg"
+      },
+      {
+        "id": "gps",
+        "kind": "object",
+        "label": "GPS trackers",
+        "note": "Fitted into rocks by the team.",
+        "sources": [
+          "ucsd"
+        ]
+      },
+      {
+        "id": "ice",
+        "kind": "object",
+        "label": "Window-pane ice",
+        "note": "3 to 6 mm thick.",
+        "sources": [
+          "pubmed"
+        ]
+      },
+      {
+        "id": "day",
+        "kind": "event",
+        "label": "20 December 2013",
+        "note": "More than 60 rocks move.",
+        "sources": [
+          "plos"
+        ]
+      },
+      {
+        "id": "norris",
+        "kind": "person",
+        "label": "Richard and Jim Norris",
+        "note": "The cousins who saw it.",
+        "sources": [
+          "nps"
+        ]
+      },
+      {
+        "id": "push",
+        "kind": "theory",
+        "label": "Pushed by ice",
+        "note": "Seen and measured.",
+        "sources": []
+      },
+      {
+        "id": "gale",
+        "kind": "theory",
+        "label": "Blown by gales",
+        "note": "The older idea.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "rock",
+        "to": "playa",
+        "label": "leaves a trail across",
+        "type": "fact"
+      },
+      {
+        "from": "norris",
+        "to": "gps",
+        "label": "placed",
+        "type": "fact"
+      },
+      {
+        "from": "norris",
+        "to": "day",
+        "label": "watched",
+        "type": "fact"
+      },
+      {
+        "from": "gps",
+        "to": "day",
+        "label": "recorded",
+        "type": "fact"
+      },
+      {
+        "from": "ice",
+        "to": "rock",
+        "label": "shoves",
+        "type": "fact"
+      },
+      {
+        "from": "day",
+        "to": "push",
+        "label": "proves",
+        "type": "fact"
+      },
+      {
+        "from": "ice",
+        "to": "push",
+        "label": "is the key to",
+        "type": "fact"
+      },
+      {
+        "from": "gale",
+        "to": "rock",
+        "label": "was thought to move",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Do the biggest rocks move in the same way?",
+    "Will warmer winters stop the stones?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Sailing stones",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Sailing_stones"
+    },
+    {
+      "id": "plos",
+      "title": "Sliding rocks on Racetrack Playa: first observation of rocks in motion",
+      "publisher": "PLOS ONE",
+      "year": "2014",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4146553"
+    },
+    {
+      "id": "pubmed",
+      "title": "Sliding rocks on Racetrack Playa: abstract",
+      "publisher": "PubMed",
+      "year": "2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25162535/"
+    },
+    {
+      "id": "nps",
+      "title": "Mystery solved: sailing stones of Death Valley",
+      "publisher": "US National Park Service",
+      "year": "2014",
+      "url": "https://home.nps.gov/deva/learn/news/racetrack.htm"
+    },
+    {
+      "id": "scripps",
+      "title": "Mystery solved: sailing stones of Death Valley seen in action",
+      "publisher": "Scripps Institution of Oceanography",
+      "year": "2014",
+      "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time"
+    },
+    {
+      "id": "ucsd",
+      "title": "Mystery solved: the GPS rocks",
+      "publisher": "UC San Diego",
+      "year": "2014",
+      "url": "https://today.ucsd.edu/story/mystery_solved_sailing_stones_of_death_valley_seen_in_action_for_the_first"
+    },
+    {
+      "id": "library",
+      "title": "Mystery solved: news release",
+      "publisher": "UC San Diego Library",
+      "year": "2014",
+      "url": "https://library.ucsd.edu/dc/object/bb3762934s/_1.pdf"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Racetrack Playa in Death Valley National Park.jpg",
+      "caption": "A stone at the end of its trail on Racetrack Playa",
+      "alt": "Grey rock on cracked pale mud with a long curved track behind it, and bare mountains in the distance"
+    },
+    {
+      "commons": "File:Racetrack playa 2013-12-20.jpg",
+      "caption": "The pond on 20 December 2013, the day the rocks were seen moving",
+      "alt": "Shallow water over dark mud, crossed by many pale, bending tracks with small rocks at their ends"
+    }
+  ],
+  "related": [
+    "fairy-circles",
+    "magnetic-hill"
+  ]
+}

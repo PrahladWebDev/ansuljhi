@@ -1,0 +1,391 @@
+{
+  "slug": "db-cooper",
+  "title": "The man who jumped: D. B. Cooper",
+  "titleHi": "हवाई जहाज़ से कूदा आदमी",
+  "category": "unsolved",
+  "status": "open",
+  "statusNote": "The FBI stopped active work in 2016 without finding out who he was.",
+  "tags": [
+    "hijack",
+    "parachute",
+    "fbi"
+  ],
+  "place": "Forest north of Portland",
+  "state": "Washington",
+  "country": "United States",
+  "map": {
+    "lat": 45.93,
+    "lng": -122.55
+  },
+  "year": 1971,
+  "yearLabel": "24 November 1971",
+  "art": "peak",
+  "question": "Who jumped from a jet at night with $200,000?",
+  "summary": "A quiet man in a suit and tie took over a plane, asked for money and four parachutes, let the passengers go and jumped into the night. Nine years later a boy found some of the money in the sand. The man has never been named.",
+  "sections": [
+    {
+      "heading": "The hijack",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "On 24 November 1971 a man called Dan Cooper bought a ticket from Portland to Seattle on Northwest Orient flight 305.",
+          "sources": [
+            "wiki",
+            "ticket"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He told the crew that he had a bomb. He asked for $200,000 and four parachutes.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In Seattle he let the passengers leave. Then he ordered the plane towards Mexico City.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "After take-off he opened the rear stairs and jumped over the forests of south-west Washington.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The name D. B. Cooper was a reporter's mistake.",
+          "sources": [
+            "wiki",
+            "npr"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What was found",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 1980 a boy digging on a Columbia River beach found three rotting bundles, about $5,800. The serial numbers matched.",
+          "sources": [
+            "cbs",
+            "upi"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The rest of the money has never been recovered.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The FBI kept his black tie, a parachute and the pieces of money.",
+          "sources": [
+            "csm"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The search ends",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The FBI ended active work on the case in July 2016, after 45 years.",
+          "sources": [
+            "fbi",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It is the only documented unsolved case of air piracy in commercial aviation.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Afterwards airports brought in metal detectors and bag checks.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Dozens of men have been named in books and films. None has been proved, so this file names nobody.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "24 November 1971",
+      "text": "The hijack and the jump.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "February 1980",
+      "text": "Some of the money is found.",
+      "sources": [
+        "npr2"
+      ]
+    },
+    {
+      "date": "8 July 2016",
+      "text": "The FBI moves its staff to other cases.",
+      "sources": [
+        "fbi"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "died",
+      "name": "He died in the jump",
+      "summary": "Cold, darkness and thick forest killed him.",
+      "for": [
+        "He jumped at night in a business suit.",
+        "Most of the money never turned up.",
+        "No sign of him was ever found."
+      ],
+      "against": [
+        "No body or parachute of his has been found."
+      ]
+    },
+    {
+      "id": "lived",
+      "name": "He got away",
+      "summary": "He landed, hid and kept quiet.",
+      "for": [
+        "He seemed to know the plane and its rear stairs.",
+        "Other hijackers copied him and survived."
+      ],
+      "against": [
+        "The rest of the money was never traced.",
+        "Nobody has proved who he was."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "ticket",
+        "kind": "document",
+        "label": "The ticket",
+        "note": "In the name of Dan Cooper.",
+        "sources": [
+          "ticket"
+        ],
+        "image": "File:July 2016 D.B. Cooper Plane Ticket (28379315406).jpg"
+      },
+      {
+        "id": "man",
+        "kind": "person",
+        "label": "The hijacker",
+        "note": "A quiet man in a suit and tie.",
+        "sources": [
+          "sbs"
+        ]
+      },
+      {
+        "id": "plane",
+        "kind": "object",
+        "label": "Flight 305",
+        "note": "A Boeing 727 with stairs at the back.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "forest",
+        "kind": "place",
+        "label": "The forest",
+        "note": "Somewhere in south-west Washington.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "money",
+        "kind": "object",
+        "label": "The bundles in the sand",
+        "note": "About $5,800, found in 1980.",
+        "sources": [
+          "upi"
+        ]
+      },
+      {
+        "id": "tie",
+        "kind": "object",
+        "label": "The black tie",
+        "note": "Kept by the FBI.",
+        "sources": [
+          "csm"
+        ]
+      },
+      {
+        "id": "fbi",
+        "kind": "document",
+        "label": "The FBI file",
+        "note": "Active for 45 years.",
+        "sources": [
+          "fbi"
+        ]
+      },
+      {
+        "id": "died",
+        "kind": "theory",
+        "label": "He died",
+        "note": "Many investigators thought so.",
+        "sources": []
+      },
+      {
+        "id": "lived",
+        "kind": "theory",
+        "label": "He got away",
+        "note": "Never shown.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "man",
+        "to": "ticket",
+        "label": "bought",
+        "type": "fact"
+      },
+      {
+        "from": "man",
+        "to": "plane",
+        "label": "took over",
+        "type": "fact"
+      },
+      {
+        "from": "man",
+        "to": "forest",
+        "label": "jumped over",
+        "type": "fact"
+      },
+      {
+        "from": "money",
+        "to": "fbi",
+        "label": "was matched in",
+        "type": "fact"
+      },
+      {
+        "from": "tie",
+        "to": "fbi",
+        "label": "is evidence in",
+        "type": "fact"
+      },
+      {
+        "from": "money",
+        "to": "died",
+        "label": "may support",
+        "type": "theory"
+      },
+      {
+        "from": "forest",
+        "to": "died",
+        "label": "makes likely",
+        "type": "theory"
+      },
+      {
+        "from": "lived",
+        "to": "man",
+        "label": "is hoped of",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "How did the money reach that beach?",
+    "Where is the rest of it?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "D. B. Cooper",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/D._B._Cooper"
+    },
+    {
+      "id": "fbi",
+      "title": "Update on investigation of 1971 hijacking by D. B. Cooper",
+      "publisher": "FBI Seattle",
+      "year": "2016",
+      "url": "https://www.fbi.gov/seattle/press-releases/2016/update-on-investigation-of-1971-hijacking-by-d.b.-cooper"
+    },
+    {
+      "id": "npr",
+      "title": "FBI is giving up on solving the mystery of D. B. Cooper",
+      "publisher": "NPR",
+      "year": "2016",
+      "url": "https://www.npr.org/sections/thetwo-way/2016/07/13/485839902/fbi-is-giving-up-on-solving-the-mystery-of-d-b-cooper"
+    },
+    {
+      "id": "npr2",
+      "title": "FBI is giving up: pictures and map",
+      "publisher": "WUNC, from NPR",
+      "year": "2016",
+      "url": "https://www.wunc.org/npr-blogs/2016-07-13/fbi-is-giving-up-on-solving-the-mystery-of-d-b-cooper"
+    },
+    {
+      "id": "cbs",
+      "title": "FBI closes case on D. B. Cooper skyjacking mystery",
+      "publisher": "CBS News Miami",
+      "year": "2016",
+      "url": "https://www.cbsnews.com/miami/news/fbi-closes-case-on-d-b-cooper-skyjacking-mystery"
+    },
+    {
+      "id": "upi",
+      "title": "FBI ends 45-year search for D. B. Cooper",
+      "publisher": "UPI",
+      "year": "2016",
+      "url": "https://www.upi.com/Top_News/US/2016/07/13/FBI-ends-45-year-search-for-infamous-DB-Cooper-plane-hijacker/5101468404616/"
+    },
+    {
+      "id": "csm",
+      "title": "FBI closes notorious unsolved skyjacking case",
+      "publisher": "The Christian Science Monitor",
+      "year": "2016",
+      "url": "https://csmonitor.com/USA/Justice/2016/0713/D.B.-Cooper-FBI-closes-notorious-unsolved-skyjacking-case"
+    },
+    {
+      "id": "sbs",
+      "title": "FBI gives up old case of plane hijacker",
+      "publisher": "SBS News",
+      "year": "2016",
+      "url": "https://www.sbs.com.au/news/article/fbi-gives-up-old-case-of-plane-hijacker-who-made-a-parachute-escape/kt5a89ly3"
+    },
+    {
+      "id": "ticket",
+      "title": "D. B. Cooper plane ticket",
+      "publisher": "FBI, via Wikimedia Commons",
+      "year": "2016",
+      "url": "https://commons.wikimedia.org/wiki/File:July_2016_D.B._Cooper_Plane_Ticket_(28379315406).jpg"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:July 2016 D.B. Cooper Plane Ticket (28379315406).jpg",
+      "caption": "The hijacker's ticket, kept by the FBI",
+      "alt": "Old paper airline ticket from Northwest Orient with Dan Cooper in red capital letters, stamped 24 November 1971 and 305"
+    }
+  ],
+  "related": [
+    "amelia-earhart",
+    "navy-tic-tac"
+  ]
+}

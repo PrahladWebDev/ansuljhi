@@ -1,0 +1,316 @@
+{
+  "slug": "magnetic-hill",
+  "title": "The hill that pulls cars uphill",
+  "titleHi": "लद्दाख की मैग्नेटिक हिल",
+  "category": "paranormal",
+  "status": "explained",
+  "statusNote": "The road slopes down. The land around it fools the eye.",
+  "tags": [
+    "illusion",
+    "road",
+    "ladakh"
+  ],
+  "place": "Near Leh, on the Srinagar-Leh highway",
+  "state": "Ladakh",
+  "country": "India",
+  "map": {
+    "lat": 34.17,
+    "lng": 77.35
+  },
+  "year": 2003,
+  "yearLabel": "Present day",
+  "art": "peak",
+  "question": "Why does a car with its engine off seem to roll uphill in Ladakh?",
+  "summary": "Stop at the painted box, turn off the engine and wait. The car starts to move, and it looks as if it is climbing. A yellow sign says the hill defies gravity. The answer is about eyes, not magnets.",
+  "sections": [
+    {
+      "heading": "At the roadside",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The spot is about 30 km from Leh. A yellow sign calls it a phenomenon that defies gravity.",
+          "sources": [
+            "veena"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Visitors say that a car left out of gear rolls up the slope.",
+          "sources": [
+            "tourism",
+            "disc"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "A local story says that this road once led worthy people to heaven.",
+          "sources": [
+            "moi"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What is really happening",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The road that looks uphill in fact runs downhill.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "There are many such gravity hills in the world. In all of them the real horizon is hidden, so the brain loses its reference for what is level.",
+          "sources": [
+            "gh"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2003 researchers from Padua and Pavia in Italy built models of such places. Volunteers misjudged the slopes in the same way.",
+          "sources": [
+            "gh"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The magnet story",
+      "claims": [
+        {
+          "type": "speculation",
+          "text": "Some travel pages say a strong magnetic force pulls cars.",
+          "sources": [
+            "veena",
+            "ono"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "The same pages say that Air Force pilots avoid the hill or fly higher. None of them gives a source for it.",
+          "sources": [
+            "veena",
+            "ono"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The magnetic idea has never been verified by scientists.",
+          "sources": [
+            "veena"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2003",
+      "text": "Italian researchers reproduce the illusion in a laboratory.",
+      "sources": [
+        "gh"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "illusion",
+      "name": "An optical illusion",
+      "summary": "The mountains hide the horizon and tilt your sense of level.",
+      "for": [
+        "It has been reproduced with models.",
+        "The same effect is known at gravity hills in many countries."
+      ],
+      "against": [
+        "It is hard to believe while you are sitting in the car."
+      ]
+    },
+    {
+      "id": "magnet",
+      "name": "A magnetic hill",
+      "summary": "Something in the rock pulls metal.",
+      "for": [
+        "It gives the place its name."
+      ],
+      "against": [
+        "No measurement of such a force has been produced.",
+        "A magnet that strong would affect every compass, phone and watch nearby."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "road",
+        "kind": "place",
+        "label": "The road near Leh",
+        "note": "It looks uphill and runs downhill.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Srinagar-Leh Highway at Magnetic Hill, Ladakh.jpg"
+      },
+      {
+        "id": "sign",
+        "kind": "object",
+        "label": "The yellow sign",
+        "note": "Tells visitors that the hill defies gravity.",
+        "sources": [
+          "veena"
+        ]
+      },
+      {
+        "id": "car",
+        "kind": "object",
+        "label": "The rolling car",
+        "note": "Engine off, out of gear.",
+        "sources": [
+          "disc"
+        ]
+      },
+      {
+        "id": "horizon",
+        "kind": "object",
+        "label": "The hidden horizon",
+        "note": "Mountains block it on every side.",
+        "sources": [
+          "gh"
+        ]
+      },
+      {
+        "id": "test",
+        "kind": "document",
+        "label": "The 2003 study",
+        "note": "Models fooled volunteers in the same way.",
+        "sources": [
+          "gh"
+        ]
+      },
+      {
+        "id": "illusion",
+        "kind": "theory",
+        "label": "An illusion",
+        "note": "The accepted answer.",
+        "sources": []
+      },
+      {
+        "id": "magnet",
+        "kind": "theory",
+        "label": "A magnetic pull",
+        "note": "The popular answer. Never verified.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "sign",
+        "to": "road",
+        "label": "stands beside",
+        "type": "fact"
+      },
+      {
+        "from": "car",
+        "to": "road",
+        "label": "rolls along",
+        "type": "fact"
+      },
+      {
+        "from": "horizon",
+        "to": "illusion",
+        "label": "is the key to",
+        "type": "fact"
+      },
+      {
+        "from": "test",
+        "to": "illusion",
+        "label": "supports",
+        "type": "fact"
+      },
+      {
+        "from": "illusion",
+        "to": "car",
+        "label": "explains",
+        "type": "fact"
+      },
+      {
+        "from": "magnet",
+        "to": "car",
+        "label": "is said to pull",
+        "type": "witness"
+      },
+      {
+        "from": "sign",
+        "to": "magnet",
+        "label": "helps to spread",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Who first told the Air Force story?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Magnetic Hill (India)",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Magnetic_Hill_(India)"
+    },
+    {
+      "id": "gh",
+      "title": "Gravity hill",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Gravity_hill"
+    },
+    {
+      "id": "tourism",
+      "title": "Magnetic Hill",
+      "publisher": "Incredible India, Ministry of Tourism",
+      "year": "",
+      "url": "https://www.incredibleindia.gov.in/en/ladakh/leh/magnetic-hill"
+    },
+    {
+      "id": "disc",
+      "title": "Are these hills in India magnetic, supernatural or just an illusion?",
+      "publisher": "Discovery",
+      "year": "",
+      "url": "https://discovery.com/exploration/are-these-hills-in-india-magnetic--supernatural--or-just-an-illu"
+    },
+    {
+      "id": "veena",
+      "title": "Magnetic Hill in Leh",
+      "publisher": "Veena World",
+      "year": "",
+      "url": "https://www.veenaworld.com/blog/magnetic-hill-in-leh-a-zero-gravity-place-of-india"
+    },
+    {
+      "id": "ono",
+      "title": "Leh's magnetic hill throws a surprise",
+      "publisher": "Onmanorama",
+      "year": "2020",
+      "url": "https://www.onmanorama.com/travel/outside-kerala/2020/07/11/leh-magnetic-hill-throws-surprise-gravity-defying-acts.html"
+    },
+    {
+      "id": "moi",
+      "title": "Why do vehicles seem to roll uphill?",
+      "publisher": "Maps of India",
+      "year": "",
+      "url": "https://www.mapsofindia.com/my-india/incredible-india/magnetic-hill-ladakh-why-do-vehicles-seem-to-roll-uphill"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Srinagar-Leh Highway at Magnetic Hill, Ladakh.jpg",
+      "caption": "The highway at Magnetic Hill",
+      "alt": "Straight empty road running through bare brown hills towards mountains, under a deep blue sky"
+    }
+  ],
+  "related": [
+    "bermuda-triangle",
+    "sailing-stones"
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "slug": "crop-circles",
+  "title": "Crop circles",
+  "titleHi": "फ़सलों में बने घेरे",
+  "category": "sky",
+  "status": "explained",
+  "statusNote": "Two men showed how they made them. Every circle studied fits human work.",
+  "tags": [
+    "ufo",
+    "hoax",
+    "fields"
+  ],
+  "place": "Wiltshire and Hampshire",
+  "state": "England",
+  "country": "United Kingdom",
+  "map": {
+    "lat": 51.43,
+    "lng": -1.85
+  },
+  "year": 1978,
+  "yearLabel": "Since the 1970s",
+  "art": "rings",
+  "question": "Who was flattening England's wheat fields at night?",
+  "summary": "Perfect circles began to appear overnight in English fields. Experts talked of whirlwinds and visitors. In 1991 two friends in their sixties told a newspaper that they had been doing it with planks and rope.",
+  "sections": [
+    {
+      "heading": "Before the circles",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "In 1966 a farmer near Tully in Australia said he saw a saucer-shaped craft rise from a swamp. It left a round patch of flattened reeds.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The Tully patch was in reeds floating on a lagoon, not in a crop.",
+          "sources": [
+            "ls"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Weather experts suggested that a whirlwind had made it.",
+          "sources": [
+            "ag"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Doug and Dave",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 1991 Doug Bower and Dave Chorley said that they had made more than 200 circles in England. The Tully story had given them the idea.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They used a plank with a rope at each end and stamped the crop flat.",
+          "sources": [
+            "nzh"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They showed a reporter how. An expert who believed in the circles was shown one of theirs and said it was genuine.",
+          "sources": [
+            "nzh",
+            "hm"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Accounts differ on when they began. Sources give 1976, 1978 or simply the mid 1970s.",
+          "sources": [
+            "ebsco",
+            "wiki",
+            "pw"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "After the confession",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Reports went up after 1991, and circles appeared in many other countries.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Circles in Britain are found close to roads, towns and old monuments. In 2003 nearly half were within 15 km of Avebury.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Some people still say that a few circles are messages from space. No scientific evidence supports it.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "January 1966",
+      "text": "The Tully nest is reported in Australia.",
+      "sources": [
+        "ag"
+      ]
+    },
+    {
+      "date": "Mid 1970s",
+      "text": "Bower and Chorley make their first circle.",
+      "sources": [
+        "pw"
+      ]
+    },
+    {
+      "date": "1991",
+      "text": "They tell a newspaper.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2001",
+      "text": "About 10,000 circles have been reported worldwide.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "people",
+      "name": "Made by people",
+      "summary": "Teams with planks, rope and a plan work at night.",
+      "for": [
+        "Two makers showed how it is done.",
+        "Circles cluster near roads and tourist sites."
+      ],
+      "against": [
+        "Most makers never come forward, so few single circles are proved."
+      ]
+    },
+    {
+      "id": "weather",
+      "name": "Whirlwinds",
+      "summary": "Spinning air flattens the crop.",
+      "for": [
+        "It was a serious idea for simple circles."
+      ],
+      "against": [
+        "Wind does not draw spirals, squares and pictures."
+      ]
+    },
+    {
+      "id": "visitors",
+      "name": "Visitors",
+      "summary": "Craft land or send messages.",
+      "for": [
+        "The Tully farmer said he saw one."
+      ],
+      "against": [
+        "No evidence has been found in any field."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "tully",
+        "kind": "event",
+        "label": "The Tully nest",
+        "note": "Flattened reeds in Australia, 1966.",
+        "sources": [
+          "ag"
+        ]
+      },
+      {
+        "id": "doug",
+        "kind": "person",
+        "label": "Doug Bower",
+        "note": "Had the idea.",
+        "sources": [
+          "pw"
+        ]
+      },
+      {
+        "id": "dave",
+        "kind": "person",
+        "label": "Dave Chorley",
+        "note": "His friend and partner.",
+        "sources": [
+          "pw"
+        ]
+      },
+      {
+        "id": "plank",
+        "kind": "object",
+        "label": "A plank and rope",
+        "note": "Their main tool.",
+        "sources": [
+          "nzh"
+        ]
+      },
+      {
+        "id": "paper",
+        "kind": "event",
+        "label": "The 1991 confession",
+        "note": "Told to a newspaper reporter.",
+        "sources": [
+          "nzh"
+        ]
+      },
+      {
+        "id": "field",
+        "kind": "object",
+        "label": "A modern circle",
+        "note": "Made in Switzerland, 2009.",
+        "sources": [
+          "pic"
+        ],
+        "image": "File:Swiss Crop Circle 2009 Aerial (3766687033).jpg"
+      },
+      {
+        "id": "people",
+        "kind": "theory",
+        "label": "Made by people",
+        "note": "The explanation that fits.",
+        "sources": []
+      },
+      {
+        "id": "craft",
+        "kind": "theory",
+        "label": "Visitors",
+        "note": "The popular claim.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "tully",
+        "to": "doug",
+        "label": "inspired",
+        "type": "fact"
+      },
+      {
+        "from": "doug",
+        "to": "plank",
+        "label": "used",
+        "type": "fact"
+      },
+      {
+        "from": "dave",
+        "to": "plank",
+        "label": "used",
+        "type": "fact"
+      },
+      {
+        "from": "doug",
+        "to": "paper",
+        "label": "took part in",
+        "type": "fact"
+      },
+      {
+        "from": "dave",
+        "to": "paper",
+        "label": "took part in",
+        "type": "fact"
+      },
+      {
+        "from": "paper",
+        "to": "people",
+        "label": "supports",
+        "type": "fact"
+      },
+      {
+        "from": "people",
+        "to": "field",
+        "label": "can explain",
+        "type": "fact"
+      },
+      {
+        "from": "tully",
+        "to": "craft",
+        "label": "started talk of",
+        "type": "witness"
+      }
+    ]
+  },
+  "unanswered": [
+    "What made the Tully nest?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Crop circle",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Crop_circle"
+    },
+    {
+      "id": "ls",
+      "title": "Crop circles: myth, theories and history",
+      "publisher": "Live Science",
+      "year": "",
+      "url": "https://livescience.com/26540-crop-circles.html"
+    },
+    {
+      "id": "nzh",
+      "title": "Crop circles were made by supernatural forces. Named Doug and Dave",
+      "publisher": "The New Zealand Herald",
+      "year": "2022",
+      "url": "https://www.nzherald.co.nz/lifestyle/crop-circles-were-made-by-supernatural-forces-named-doug-and-dave/6IH4GVZCHZUYWXIMLLCOOOVJK4"
+    },
+    {
+      "id": "pw",
+      "title": "Coming soon to a field near you",
+      "publisher": "Physics World",
+      "year": "2011",
+      "url": "https://physicsworld.com/a/coming-soon-to-a-field-near-you/"
+    },
+    {
+      "id": "ebsco",
+      "title": "Crop circle",
+      "publisher": "EBSCO Research Starters",
+      "year": "",
+      "url": "https://ebsco.com/research-starters/history/crop-circle"
+    },
+    {
+      "id": "ag",
+      "title": "The case of the Tully crop circle",
+      "publisher": "Australian Geographic",
+      "year": "",
+      "url": "https://www.australiangeographic.com.au/?p=186036"
+    },
+    {
+      "id": "hm",
+      "title": "Crop circles",
+      "publisher": "Historic Mysteries",
+      "year": "",
+      "url": "https://www.historicmysteries.com/crop-circles/"
+    },
+    {
+      "id": "pic",
+      "title": "Swiss crop circle 2009, from the air",
+      "publisher": "Wikimedia Commons",
+      "year": "2009",
+      "url": "https://commons.wikimedia.org/wiki/File:Swiss_Crop_Circle_2009_Aerial_(3766687033).jpg"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Swiss Crop Circle 2009 Aerial (3766687033).jpg",
+      "caption": "A crop pattern in Switzerland, 2009",
+      "alt": "Seen from the air, a large pattern of loops and a spiral like a shell pressed into a golden field"
+    }
+  ],
+  "related": [
+    "nazca-lines",
+    "kenneth-arnold"
+  ]
+}

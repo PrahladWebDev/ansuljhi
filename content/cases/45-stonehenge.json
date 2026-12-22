@@ -1,0 +1,377 @@
+{
+  "slug": "stonehenge",
+  "title": "Stonehenge",
+  "titleHi": "स्टोनहेंज",
+  "category": "ancient",
+  "status": "open",
+  "statusNote": "We now know where most of the stones came from. Why they were brought is still a question.",
+  "tags": [
+    "stone circle",
+    "sun",
+    "england"
+  ],
+  "place": "Salisbury Plain, Wiltshire",
+  "state": "England",
+  "country": "United Kingdom",
+  "map": {
+    "lat": 51.1789,
+    "lng": -1.8262
+  },
+  "year": -3100,
+  "yearLabel": "About 3100 to 1600 BCE",
+  "art": "ruins",
+  "question": "Why did people haul stones across Britain to build this circle?",
+  "summary": "Farmers without metal tools or wheels raised a ring of stones that lines up with the sun. In 2024 scientists found that the stone at its heart came from northern Scotland, at least 750 km away. That made an old question bigger.",
+  "sections": [
+    {
+      "heading": "What stands there",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The outer stones are about 4 metres high and weigh around 25 tons each. Flat stones on top are held by joints like those in woodwork.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It lines up with sunrise at midsummer and sunset at midwinter.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It was built in stages. The bank and ditch date from about 3100 BCE and the big stones from 2600 to 2400 BCE.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Human bone was buried there from about 3000 BCE, for at least 500 years.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where the stones came from",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Most of the smaller bluestones came from the Preseli Hills in Wales, about 225 km away.",
+          "sources": [
+            "ucl",
+            "ai"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The chemistry of 50 of the 52 surviving big stones matches West Woods, 24 km to the north. A later study says other sources are possible.",
+          "sources": [
+            "ai"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The Altar Stone, six tonnes of sandstone, came from north-east Scotland. The study was published in 2024.",
+          "sources": [
+            "ucl",
+            "sn"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What it was for",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "In December 2024 researchers suggested that it was built to unite the peoples of Britain, with stones from far apart places.",
+          "sources": [
+            "aber"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "It may have been a burial ground from the start.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Stories credit Merlin, giants or visitors from space. There is no evidence for any of them.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "About 3100 BCE",
+      "text": "The bank and ditch are dug.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2600 to 2400 BCE",
+      "text": "The great stones are raised.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "About 1600 BCE",
+      "text": "Building work ends.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "The big stones are traced to West Woods.",
+      "sources": [
+        "ai"
+      ]
+    },
+    {
+      "date": "August 2024",
+      "text": "The Altar Stone is traced to Scotland.",
+      "sources": [
+        "ucl"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "unity",
+      "name": "A monument to unity",
+      "summary": "People from distant regions each brought a part of their land.",
+      "for": [
+        "The stones come from Wales, southern England and Scotland.",
+        "The Altar Stone lies flat, like stones in Scottish circles."
+      ],
+      "against": [
+        "No record says so. It is read from the stones."
+      ]
+    },
+    {
+      "id": "dead",
+      "name": "A place for the dead",
+      "summary": "It was a cemetery and a memorial.",
+      "for": [
+        "Burials began about 3000 BCE.",
+        "Hundreds of burial mounds surround it."
+      ],
+      "against": [
+        "It doesn't explain the line to the sun by itself."
+      ]
+    },
+    {
+      "id": "calendar",
+      "name": "A place to mark the sun",
+      "summary": "People met there at midsummer and midwinter.",
+      "for": [
+        "The line to the sun is exact enough to see today."
+      ],
+      "against": [
+        "One line does not need so many heavy stones."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "circle",
+        "kind": "place",
+        "label": "Stonehenge",
+        "note": "Built in stages over 1,500 years.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Stonehenge2007 07 30.jpg"
+      },
+      {
+        "id": "altar",
+        "kind": "object",
+        "label": "The Altar Stone",
+        "note": "Six tonnes, at the centre.",
+        "sources": [
+          "sn"
+        ]
+      },
+      {
+        "id": "scot",
+        "kind": "place",
+        "label": "North-east Scotland",
+        "note": "At least 750 km away.",
+        "sources": [
+          "ucl2"
+        ]
+      },
+      {
+        "id": "wales",
+        "kind": "place",
+        "label": "The Preseli Hills",
+        "note": "Source of most of the bluestones.",
+        "sources": [
+          "ucl"
+        ]
+      },
+      {
+        "id": "woods",
+        "kind": "place",
+        "label": "West Woods",
+        "note": "Source of most of the big stones.",
+        "sources": [
+          "ai"
+        ]
+      },
+      {
+        "id": "sun",
+        "kind": "event",
+        "label": "Midsummer sunrise",
+        "note": "The circle lines up with it.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "bones",
+        "kind": "object",
+        "label": "Human bone",
+        "note": "Buried from about 3000 BCE.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "unity",
+        "kind": "theory",
+        "label": "A monument to unity",
+        "note": "Suggested in 2024.",
+        "sources": []
+      },
+      {
+        "id": "dead",
+        "kind": "theory",
+        "label": "A place for the dead",
+        "note": "An older idea with burials behind it.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "altar",
+        "to": "circle",
+        "label": "lies at the heart of",
+        "type": "fact"
+      },
+      {
+        "from": "scot",
+        "to": "altar",
+        "label": "is the source of",
+        "type": "fact"
+      },
+      {
+        "from": "wales",
+        "to": "circle",
+        "label": "gave bluestones to",
+        "type": "fact"
+      },
+      {
+        "from": "woods",
+        "to": "circle",
+        "label": "gave big stones to",
+        "type": "fact"
+      },
+      {
+        "from": "circle",
+        "to": "sun",
+        "label": "faces",
+        "type": "fact"
+      },
+      {
+        "from": "bones",
+        "to": "circle",
+        "label": "were buried at",
+        "type": "fact"
+      },
+      {
+        "from": "scot",
+        "to": "unity",
+        "label": "inspired",
+        "type": "theory"
+      },
+      {
+        "from": "bones",
+        "to": "dead",
+        "label": "supports",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Did the Altar Stone come by land or by sea?",
+    "Exactly which place in Scotland did it come from?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Stonehenge",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Stonehenge"
+    },
+    {
+      "id": "ucl",
+      "title": "Stonehenge Altar Stone came from Scotland, not Wales",
+      "publisher": "University College London",
+      "year": "2024",
+      "url": "https://www.ucl.ac.uk/news/2024/aug/stonehenge-altar-stone-came-scotland-not-wales"
+    },
+    {
+      "id": "ucl2",
+      "title": "Stonehenge's massive central Altar Stone, a gift from Scotland",
+      "publisher": "UCL Institute of Archaeology",
+      "year": "2024",
+      "url": "https://www.ucl.ac.uk/social-historical-sciences/news/2024/aug/stonehenges-massive-central-altar-stone-gift-scotland"
+    },
+    {
+      "id": "aber",
+      "title": "Stonehenge may have been built to unify the people of ancient Britain",
+      "publisher": "Aberystwyth University",
+      "year": "2024",
+      "url": "https://www.aber.ac.uk/en/news/archive/2024/12/title-278283-en.html"
+    },
+    {
+      "id": "ai",
+      "title": "Research article on the stones of Stonehenge",
+      "publisher": "Archaeology International, UCL Press",
+      "year": "2024",
+      "url": "https://journals.uclpress.co.uk/ai/article/id/3293/"
+    },
+    {
+      "id": "sn",
+      "title": "Stonehenge's mysterious Altar Stone had roots in Scotland",
+      "publisher": "Science News",
+      "year": "2024",
+      "url": "https://sciencenews.org/article/stonehenge-altar-stone-scotland-roots"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Stonehenge2007 07 30.jpg",
+      "caption": "Stonehenge in July 2007",
+      "alt": "Ring of tall grey standing stones, several joined by flat stones on top, on green grass under a blue sky"
+    }
+  ],
+  "related": [
+    "gobekli-tepe",
+    "easter-island-moai"
+  ]
+}

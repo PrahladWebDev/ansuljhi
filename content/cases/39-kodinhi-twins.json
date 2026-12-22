@@ -1,0 +1,328 @@
+{
+  "slug": "kodinhi-twins",
+  "title": "The village of twins",
+  "titleHi": "जुड़वाँ बच्चों का गाँव",
+  "category": "unsolved",
+  "status": "open",
+  "statusNote": "The numbers are high. No study has shown the cause.",
+  "tags": [
+    "twins",
+    "village",
+    "science"
+  ],
+  "place": "Kodinhi, Malappuram",
+  "state": "Kerala",
+  "country": "India",
+  "map": {
+    "lat": 11.02,
+    "lng": 75.9
+  },
+  "year": 2008,
+  "yearLabel": "Noticed in 2008",
+  "art": "threads",
+  "question": "Why are so many twins born in one village in Kerala?",
+  "summary": "India has one of the lowest twin birth rates in the world. In Kodinhi, several times more twins are born than elsewhere in the country. Scientists have come from three countries to find out why, and they still don't know.",
+  "sections": [
+    {
+      "heading": "The numbers",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Kodinhi became known after two school students, twins themselves, counted 24 pairs in their school.",
+          "sources": [
+            "tnm"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A village survey in 2008 found 280 pairs. The village had about 2,000 families.",
+          "sources": [
+            "tnm",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Reports give about 45 twins for every 1,000 births. The figure for India is about 8 or 9.",
+          "sources": [
+            "tnm",
+            "discover"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Another count, in December 2009, gave a lower rate: 30 to 35 in every 1,000.",
+          "sources": [
+            "discover"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The search for a cause",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 2016 researchers from India, Britain and Germany took hair and saliva samples from twins to study their DNA.",
+          "sources": [
+            "tnm"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The same project looked at places with many twins in Vietnam, Nigeria and Brazil.",
+          "sources": [
+            "tnm"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Marriage between relatives does not seem to be the reason, unlike in the Brazilian town.",
+          "sources": [
+            "discover"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The guesses",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "Some people suggest that something in the water or air is responsible.",
+          "sources": [
+            "tnm"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Doctors said the village has no special diet and no known chemical exposure, and that people don't use fertility drugs.",
+          "sources": [
+            "nbc"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Women who moved to the village after marriage have had twins there too.",
+          "sources": [
+            "discover"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2008",
+      "text": "A village survey finds 280 pairs of twins.",
+      "sources": [
+        "tnm"
+      ]
+    },
+    {
+      "date": "December 2009",
+      "text": "A new count finds 265 pairs in a larger area.",
+      "sources": [
+        "discover"
+      ]
+    },
+    {
+      "date": "October 2016",
+      "text": "An international team collects DNA samples.",
+      "sources": [
+        "tnm"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "genes",
+      "name": "Something in the genes",
+      "summary": "A trait that makes twins more likely runs in the village.",
+      "for": [
+        "Twins are known to run in some families."
+      ],
+      "against": [
+        "Women who came from outside have had twins as well.",
+        "No gene has been reported."
+      ]
+    },
+    {
+      "id": "place",
+      "name": "Something in the place",
+      "summary": "Water, soil or food raises the chance of twins.",
+      "for": [
+        "It would explain the women who moved in."
+      ],
+      "against": [
+        "No substance has been found."
+      ]
+    },
+    {
+      "id": "count",
+      "name": "Partly a counting effect",
+      "summary": "Attention made people count twins more carefully here than anywhere else.",
+      "for": [
+        "The counts differ from one another."
+      ],
+      "against": [
+        "Even the lowest count is far above the Indian average."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "village",
+        "kind": "place",
+        "label": "Kodinhi",
+        "note": "About 2,000 families in Malappuram district.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "school",
+        "kind": "event",
+        "label": "The school count",
+        "note": "24 pairs of twins in one school.",
+        "sources": [
+          "tnm"
+        ]
+      },
+      {
+        "id": "survey",
+        "kind": "document",
+        "label": "The 2008 survey",
+        "note": "280 pairs of twins.",
+        "sources": [
+          "tnm"
+        ]
+      },
+      {
+        "id": "rate",
+        "kind": "document",
+        "label": "45 in every 1,000",
+        "note": "The rate most reports give.",
+        "sources": [
+          "tnm"
+        ]
+      },
+      {
+        "id": "dna",
+        "kind": "object",
+        "label": "DNA samples",
+        "note": "Hair and saliva, collected in 2016.",
+        "sources": [
+          "tnm"
+        ]
+      },
+      {
+        "id": "brides",
+        "kind": "person",
+        "label": "Women who married in",
+        "note": "They came from elsewhere and also had twins.",
+        "sources": [
+          "discover"
+        ]
+      },
+      {
+        "id": "genes",
+        "kind": "theory",
+        "label": "The genes",
+        "note": "Not yet shown.",
+        "sources": []
+      },
+      {
+        "id": "water",
+        "kind": "theory",
+        "label": "The water",
+        "note": "Suggested often. Nothing found.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "school",
+        "to": "survey",
+        "label": "led to",
+        "type": "fact"
+      },
+      {
+        "from": "survey",
+        "to": "village",
+        "label": "counted twins in",
+        "type": "fact"
+      },
+      {
+        "from": "rate",
+        "to": "village",
+        "label": "is reported for",
+        "type": "fact"
+      },
+      {
+        "from": "dna",
+        "to": "genes",
+        "label": "was taken to test",
+        "type": "fact"
+      },
+      {
+        "from": "brides",
+        "to": "genes",
+        "label": "are hard to fit with",
+        "type": "theory"
+      },
+      {
+        "from": "brides",
+        "to": "water",
+        "label": "fit better with",
+        "type": "theory"
+      },
+      {
+        "from": "water",
+        "to": "village",
+        "label": "is blamed in",
+        "type": "witness"
+      }
+    ]
+  },
+  "unanswered": [
+    "What did the DNA samples show?",
+    "Will the rate stay high?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Kodinhi",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Kodinhi"
+    },
+    {
+      "id": "tnm",
+      "title": "A Kerala village with 400 pairs of twins",
+      "publisher": "The News Minute",
+      "year": "2017",
+      "url": "https://www.thenewsminute.com/article/kodinhi-kerala-village-400-pairs-twins-continues-be-mystery-researchers-61083"
+    },
+    {
+      "id": "discover",
+      "title": "Twins in Kerala, by Razib Khan",
+      "publisher": "Discover",
+      "year": "2010",
+      "url": "https://www.discovermagazine.com/planet-earth/twins-in-kerala"
+    },
+    {
+      "id": "nbc",
+      "title": "Something in the water in India's twin village?",
+      "publisher": "NBC News",
+      "year": "2009",
+      "url": "https://www.nbcnews.com/id/wbna32313790"
+    }
+  ],
+  "images": [],
+  "related": [
+    "jatinga-birds",
+    "kerala-red-rain"
+  ]
+}

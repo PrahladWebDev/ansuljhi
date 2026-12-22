@@ -1,0 +1,374 @@
+{
+  "slug": "oak-island",
+  "title": "The money pit of Oak Island",
+  "titleHi": "ओक द्वीप का ख़ज़ाने वाला गड्ढा",
+  "category": "unsolved",
+  "status": "explained",
+  "statusNote": "A natural sinkhole explains the pit and the water. People are still digging.",
+  "tags": [
+    "treasure",
+    "pirates",
+    "canada"
+  ],
+  "place": "Oak Island, Mahone Bay",
+  "state": "Nova Scotia",
+  "country": "Canada",
+  "map": {
+    "lat": 44.5136,
+    "lng": -64.2933
+  },
+  "year": 1795,
+  "yearLabel": "Since 1795",
+  "art": "waves",
+  "question": "Is there treasure at the bottom of the pit, or only a hole?",
+  "summary": "The story says that a young settler found a hollow in the ground in 1795 and dug for pirate gold. Every search since has met water, mud and broken shafts. Six people have died. No treasure has been found.",
+  "sections": [
+    {
+      "heading": "The story",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "Daniel McGinnis is said to have found a hollow in the ground in 1795. He dug with two friends and met layers of wood or marks every ten feet.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Nothing about it was printed until 1857, about sixty years later.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "A later group is said to have dug to 90 feet and found a stone with strange signs. Then the pit filled with water.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 1909 Henry Bowdoin examined a stone said to be the one. It had no signs on it.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The cost",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The first death came in 1861, when a boiler burst.",
+          "sources": [
+            "wiki",
+            "slate"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "On 17 August 1965 Robert Restall was overcome by gas in a shaft. His son and two other men died trying to save him.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "That makes six deaths in all.",
+          "sources": [
+            "huk"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "A saying claims that seven men must die before the treasure is found.",
+          "sources": [
+            "wiki",
+            "huk"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What scientists found",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 1995 the Woods Hole Oceanographic Institution ran dye tests. It concluded that the tide pushes water in through the ground, and not through a tunnel.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The rock below the island dissolves easily and holds caves full of water. Sinkholes are known on the mainland nearby.",
+          "sources": [
+            "wiki",
+            "cbc"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Steven Aitken, a retired geologist, studied the old drilling reports and called it a sinkhole.",
+          "sources": [
+            "cbc"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "People have suggested Captain Kidd's gold, Shakespeare's papers and the Holy Grail. Nothing found supports any of them.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1795",
+      "text": "The hollow is found, according to the story.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1857",
+      "text": "The story first appears in print.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1861",
+      "text": "The first death.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "17 August 1965",
+      "text": "Four men die in one shaft.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1995",
+      "text": "The Woods Hole survey.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "sinkhole",
+      "name": "A natural sinkhole",
+      "summary": "The ground sank, trees and soil fell in, and the sea seeps through.",
+      "for": [
+        "The rock is the right kind.",
+        "Another pit with layers of wood was found by the bay in 1949.",
+        "Dye tests found no tunnel."
+      ],
+      "against": [
+        "Coconut fibre was reported there, and coconuts don't grow in Canada."
+      ]
+    },
+    {
+      "id": "treasure",
+      "name": "A treasure vault",
+      "summary": "Someone dug a deep shaft and guarded it with flood tunnels.",
+      "for": [
+        "Pirates did sail this coast.",
+        "Diggers reported platforms and bits of metal."
+      ],
+      "against": [
+        "No treasure has been found in more than 200 years.",
+        "The early reports were written down long after the events."
+      ]
+    },
+    {
+      "id": "work",
+      "name": "An old workplace",
+      "summary": "It was a tar kiln or a salt works.",
+      "for": [
+        "Both were made in the region in colonial times."
+      ],
+      "against": [
+        "It doesn't explain the depth people reported."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "pit",
+        "kind": "place",
+        "label": "The money pit",
+        "note": "Its exact spot has been lost.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "shore",
+        "kind": "place",
+        "label": "Oak Island",
+        "note": "Seen from the start of the causeway.",
+        "sources": [
+          "photo"
+        ],
+        "image": "File:Nova Scotia NS-00620 - Treasure Island... (27412981495).jpg"
+      },
+      {
+        "id": "mcg",
+        "kind": "person",
+        "label": "Daniel McGinnis",
+        "note": "Said to have found the hollow.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "stone",
+        "kind": "object",
+        "label": "The stone with signs",
+        "note": "Lost. The one examined in 1909 was blank.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "deaths",
+        "kind": "event",
+        "label": "17 August 1965",
+        "note": "Four men die in a shaft.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "survey",
+        "kind": "document",
+        "label": "The 1995 survey",
+        "note": "Dye tests found natural seepage.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "sink",
+        "kind": "theory",
+        "label": "A sinkhole",
+        "note": "The explanation the geology supports.",
+        "sources": []
+      },
+      {
+        "id": "gold",
+        "kind": "theory",
+        "label": "Buried treasure",
+        "note": "The reason people still dig.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "pit",
+        "to": "shore",
+        "label": "is somewhere on",
+        "type": "fact"
+      },
+      {
+        "from": "mcg",
+        "to": "pit",
+        "label": "is said to have found",
+        "type": "witness"
+      },
+      {
+        "from": "stone",
+        "to": "pit",
+        "label": "is said to come from",
+        "type": "witness"
+      },
+      {
+        "from": "stone",
+        "to": "gold",
+        "label": "was read as a promise of",
+        "type": "witness"
+      },
+      {
+        "from": "survey",
+        "to": "sink",
+        "label": "supports",
+        "type": "fact"
+      },
+      {
+        "from": "sink",
+        "to": "pit",
+        "label": "may explain",
+        "type": "theory"
+      },
+      {
+        "from": "gold",
+        "to": "deaths",
+        "label": "led men to",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "How did coconut fibre get there?",
+    "Was there ever a stone with signs?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Oak Island mystery",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Oak_Island_mystery"
+    },
+    {
+      "id": "cbc",
+      "title": "Money pit or sinkhole? Retired geologist digs up Oak Island's history",
+      "publisher": "CBC",
+      "year": "2020",
+      "url": "https://amp.cbc.ca/lite/story/1.5573186"
+    },
+    {
+      "id": "huk",
+      "title": "The Oak Island Restall tragedy",
+      "publisher": "Sky History",
+      "year": "",
+      "url": "https://www.history.co.uk/articles/oak-island-restall-tragedy"
+    },
+    {
+      "id": "slate",
+      "title": "Oak Island money pit has drawn treasure seekers for centuries",
+      "publisher": "Slate",
+      "year": "2014",
+      "url": "https://www.slate.com/blogs/atlas_obscura/2014/05/12/oak_island_money_pit_has_drawn_treasure_seekers_for_centuries.html"
+    },
+    {
+      "id": "photo",
+      "title": "Treasure Island, Nova Scotia, by Dennis Jarvis",
+      "publisher": "Wikimedia Commons",
+      "year": "2016",
+      "url": "https://commons.wikimedia.org/wiki/File:Nova_Scotia_NS-00620_-_Treasure_Island..._(27412981495).jpg"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Nova Scotia NS-00620 - Treasure Island... (27412981495).jpg",
+      "caption": "An old cannon at the start of the causeway to Oak Island",
+      "alt": "Black iron cannon on a concrete block beside a stony shore, with a tree-covered island across blue water"
+    }
+  ],
+  "related": [
+    "padmanabhaswamy-vault",
+    "roanoke"
+  ]
+}

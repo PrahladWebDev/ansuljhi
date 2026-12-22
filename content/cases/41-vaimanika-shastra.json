@@ -1,0 +1,340 @@
+{
+  "slug": "vaimanika-shastra",
+  "title": "The book of flying machines",
+  "titleHi": "वैमानिक शास्त्र",
+  "category": "ancient",
+  "status": "explained",
+  "statusNote": "The text was dictated in the 20th century, and engineers found that its craft could not fly.",
+  "tags": [
+    "book",
+    "aircraft",
+    "sanskrit"
+  ],
+  "place": "Bengaluru",
+  "state": "Karnataka",
+  "country": "India",
+  "map": {
+    "lat": 12.9716,
+    "lng": 77.5946
+  },
+  "year": 1918,
+  "yearLabel": "Written 1918 to 1923",
+  "art": "threads",
+  "question": "Did ancient India leave a manual for building aircraft?",
+  "summary": "A Sanskrit book describes flying machines with engines, wings and special metals. It is often shared as proof of ancient aircraft. In 1974 five scientists in Bengaluru took it seriously enough to check.",
+  "sections": [
+    {
+      "heading": "Where the book came from",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Its existence was announced in 1952 by G. R. Josyer of Mysore.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Josyer said that Pandit Subbaraya Shastry had dictated it between 1918 and 1923.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Shastry said that the ancient sage Bharadvaja had given him the verses by psychic means.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The drawings were made by T. K. Ellappa, a draughtsman in Bengaluru, following Shastry's directions.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The 1974 study",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "H. S. Mukunda and four colleagues at the Indian Institute of Science studied the text and its history.",
+          "sources": [
+            "iisc"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They concluded that the craft could not have flown and that the author did not understand flight.",
+          "sources": [
+            "iisc",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They also found that it was the work of someone living in the 20th century.",
+          "sources": [
+            "express"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why it keeps coming back",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In January 2015 a talk at the Indian Science Congress in Mumbai presented the book's claims again.",
+          "sources": [
+            "express",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Vimanas, or flying chariots, do appear in the old epics. The epics tell stories and give no building plans.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Many videos say the book is thousands of years old. No old manuscript of it is known.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1918 to 1923",
+      "text": "Shastry dictates the verses.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1952",
+      "text": "Josyer announces the text.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1959",
+      "text": "A Hindi translation is published.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1973",
+      "text": "The Sanskrit text appears with an English translation.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1974",
+      "text": "Scientists publish their study.",
+      "sources": [
+        "iisc"
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "The claims are repeated at the Indian Science Congress.",
+      "sources": [
+        "express"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "modern",
+      "name": "A modern work",
+      "summary": "Shastry composed it himself, in the age of the first aeroplanes.",
+      "for": [
+        "It was dictated from 1918 on.",
+        "No older copy is known.",
+        "The drawings came from a modern draughtsman."
+      ],
+      "against": [
+        "Shastry said that the words were not his own."
+      ]
+    },
+    {
+      "id": "ancient",
+      "name": "A real ancient manual",
+      "summary": "The verses are a true memory of old knowledge.",
+      "for": [
+        "It is written in Sanskrit verse.",
+        "The epics mention flying vehicles."
+      ],
+      "against": [
+        "Its craft could not fly.",
+        "There is no trace of the machines or the factories they would need."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "shastry",
+        "kind": "person",
+        "label": "Subbaraya Shastry",
+        "note": "Dictated the verses from 1918 to 1923.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "book",
+        "kind": "document",
+        "label": "The book",
+        "note": "About 3,000 verses in eight chapters.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "josyer",
+        "kind": "person",
+        "label": "G. R. Josyer",
+        "note": "Announced it and published the English version.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "drawing",
+        "kind": "document",
+        "label": "The Shakuna Vimana",
+        "note": "Drawn under Shastry's directions.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Vaimanika Shastra Shakuna illustration.jpg"
+      },
+      {
+        "id": "study",
+        "kind": "document",
+        "label": "The 1974 study",
+        "note": "Five scientists checked the designs.",
+        "sources": [
+          "iisc"
+        ]
+      },
+      {
+        "id": "epics",
+        "kind": "document",
+        "label": "The epics",
+        "note": "They tell of flying chariots.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "modern",
+        "kind": "theory",
+        "label": "A modern work",
+        "note": "What the evidence points to.",
+        "sources": []
+      },
+      {
+        "id": "ancient",
+        "kind": "theory",
+        "label": "An ancient manual",
+        "note": "The popular claim.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "shastry",
+        "to": "book",
+        "label": "dictated",
+        "type": "fact"
+      },
+      {
+        "from": "josyer",
+        "to": "book",
+        "label": "published",
+        "type": "fact"
+      },
+      {
+        "from": "drawing",
+        "to": "book",
+        "label": "illustrates",
+        "type": "fact"
+      },
+      {
+        "from": "study",
+        "to": "book",
+        "label": "examined",
+        "type": "fact"
+      },
+      {
+        "from": "study",
+        "to": "modern",
+        "label": "supports",
+        "type": "fact"
+      },
+      {
+        "from": "epics",
+        "to": "ancient",
+        "label": "are used to support",
+        "type": "theory"
+      },
+      {
+        "from": "study",
+        "to": "ancient",
+        "label": "argues against",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "What did Shastry read or see that gave him these ideas?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Vaimanika Shastra",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Vaim%C4%81nika_Sh%C4%81stra"
+    },
+    {
+      "id": "iisc",
+      "title": "A critical study of the work Vymanika Shastra",
+      "publisher": "Indian Institute of Science",
+      "year": "1974",
+      "url": "https://cgpl.iisc.ac.in/oldwebcontent/site/Portals/0/Publications/ReferedJournal/ACriticalStudyOfTheWorkVaimanikaShastra.pdf"
+    },
+    {
+      "id": "express",
+      "title": "40 years ago, IISc debunked flying claims",
+      "publisher": "The Indian Express, copy on a mailing list",
+      "year": "2015",
+      "url": "https://www.mail-archive.com/greenyouth@googlegroups.com/msg17289.html"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Vaimanika Shastra Shakuna illustration.jpg",
+      "caption": "The Shakuna Vimana, drawn by T. K. Ellappa in Bengaluru",
+      "alt": "Pink line drawing of a craft like a tall stepped tower on a boat, with a propeller, fan-shaped wing and tail, and measurements"
+    }
+  ],
+  "related": [
+    "iron-pillar-delhi",
+    "dwarka"
+  ]
+}

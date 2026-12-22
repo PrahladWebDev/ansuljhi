@@ -1,0 +1,352 @@
+{
+  "slug": "easter-island-moai",
+  "title": "The statues that walked",
+  "titleHi": "चलती हुई मूर्तियाँ: मोआई",
+  "category": "ancient",
+  "status": "disputed",
+  "statusNote": "Walking them upright has strong support from tests. Not everyone accepts it for every statue.",
+  "tags": [
+    "statues",
+    "island",
+    "engineering"
+  ],
+  "place": "Rano Raraku, Easter Island",
+  "state": "Easter Island",
+  "country": "Chile",
+  "map": {
+    "lat": -27.1222,
+    "lng": -109.2886
+  },
+  "year": 1400,
+  "yearLabel": "About 1250 to 1500",
+  "art": "ruins",
+  "question": "How did islanders move stone giants weighing up to 80 tonnes?",
+  "summary": "The people of Rapa Nui carved more than 900 stone figures and moved hundreds of them across the island, without wheels or large animals. Their own tradition says that the statues walked. In 2012 eighteen people with ropes tried it.",
+  "sections": [
+    {
+      "heading": "The statues",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The Rapa Nui people carved the moai between about 1250 and 1500.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The heaviest one raised on a platform weighs about 86 tonnes. Nearly half never left the quarry.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They stand for ancestors. All had been toppled by the late 1800s.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The walking test",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "Rapa Nui tradition says that the moai walked from the quarry.",
+          "sources": [
+            "orb"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2012 a team of 18 people rocked a copy weighing 4.35 tons forward with ropes. It covered 100 metres in 40 minutes.",
+          "sources": [
+            "yahoo",
+            "arizona"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A study in 2025 looked at 962 statues. The 62 found along the roads lean forward and have a wide, D-shaped base, which helps them rock.",
+          "sources": [
+            "yahoo",
+            "arizona"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The old roads are about 4.5 metres wide with a hollow in the middle.",
+          "sources": [
+            "arizona"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The other view",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "Earlier researchers thought that the statues were laid flat and dragged on wooden sledges or rollers.",
+          "sources": [
+            "yahoo",
+            "news"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The authors of the walking study wrote replies to critics about hills, rope and worn stone.",
+          "sources": [
+            "arizona"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "One review says that not every statue was necessarily moved this way, and that some fallen ones raise questions.",
+          "sources": [
+            "futura"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Books about ancient astronauts say that outsiders moved them. The quarry, the tools of the island and its traditions point to the islanders.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "About 1250 to 1500",
+      "text": "The statues are carved and moved.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1722",
+      "text": "Europeans arrive. The statues are still standing.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "A copy is walked with ropes.",
+      "sources": [
+        "yahoo"
+      ]
+    },
+    {
+      "date": "October 2025",
+      "text": "The new study appears.",
+      "sources": [
+        "news"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "walk",
+      "name": "They walked upright",
+      "summary": "Teams rocked them from side to side with ropes.",
+      "for": [
+        "It has worked with a copy.",
+        "The shape of the statues on the roads suits it.",
+        "It matches the island's own tradition."
+      ],
+      "against": [
+        "The copy weighed far less than the largest statues."
+      ]
+    },
+    {
+      "id": "sledge",
+      "name": "They were dragged flat",
+      "summary": "Statues lay on wooden sledges.",
+      "for": [
+        "People moved heavy stones this way in other places."
+      ],
+      "against": [
+        "It needs many more people and a lot of wood."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "quarry",
+        "kind": "place",
+        "label": "Rano Raraku",
+        "note": "The quarry. Nearly half the moai are still here.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Easter Island, Rano Raraku, moais (6691031187).jpg"
+      },
+      {
+        "id": "road",
+        "kind": "object",
+        "label": "The road moai",
+        "note": "62 statues left along the old roads.",
+        "sources": [
+          "yahoo"
+        ]
+      },
+      {
+        "id": "oral",
+        "kind": "document",
+        "label": "The tradition",
+        "note": "It says that the statues walked.",
+        "sources": [
+          "orb"
+        ]
+      },
+      {
+        "id": "test",
+        "kind": "event",
+        "label": "The 2012 test",
+        "note": "18 people, 100 metres, 40 minutes.",
+        "sources": [
+          "yahoo"
+        ]
+      },
+      {
+        "id": "lipo",
+        "kind": "person",
+        "label": "Lipo and Hunt",
+        "note": "The archaeologists behind the walking studies.",
+        "sources": [
+          "arizona"
+        ]
+      },
+      {
+        "id": "roads",
+        "kind": "place",
+        "label": "The old roads",
+        "note": "4.5 metres wide, with a hollow centre.",
+        "sources": [
+          "arizona"
+        ]
+      },
+      {
+        "id": "walk",
+        "kind": "theory",
+        "label": "They walked",
+        "note": "Rocked upright with ropes.",
+        "sources": []
+      },
+      {
+        "id": "sledge",
+        "kind": "theory",
+        "label": "They were dragged",
+        "note": "The older idea.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "road",
+        "to": "quarry",
+        "label": "came from",
+        "type": "fact"
+      },
+      {
+        "from": "road",
+        "to": "roads",
+        "label": "lie along",
+        "type": "fact"
+      },
+      {
+        "from": "lipo",
+        "to": "test",
+        "label": "ran",
+        "type": "fact"
+      },
+      {
+        "from": "test",
+        "to": "walk",
+        "label": "supports",
+        "type": "fact"
+      },
+      {
+        "from": "oral",
+        "to": "walk",
+        "label": "describes",
+        "type": "witness"
+      },
+      {
+        "from": "road",
+        "to": "walk",
+        "label": "have the right shape for",
+        "type": "fact"
+      },
+      {
+        "from": "sledge",
+        "to": "road",
+        "label": "might explain",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Would it work with an 80-tonne statue?",
+    "Why did the carving stop?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Moai",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Moai"
+    },
+    {
+      "id": "arizona",
+      "title": "The walking moai hypothesis",
+      "publisher": "Journal of Archaeological Science, via University of Arizona",
+      "year": "2025",
+      "url": "https://experts.arizona.edu/en/publications/the-walking-moai-hypothesis-archaeological-evidence-experimental-/"
+    },
+    {
+      "id": "orb",
+      "title": "Walking moai data set",
+      "publisher": "Binghamton University",
+      "year": "2025",
+      "url": "https://orb.binghamton.edu/anthro_data/13/"
+    },
+    {
+      "id": "news",
+      "title": "Easter Island's statues actually walked",
+      "publisher": "Binghamton University",
+      "year": "2025",
+      "url": "https://www.binghamton.edu/news/story/5830/easter-islands-statues-actually-walked-and-physics-backs-it-up"
+    },
+    {
+      "id": "yahoo",
+      "title": "Easter Island's moai statues may have walked",
+      "publisher": "Yahoo News",
+      "year": "2025",
+      "url": "https://www.yahoo.com/news/articles/easter-island-moai-statues-may-160025873.html"
+    },
+    {
+      "id": "futura",
+      "title": "Rapa Nui tradition says the moai walked",
+      "publisher": "Futura",
+      "year": "",
+      "url": "https://www.futura-sciences.com/en/rapa-nui-tradition-says-the-moai-statues-walked-to-their-places-researchers-got-a-4-35-ton-replica-to-do-it-with-three-ropes-and-18-people-rocking-it-from-side-to-side_904195/"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Easter Island, Rano Raraku, moais (6691031187).jpg",
+      "caption": "Moai on the slope of the quarry at Rano Raraku",
+      "alt": "Several tall stone figures with long faces, standing partly buried on a grassy hillside above the sea"
+    }
+  ],
+  "related": [
+    "stonehenge",
+    "nazca-lines"
+  ]
+}

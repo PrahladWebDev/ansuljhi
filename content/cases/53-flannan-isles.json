@@ -1,0 +1,372 @@
+{
+  "slug": "flannan-isles",
+  "title": "The three keepers of Flannan Isles",
+  "titleHi": "लाइटहाउस के तीन लापता रखवाले",
+  "category": "unsolved",
+  "status": "explained",
+  "statusNote": "The official answer, a huge wave, fits the damage. No bodies were ever found.",
+  "tags": [
+    "lighthouse",
+    "sea",
+    "disappearance"
+  ],
+  "place": "Eilean Mòr, Flannan Isles",
+  "state": "Scotland",
+  "country": "United Kingdom",
+  "map": {
+    "lat": 58.2881,
+    "lng": -7.5881
+  },
+  "year": 1900,
+  "yearLabel": "December 1900",
+  "art": "waves",
+  "question": "Where did three lighthouse keepers go in the middle of their work?",
+  "summary": "A passing ship noticed that the light was out. When help arrived on Boxing Day, the lamps were clean, the beds were unmade and all three keepers were gone. One set of waterproofs was still inside.",
+  "sections": [
+    {
+      "heading": "The empty lighthouse",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The steamer Archtor noted on 15 December 1900 that the light was not working.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Bad weather held up the relief ship. It reached the island on 26 December.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Joseph Moore found the gate and door closed, the beds unmade and the clock stopped. The lamps had been cleaned and filled.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "James Ducat, Thomas Marshall and Donald McArthur were never found.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The evidence at the landing",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The west landing was wrecked. Iron railings were bent, and a box 33 metres above the sea had been smashed.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Turf had been ripped from the cliff top, 60 metres up.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Superintendent Robert Muirhead decided that the men had gone to secure a box of ropes and that a very large wave had swept them away.",
+          "sources": [
+            "wiki",
+            "nrs"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "McArthur seems to have gone out in his shirt sleeves, leaving his waterproofs behind.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What was added later",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The famous half-eaten meal and fallen chair come from a poem of 1912. Moore wrote that the kitchen was clean.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The log entries about crying and praying men are fake. They were added to the story later.",
+          "sources": [
+            "wiki",
+            "skeptoid"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Sea serpents, spies and a ghost ship were all blamed at the time.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "7 December 1899",
+      "text": "The light is lit for the first time.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "15 December 1900",
+      "text": "A passing ship sees no light.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "26 December 1900",
+      "text": "The relief ship arrives.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "8 January 1901",
+      "text": "Muirhead reports.",
+      "sources": [
+        "nrs2"
+      ]
+    },
+    {
+      "date": "1912",
+      "text": "The poem adds the uneaten meal.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "wave",
+      "name": "A great wave",
+      "summary": "Two men went to save equipment, the third ran to help, and the sea took them all.",
+      "for": [
+        "The damage was far above normal wave height.",
+        "Marshall had been fined before for losing gear.",
+        "One coat was left behind, as if in a hurry."
+      ],
+      "against": [
+        "The gate and door were closed."
+      ]
+    },
+    {
+      "id": "fall",
+      "name": "One fell and two tried to save him",
+      "summary": "The rescuers were lost as well.",
+      "for": [
+        "A later keeper on the island believed it."
+      ],
+      "against": [
+        "There is no direct evidence of the order of events."
+      ]
+    },
+    {
+      "id": "fight",
+      "name": "A fight",
+      "summary": "A quarrel ended at the cliff edge.",
+      "for": [
+        "McArthur was said to have a temper."
+      ],
+      "against": [
+        "Nothing at the lighthouse showed any violence."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "house",
+        "kind": "place",
+        "label": "The lighthouse",
+        "note": "On Eilean Mòr, the largest of the islands.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:St. Flannan's Cell and Flannan Isles Lighthouse - geograph.org.uk - 623920.jpg"
+      },
+      {
+        "id": "men",
+        "kind": "person",
+        "label": "The three keepers",
+        "note": "Ducat, Marshall and McArthur.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "coat",
+        "kind": "object",
+        "label": "The waterproofs left behind",
+        "note": "One man went out without them.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "landing",
+        "kind": "place",
+        "label": "The west landing",
+        "note": "Wrecked up to 33 metres above the sea.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "moore",
+        "kind": "person",
+        "label": "Joseph Moore",
+        "note": "The relief keeper who found it empty.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "report",
+        "kind": "document",
+        "label": "Muirhead's report",
+        "note": "January 1901.",
+        "sources": [
+          "nrs2"
+        ]
+      },
+      {
+        "id": "log",
+        "kind": "document",
+        "label": "The fake log",
+        "note": "Tales of crying and prayer, added later.",
+        "sources": [
+          "skeptoid"
+        ]
+      },
+      {
+        "id": "wave",
+        "kind": "theory",
+        "label": "A great wave",
+        "note": "The official answer.",
+        "sources": []
+      },
+      {
+        "id": "strange",
+        "kind": "theory",
+        "label": "Something stranger",
+        "note": "Built on the poem and the fake log.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "men",
+        "to": "house",
+        "label": "worked in",
+        "type": "fact"
+      },
+      {
+        "from": "moore",
+        "to": "house",
+        "label": "searched",
+        "type": "fact"
+      },
+      {
+        "from": "coat",
+        "to": "house",
+        "label": "was found in",
+        "type": "fact"
+      },
+      {
+        "from": "landing",
+        "to": "wave",
+        "label": "supports",
+        "type": "fact"
+      },
+      {
+        "from": "report",
+        "to": "wave",
+        "label": "concludes",
+        "type": "fact"
+      },
+      {
+        "from": "coat",
+        "to": "wave",
+        "label": "fits",
+        "type": "theory"
+      },
+      {
+        "from": "wave",
+        "to": "men",
+        "label": "may have taken",
+        "type": "theory"
+      },
+      {
+        "from": "log",
+        "to": "strange",
+        "label": "was made up to support",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "In what order did they leave?",
+    "Why was the door closed?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Flannan Isles Lighthouse",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse"
+    },
+    {
+      "id": "nrs",
+      "title": "The Flannan Islands lighthouse: a disappearance",
+      "publisher": "National Records of Scotland",
+      "year": "",
+      "url": "https://nrscotland.gov.uk/learning-and-events/for-the-safety-of-all-scotlands-lighthouses/the-flannan-islands-lighthouse-a-disappearance/"
+    },
+    {
+      "id": "nrs2",
+      "title": "The mystery of the Flannan Islands lighthouse: list of papers",
+      "publisher": "National Records of Scotland",
+      "year": "",
+      "url": "https://nrscotland.gov.uk/learning-and-events/research-guides/lighthouses/the-mystery-of-the-flannan-islands-lighthouse"
+    },
+    {
+      "id": "skeptoid",
+      "title": "The keepers of Flannan light",
+      "publisher": "Skeptoid",
+      "year": "2018",
+      "url": "https://skeptoid.com/episodes/610"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:St. Flannan's Cell and Flannan Isles Lighthouse - geograph.org.uk - 623920.jpg",
+      "caption": "The lighthouse, with an old stone chapel in front",
+      "alt": "White lighthouse with a black lantern on a green hill, and a small ruined hut of dry stones in the foreground"
+    }
+  ],
+  "related": [
+    "mary-celeste",
+    "roanoke"
+  ]
+}
