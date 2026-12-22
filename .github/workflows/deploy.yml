@@ -1,0 +1,77 @@
+name: Test and deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      # Every case file must pass the same checks the importer uses.
+      - run: node scripts/check.mjs content/cases/*.json
+      # The build needs no database; pages read MongoDB only at request time.
+      - run: npm run build
+        env:
+          SITE_URL: https://ansuljhi.prahladsingh.in
+
+  deploy:
+    needs: test
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check the VPS secrets are set
+        id: secrets
+        env:
+          HOST: ${{ secrets.VPS_HOST }}
+          USER: ${{ secrets.VPS_USER }}
+          KEY: ${{ secrets.VPS_SSH_KEY }}
+        run: |
+          if [ -n "$HOST" ] && [ -n "$USER" ] && [ -n "$KEY" ]; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::VPS_HOST, VPS_USER or VPS_SSH_KEY is not set, so nothing was deployed. See deploy/DEPLOY.md step 9."
+          fi
+
+      - name: Deploy over SSH
+        if: steps.secrets.outputs.ok == 'true'
+        uses: appleboy/ssh-action@v1.2.0
+        with:
+          host: ${{ secrets.VPS_HOST }}
+          username: ${{ secrets.VPS_USER }}
+          key: ${{ secrets.VPS_SSH_KEY }}
+          port: ${{ secrets.VPS_PORT || 22 }}
+          command_timeout: 20m
+          script: |
+            set -e
+            # Non-interactive SSH does not load ~/.bashrc, so Node/PM2 from nvm are not on PATH.
+            export NVM_DIR="$HOME/.nvm"
+            if [ -s "$NVM_DIR/nvm.sh" ]; then . "$NVM_DIR/nvm.sh"; fi
+
+            APP=/var/www/projects/ansuljhi
+            if [ ! -f "$APP/.env" ]; then
+              echo "First-time setup is not done on the VPS ($APP/.env is missing). Follow deploy/DEPLOY.md steps 1-8 once."
+              exit 1
+            fi
+            cd "$APP"
+            git pull --ff-only origin main
+            npm ci --no-audit --no-fund
+            npm run build
+            # .env, storage/images and MongoDB are not in Git, so a deploy never touches them.
+            pm2 reload ansuljhi --update-env || pm2 start deploy/ecosystem.config.cjs
+            pm2 save
+            sleep 4
+            curl -fsS -o /dev/null http://127.0.0.1:3060/ && echo "Ansuljhi is up"
