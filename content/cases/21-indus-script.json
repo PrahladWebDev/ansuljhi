@@ -13,6 +13,10 @@
   "place": "The Indus Valley",
   "state": "Punjab, Sindh and Gujarat",
   "country": "India and Pakistan",
+  "map": {
+    "lat": 27.33,
+    "lng": 68.14
+  },
   "year": -2600,
   "yearLabel": "About 2600 to 1900 BCE",
   "art": "threads",

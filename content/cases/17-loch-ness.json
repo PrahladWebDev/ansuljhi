@@ -14,6 +14,10 @@
   "place": "Loch Ness",
   "state": "Scotland",
   "country": "United Kingdom",
+  "map": {
+    "lat": 57.32,
+    "lng": -4.42
+  },
   "year": 1933,
   "yearLabel": "Since 1933",
   "art": "lake",

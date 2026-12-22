@@ -13,6 +13,10 @@
   "place": "Delhi and Mathura",
   "state": "Delhi",
   "country": "India",
+  "map": {
+    "lat": 27.49,
+    "lng": 77.67
+  },
   "year": 1935,
   "yearLabel": "1930s",
   "art": "threads",

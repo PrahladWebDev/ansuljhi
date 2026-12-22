@@ -13,6 +13,10 @@
   "place": "Kuldhara, Jaisalmer district",
   "state": "Rajasthan",
   "country": "India",
+  "map": {
+    "lat": 26.81,
+    "lng": 70.8
+  },
   "year": 1825,
   "yearLabel": "1800s",
   "art": "ruins",

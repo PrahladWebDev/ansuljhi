@@ -13,6 +13,10 @@
   "place": "Villa Mondragone, near Rome",
   "state": "Lazio",
   "country": "Italy",
+  "map": {
+    "lat": 41.81,
+    "lng": 12.68
+  },
   "year": 1420,
   "yearLabel": "Early 1400s",
   "art": "threads",

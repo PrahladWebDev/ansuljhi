@@ -13,6 +13,10 @@
   "place": "Nazca desert",
   "state": "Ica Region",
   "country": "Peru",
+  "map": {
+    "lat": -14.74,
+    "lng": -75.13
+  },
   "year": -500,
   "yearLabel": "About 500 BCE to 500 CE",
   "art": "ruins",

@@ -13,6 +13,10 @@
   "place": "Near Howland Island",
   "state": "Pacific Ocean",
   "country": "International waters",
+  "map": {
+    "lat": 0.81,
+    "lng": -176.62
+  },
   "year": 1937,
   "yearLabel": "2 July 1937",
   "art": "waves",

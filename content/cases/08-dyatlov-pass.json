@@ -13,6 +13,10 @@
   "place": "Kholat Syakhl, northern Urals",
   "state": "Ural Mountains",
   "country": "Russia",
+  "map": {
+    "lat": 61.75,
+    "lng": 59.46
+  },
   "year": 1959,
   "yearLabel": "February 1959",
   "art": "peak",

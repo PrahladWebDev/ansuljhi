@@ -13,6 +13,10 @@
   "place": "Big Ear telescope, Delaware, Ohio",
   "state": "Ohio",
   "country": "United States",
+  "map": {
+    "lat": 40.25,
+    "lng": -83.05
+  },
   "year": 1977,
   "yearLabel": "15 August 1977",
   "art": "rings",

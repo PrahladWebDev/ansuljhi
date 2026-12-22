@@ -13,6 +13,10 @@
   "place": "Strasbourg",
   "state": "Alsace",
   "country": "France",
+  "map": {
+    "lat": 48.58,
+    "lng": 7.75
+  },
   "year": 1518,
   "yearLabel": "July to September 1518",
   "art": "threads",

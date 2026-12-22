@@ -13,6 +13,10 @@
   "place": "Between Florida, Bermuda and Puerto Rico",
   "state": "Atlantic Ocean",
   "country": "International waters",
+  "map": {
+    "lat": 25.0,
+    "lng": -71.0
+  },
   "year": 1945,
   "yearLabel": "Since 1945",
   "art": "waves",

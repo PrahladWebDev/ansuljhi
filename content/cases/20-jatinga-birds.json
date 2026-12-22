@@ -13,6 +13,10 @@
   "place": "Jatinga, near Haflong",
   "state": "Assam",
   "country": "India",
+  "map": {
+    "lat": 25.13,
+    "lng": 93.02
+  },
   "year": 1905,
   "yearLabel": "Every year since at least 1905",
   "art": "peak",

@@ -70,7 +70,7 @@ export default async function File({ params }) {
               <dl>
                 <div><dt>File</dt><dd>No. {c.number}</dd></div>
                 <div><dt>Subject</dt><dd>{cat.name}</dd></div>
-                <div><dt>Place</dt><dd>{c.place}{c.place.includes(c.country) ? "" : `, ${c.country}`}</dd></div>
+                <div><dt>Place</dt><dd>{c.place}{c.place.includes(c.country) ? "" : `, ${c.country}`}{c.map && <Link className="on-map" href={`/map?file=${c.slug}`}>See it on the map</Link>}</dd></div>
                 <div><dt>When</dt><dd>{c.yearLabel}</dd></div>
               </dl>
               <div className="status-box"><Stamp status={c.status} big /><p>{c.statusNote}</p></div>

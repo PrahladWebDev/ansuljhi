@@ -13,6 +13,10 @@
   "place": "Hessdalen valley",
   "state": "Trøndelag",
   "country": "Norway",
+  "map": {
+    "lat": 62.79,
+    "lng": 11.19
+  },
   "year": 1981,
   "yearLabel": "From December 1981",
   "art": "peak",

@@ -17,7 +17,7 @@ Give this to Claude (chat or the CLI on the VPS) with a topic:
 5. Write in your own words, in short plain sentences. Don't copy sentences from a source.
 6. Give every theory points both for and against. Don't pick a winner unless the evidence does.
 7. No recent crimes, no private people as suspects, nothing about living private individuals.
-8. Pictures: only exact file names from Wikimedia Commons with a CC BY, CC BY-SA, CC0 or public domain licence. If none fits, leave `images` as `[]`. The page draws its own artwork.
+8. Pictures: only exact file names from Wikimedia Commons with a CC BY, CC BY-SA, CC0 or public domain licence. If none fits, leave `images` as `[]`. The page then shows the desk without a photo.
 
 9. Add an evidence `board` with 6 to 9 pins: the people, places, documents, objects and events that matter, plus one or two theories. Tie each pin to at least one other. A link label must read as a sentence: "John White" + "carved a map of" + "the coast". Use link type `fact` only if a source records that connection, `witness` if someone claimed it, `theory` if it is only suggested. Don't pin a living private person.
 
@@ -29,6 +29,7 @@ Give this to Claude (chat or the CLI on the VPS) with a topic:
 - `status`: open, disputed, explained, solved
 - `art`: peak, lake, waves, rings, threads, ruins
 - `country`: full name in English, such as India or United States. Use International waters for the open sea.
+- `map`: `{ "lat": 26.24, "lng": 73.02 }`, the place most closely tied to the story. Minus is south for `lat` and west for `lng`. Leave `map` out if there is no such place.
 - `state`: the state, province or region. For the open sea, the ocean.
 - `titleHi`: a Hindi title. Leave it as "" if you are not sure.
 - `year`: one whole number for sorting. Use a minus sign for BCE.

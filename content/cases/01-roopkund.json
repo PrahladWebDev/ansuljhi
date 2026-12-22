@@ -13,6 +13,10 @@
   "place": "Chamoli district",
   "state": "Uttarakhand",
   "country": "India",
+  "map": {
+    "lat": 30.262,
+    "lng": 79.732
+  },
   "year": 800,
   "yearLabel": "About 800 and 1800 CE",
   "art": "lake",

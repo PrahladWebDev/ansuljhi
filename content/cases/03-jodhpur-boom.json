@@ -13,6 +13,10 @@
   "place": "Jodhpur",
   "state": "Rajasthan",
   "country": "India",
+  "map": {
+    "lat": 26.24,
+    "lng": 73.02
+  },
   "year": 2012,
   "yearLabel": "December 2012",
   "art": "rings",

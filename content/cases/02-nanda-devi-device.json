@@ -13,6 +13,10 @@
   "place": "Nanda Devi, Chamoli district",
   "state": "Uttarakhand",
   "country": "India",
+  "map": {
+    "lat": 30.376,
+    "lng": 79.971
+  },
   "year": 1965,
   "yearLabel": "1965",
   "art": "peak",

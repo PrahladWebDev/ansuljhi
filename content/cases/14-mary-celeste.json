@@ -13,6 +13,10 @@
   "place": "Between the Azores and Portugal",
   "state": "Atlantic Ocean",
   "country": "International waters",
+  "map": {
+    "lat": 38.33,
+    "lng": -17.25
+  },
   "year": 1872,
   "yearLabel": "1872",
   "art": "waves",

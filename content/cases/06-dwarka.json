@@ -13,6 +13,10 @@
   "place": "Dwarka",
   "state": "Gujarat",
   "country": "India",
+  "map": {
+    "lat": 22.24,
+    "lng": 68.97
+  },
   "year": -1500,
   "yearLabel": "Date disputed",
   "art": "waves",

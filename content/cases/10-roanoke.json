@@ -13,6 +13,10 @@
   "place": "Roanoke Island, North Carolina",
   "state": "North Carolina",
   "country": "United States",
+  "map": {
+    "lat": 35.94,
+    "lng": -75.71
+  },
   "year": 1587,
   "yearLabel": "1587 to 1590",
   "art": "ruins",

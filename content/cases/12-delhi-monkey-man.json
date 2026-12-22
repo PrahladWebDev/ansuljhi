@@ -13,6 +13,10 @@
   "place": "East Delhi",
   "state": "Delhi",
   "country": "India",
+  "map": {
+    "lat": 28.65,
+    "lng": 77.23
+  },
   "year": 2001,
   "yearLabel": "May 2001",
   "art": "threads",

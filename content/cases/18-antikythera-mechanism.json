@@ -13,6 +13,10 @@
   "place": "Off the island of Antikythera",
   "state": "Attica",
   "country": "Greece",
+  "map": {
+    "lat": 35.89,
+    "lng": 23.31
+  },
   "year": -150,
   "yearLabel": "About 200 to 60 BCE",
   "art": "waves",

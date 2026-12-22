@@ -13,6 +13,10 @@
   "place": "Near Şanlıurfa",
   "state": "Şanlıurfa Province",
   "country": "Turkey",
+  "map": {
+    "lat": 37.223,
+    "lng": 38.922
+  },
   "year": -9500,
   "yearLabel": "About 9600 to 8000 BCE",
   "art": "ruins",

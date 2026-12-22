@@ -14,6 +14,10 @@
   "place": "Near Roswell, New Mexico",
   "state": "New Mexico",
   "country": "United States",
+  "map": {
+    "lat": 33.39,
+    "lng": -104.52
+  },
   "year": 1947,
   "yearLabel": "July 1947",
   "art": "rings",

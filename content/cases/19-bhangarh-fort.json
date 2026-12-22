@@ -13,6 +13,10 @@
   "place": "Alwar district",
   "state": "Rajasthan",
   "country": "India",
+  "map": {
+    "lat": 27.096,
+    "lng": 76.29
+  },
   "year": 1783,
   "yearLabel": "Built 1573, empty since 1783",
   "art": "ruins",
