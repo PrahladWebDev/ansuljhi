@@ -1,12 +1,10 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { CATEGORIES } from "@/lib/labels";
+import TAGS from "@/lib/rack-tags.json";
 
-const CLOTHS = ["#8E3B3B", "#6B7F5B", "#A88A4B", "#5C7488", "#8A6F8F", "#9C9A84"];
-const COLS = 6, PER = 5;
-
-/* Bundles of files tied in cloth on a steel rack, seen by torchlight. */
+/* A rendered steel rack of cloth bundles, seen by torchlight. Titles sit on the blank paper tags in the picture.
+   Each tag is [centre x %, centre y %, width %, height %, angle], written by the 3D scene that made the picture. */
 export default function RecordRoom({ cases }) {
   const room = useRef(null), router = useRouter();
   const [open, setOpen] = useState(null);
@@ -21,7 +19,7 @@ export default function RecordRoom({ cases }) {
     };
     const tick = (t) => {
       if (seen) {
-        if (t - last > 2500) { tx = 0.62 + Math.sin(t / 2600) * 0.27; ty = 0.5 + Math.sin(t / 1700) * 0.26; }
+        if (t - last > 2500) { tx = 0.7 + Math.sin(t / 2600) * 0.2; ty = 0.46 + Math.sin(t / 1700) * 0.22; }
         x += (tx - x) * 0.07; y += (ty - y) * 0.07;
         el.style.setProperty("--x", (x * 100).toFixed(2) + "%");
         el.style.setProperty("--y", (y * 100).toFixed(2) + "%");
@@ -35,36 +33,27 @@ export default function RecordRoom({ cases }) {
     return () => { cancelAnimationFrame(raf); io.disconnect(); el.removeEventListener("pointermove", move); };
   }, []);
 
-  const pull = (e, slug) => {
+  const pull = (e, slug, tag) => {
     if (e.metaKey || e.ctrlKey || e.shiftKey || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     e.preventDefault();
     if (open) return;
-    setOpen(slug);
+    setOpen({ slug, tag });
     setTimeout(() => router.push(`/file/${slug}`), 620);
   };
 
-  // Spread the real cases over the rack, right-hand columns first so they clear the headline.
-  const slots = {};
-  const order = [[4, 1], [3, 3], [5, 2], [4, 4], [3, 0], [5, 4], [3, 2], [5, 0], [4, 3], [3, 4], [5, 3], [4, 0]];
-  cases.slice(0, order.length).forEach((c, i) => { slots[order[i].join()] = c; });
-
+  const shown = cases.slice(0, TAGS.length);
   return (
-    <section className="room" ref={room} aria-label="The record room">
-      <div className="rack">
-        {Array.from({ length: COLS }, (_, c) => (
-          <div className="bay" key={c}>
-            {Array.from({ length: PER }, (_, r) => {
-              const k = slots[[c, r].join()];
-              const n = (c * 7 + r * 13) % 11;
-              const style = { "--cloth": k ? CATEGORIES[k.category].cloth : CLOTHS[(c * 2 + r * 5) % 6], "--lean": `${(n - 5) * 0.22}deg`, "--in": `${(n % 5) * 2}%` };
-              return k ? (
-                <a key={r} href={`/file/${k.slug}`} className={`bundle real${open === k.slug ? " untied" : ""}`} style={style} onClick={(e) => pull(e, k.slug)}>
-                  <i className="tape" /><i className="knot" /><span className="tag">{k.title}</span>
-                </a>
-              ) : <div key={r} className="bundle" style={style}><i className="tape" /><i className="knot" /></div>;
-            })}
-          </div>
-        ))}
+    <section className={`room${open ? " pulled" : ""}`} ref={room} aria-label="The record room">
+      <link rel="prefetch" as="video" href="/scene/open-1.mp4" />
+      <div className="stage" style={open && { transformOrigin: `${open.tag[0]}% ${open.tag[1]}%` }}>
+        <img src="/scene/rack-1.webp" srcSet="/scene/rack-1-small.webp 1400w, /scene/rack-1.webp 2400w" sizes="max(100vw, 145vh)" width="2400" height="1500" alt="" fetchPriority="high" />
+        {shown.map((c, i) => {
+          const [x, y, w, h, a] = TAGS[i];
+          return (
+            <a key={c.slug} href={`/file/${c.slug}`} className="tag" onClick={(e) => pull(e, c.slug, TAGS[i])}
+              style={{ left: `${x}%`, top: `${y}%`, width: `${w}%`, height: `${h}%`, rotate: `${a}deg` }}><span data-long={c.title.length > 27 || undefined}>{c.title}</span></a>
+          );
+        })}
       </div>
       <div className="dark" />
       <div className="intro">
@@ -74,7 +63,7 @@ export default function RecordRoom({ cases }) {
         <p className="hint">Pull a tagged bundle off the rack, or <a href="#register">read the register</a>.</p>
       </div>
       <nav className="tags" aria-label="Files on the rack">
-        {cases.slice(0, 6).map((c) => <a key={c.slug} href={`/file/${c.slug}`} onClick={(e) => pull(e, c.slug)}>{c.title}</a>)}
+        {shown.slice(0, 6).map((c, i) => <a key={c.slug} href={`/file/${c.slug}`} onClick={(e) => pull(e, c.slug, TAGS[i])}>{c.title}</a>)}
       </nav>
     </section>
   );

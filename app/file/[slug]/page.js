@@ -2,7 +2,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Board from "@/components/Board";
 import Cover from "@/components/Cover";
-import Engraving from "@/components/Engraving";
 import FactsToggle from "@/components/FactsToggle";
 import Register from "@/components/Register";
 import Share from "@/components/Share";
@@ -55,11 +54,11 @@ export default async function File({ params }) {
   return (
     <VerdictProvider slug={c.slug} options={options}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld).replace(/</g, "\\u003c") }} />
-      <Cover slug={c.slug} number={c.number} title={c.title} titleHi={c.titleHi} place={c.place.includes(c.country) ? c.place : `${c.place}, ${c.country}`} yearLabel={c.yearLabel} cloth={cat.cloth} />
+      <Cover slug={c.slug} number={c.number} title={c.title} titleHi={c.titleHi} place={c.place.includes(c.country) ? c.place : `${c.place}, ${c.country}`} yearLabel={c.yearLabel} />
       <article className="case" style={{ "--cloth": cat.cloth }}>
         {!c.published && <p className="draft">Draft. Only you can see this. <Link href={`/admin/file/${c.slug}`}>Review and publish</Link></p>}
         <header className="case-head">
-          <Engraving art={c.art || cat.art} seed={c.slug} />
+          {photos[0] && <div className="print" aria-hidden="true"><img src={`/media/${photos[0].file}`} width={photos[0].width} height={photos[0].height} alt="" /></div>}
           <div className="case-title">
             <h1>{c.title}</h1>
             <p className="question">{c.question}</p>
