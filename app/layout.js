@@ -7,6 +7,7 @@ import "@fontsource/kalam/latin-400.css";
 import "@fontsource/kalam/latin-700.css";
 import "./globals.css";
 import Link from "next/link";
+import ThemeToggle from "@/components/ThemeToggle";
 
 const site = process.env.SITE_URL || "http://localhost:3060";
 export const metadata = {
@@ -18,14 +19,18 @@ export const metadata = {
 };
 export const viewport = { themeColor: "#17332B" };
 
+// Before anything is drawn: the reader's own choice, or else the setting of their device.
+const THEME = `(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t})()`;
+
 export default function Layout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
+      <head><script dangerouslySetInnerHTML={{ __html: THEME }} /></head>
       <body>
         <a className="skip" href="#main">Skip to content</a>
         <header className="top">
           <Link href="/" className="logo"><span lang="hi">अनसुलझी</span> Ansuljhi</Link>
-          <nav><Link href="/files">All files</Link><Link href="/map">Map</Link><Link href="/method">How we label claims</Link></nav>
+          <nav><Link href="/files">All files</Link><Link href="/map">Map</Link><Link href="/method">How we label claims</Link><ThemeToggle /></nav>
         </header>
         <main id="main">{children}</main>
         <footer className="foot">
