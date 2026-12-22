@@ -29,7 +29,7 @@ export default function Layout({ children }) {
         </header>
         <main id="main">{children}</main>
         <footer className="foot">
-          <p><b>Ansuljhi</b> Found a mistake or a better source? Tell us and we’ll correct the file.</p>
+          <p><b>Ansuljhi</b> Found a mistake or a better source? <Link href="/report">Tell us</Link> and we’ll correct the file.</p>
           <p><Link href="/files">All files</Link><Link href="/map">Map</Link><Link href="/method">How we label claims</Link></p>
         </footer>
       </body>

@@ -119,7 +119,7 @@ export default async function File({ params }) {
             <section><h2>Sources</h2>
               <ol className="sources">{c.sources.map((s) => <li key={s.id} id={`src-${s.id}`}><a href={s.url} rel="noopener nofollow" target="_blank">{s.title}</a><span>{s.publisher}{s.year && `, ${s.year}`}</span></li>)}</ol>
             </section>
-            <Share title={c.title} text={c.question} />
+            <p className="end"><Share title={c.title} text={c.question} /><Link href={`/report?file=${c.slug}`}>Report a mistake in this file</Link></p>
           </div>
           {related.length > 0 && <section className="wrap"><h2 className="title">Read next</h2><Register cases={related} /></section>}
         </div>
