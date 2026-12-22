@@ -1,0 +1,7 @@
+node_modules
+.next
+.env
+storage/images/*
+!storage/images/.gitkeep
+content/done/*
+!content/done/.gitkeep

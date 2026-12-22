@@ -1,0 +1,402 @@
+{
+  "slug": "roopkund",
+  "title": "The skeletons of Roopkund",
+  "titleHi": "रूपकुंड के कंकाल",
+  "category": "unsolved",
+  "status": "open",
+  "statusNote": "DNA settled who some of the dead were. It made why they were there harder to answer.",
+  "tags": [
+    "himalaya",
+    "dna",
+    "mass death"
+  ],
+  "place": "Chamoli district",
+  "state": "Uttarakhand",
+  "country": "India",
+  "year": 800,
+  "yearLabel": "About 800 and 1800 CE",
+  "art": "lake",
+  "question": "How did people from the Mediterranean end up dead beside a Himalayan lake?",
+  "summary": "A small glacial lake above 5,000 metres is ringed with human bones. For decades one hailstorm was blamed for all of them. In 2019 DNA showed the dead arrived about a thousand years apart.",
+  "sections": [
+    {
+      "heading": "What is at the lake",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Roopkund lies at about 5,029 metres in the Himalaya. The scattered remains of several hundred people have been found around it.",
+          "sources": [
+            "harney"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The bones became widely known in 1942, when forest ranger Hari Kishan Madhwal came across them.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The site is badly disturbed. Rockslides move the bones, and trekkers have carried some of them away.",
+          "sources": [
+            "harney",
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "During the war, British officials first worried that the dead were a hidden Japanese invasion force. The bones turned out to be far too old.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the DNA showed",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Researchers read genome-wide DNA from 38 skeletons and found three separate groups: 23 people with South Asian ancestry, 14 with ancestry typical of the eastern Mediterranean, and one with Southeast Asian ancestry.",
+          "sources": [
+            "harney"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Radiocarbon dates put the South Asian group at around 800 CE, probably from more than one event. Everyone else dates to around 1800 CE.",
+          "sources": [
+            "harney"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Among the 38, there were 23 men and 15 women. No two were close relatives, so these were not families travelling together.",
+          "sources": [
+            "harney"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Chemical traces of diet also separate the two main groups, which supports the idea that they grew up in different places.",
+          "sources": [
+            "harney"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The team looked for signs of bacterial disease and found none. They warned that a low level of infection could have been missed.",
+          "sources": [
+            "harney"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How they may have died",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "A local legend tells of a king and queen who went to worship Nanda Devi with dancers and servants. Their revelry angered the goddess and she struck the party down. One version names the king as Jasdhaval of Kanauj.",
+          "sources": [
+            "harney",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Three individuals have unhealed compression fractures, which means the injury came at or near death.",
+          "sources": [
+            "harney"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "A violent storm with very large hailstones could have caused those fractures. The researchers call it plausible and say other causes are too.",
+          "sources": [
+            "harney"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "The lake is on the route of the Nanda Devi Raj Jat, a pilgrimage held about every twelve years. A group caught on that walk would explain some of the older dead.",
+          "sources": [
+            "harney"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "The Mediterranean group may have been born under Ottoman rule and travelled to India. No record of such a journey has been found.",
+          "sources": [
+            "harney"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "About 800 CE",
+      "text": "People with South Asian ancestry die at the lake, probably in more than one event.",
+      "sources": [
+        "harney"
+      ]
+    },
+    {
+      "date": "About 1800 CE",
+      "text": "A second group dies here. Most have eastern Mediterranean ancestry.",
+      "sources": [
+        "harney"
+      ]
+    },
+    {
+      "date": "1942",
+      "text": "Forest ranger Hari Kishan Madhwal reports the skeletons.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2003",
+      "text": "A National Geographic team collects skeletons for study.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2004",
+      "text": "Newspapers report that giant hail killed more than 200 people here.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "DNA and new dating show there was no single disaster.",
+      "sources": [
+        "harney"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "hail",
+      "name": "A killing hailstorm",
+      "summary": "The dead were caught in the open by very large hailstones.",
+      "for": [
+        "Three individuals have unhealed fractures.",
+        "It matches the local legend."
+      ],
+      "against": [
+        "Only three individuals show this injury.",
+        "One storm cannot explain deaths a thousand years apart."
+      ]
+    },
+    {
+      "id": "pilgrims",
+      "name": "Pilgrims caught by weather",
+      "summary": "Groups on a sacred route died of cold and exposure, at different times.",
+      "for": [
+        "The lake is on the Raj Jat route.",
+        "It allows for several separate events."
+      ],
+      "against": [
+        "It does not explain why a Mediterranean group was on a Hindu pilgrimage."
+      ]
+    },
+    {
+      "id": "travellers",
+      "name": "A lost foreign party",
+      "summary": "The later group were travellers whose expedition was never recorded.",
+      "for": [
+        "Fourteen people share eastern Mediterranean ancestry and a similar date.",
+        "Their diet differed from the older group."
+      ],
+      "against": [
+        "No letter, map or official note of them has been found."
+      ]
+    },
+    {
+      "id": "disease",
+      "name": "An epidemic",
+      "summary": "Illness spread through a group far from help.",
+      "for": [
+        "It would leave most skeletons without injuries."
+      ],
+      "against": [
+        "Tests found no sign of bacterial disease, though they could have missed it."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "lake",
+        "kind": "place",
+        "label": "Roopkund lake",
+        "note": "A small lake at about 5,029 metres, with the remains of several hundred people around it.",
+        "sources": [
+          "harney"
+        ],
+        "image": "File:Roopkund Lake.jpg"
+      },
+      {
+        "id": "ranger",
+        "kind": "person",
+        "label": "Hari Kishan Madhwal",
+        "note": "The forest ranger who came across the skeletons in 1942.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "old",
+        "kind": "event",
+        "label": "Deaths around 800 CE",
+        "note": "23 of the 38 people tested. They had South Asian ancestry and probably died in more than one event.",
+        "sources": [
+          "harney"
+        ]
+      },
+      {
+        "id": "late",
+        "kind": "event",
+        "label": "Deaths around 1800 CE",
+        "note": "14 people with eastern Mediterranean ancestry and one with Southeast Asian ancestry.",
+        "sources": [
+          "harney"
+        ]
+      },
+      {
+        "id": "dna",
+        "kind": "document",
+        "label": "The 2019 DNA study",
+        "note": "Genome-wide DNA, dating and diet tests on 38 skeletons.",
+        "sources": [
+          "harney"
+        ]
+      },
+      {
+        "id": "yatra",
+        "kind": "event",
+        "label": "Nanda Devi Raj Jat",
+        "note": "A pilgrimage held about every twelve years. Its route passes the lake.",
+        "sources": [
+          "harney"
+        ]
+      },
+      {
+        "id": "hail",
+        "kind": "theory",
+        "label": "A killing hailstorm",
+        "note": "Three individuals have unhealed fractures that large hailstones could explain.",
+        "sources": [
+          "harney"
+        ]
+      },
+      {
+        "id": "party",
+        "kind": "theory",
+        "label": "A lost foreign party",
+        "note": "No record of these travellers has been found in any archive.",
+        "sources": [
+          "harney"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "ranger",
+        "to": "lake",
+        "label": "found skeletons at",
+        "type": "fact"
+      },
+      {
+        "from": "dna",
+        "to": "old",
+        "label": "dated",
+        "type": "fact"
+      },
+      {
+        "from": "dna",
+        "to": "late",
+        "label": "dated",
+        "type": "fact"
+      },
+      {
+        "from": "old",
+        "to": "lake",
+        "label": "happened at",
+        "type": "fact"
+      },
+      {
+        "from": "late",
+        "to": "lake",
+        "label": "happened at",
+        "type": "fact"
+      },
+      {
+        "from": "yatra",
+        "to": "lake",
+        "label": "passes",
+        "type": "fact"
+      },
+      {
+        "from": "yatra",
+        "to": "old",
+        "label": "may explain",
+        "type": "theory"
+      },
+      {
+        "from": "hail",
+        "to": "old",
+        "label": "may explain some of",
+        "type": "theory"
+      },
+      {
+        "from": "party",
+        "to": "late",
+        "label": "may explain",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Who were the fourteen people with Mediterranean ancestry, and what were they doing at 5,000 metres?",
+    "Is there a travel record in an Ottoman, Greek or British archive that mentions them?",
+    "How many separate events left bones here?"
+  ],
+  "sources": [
+    {
+      "id": "harney",
+      "title": "Ancient DNA from the skeletons of Roopkund Lake reveals Mediterranean migrants in India",
+      "publisher": "Nature Communications",
+      "year": "2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6702210/"
+    },
+    {
+      "id": "wiki",
+      "title": "Roopkund",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Roopkund"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Roopkund Lake.jpg",
+      "caption": "Roopkund in August 2014",
+      "alt": "A small, dark mountain lake surrounded by rock and patches of snow"
+    },
+    {
+      "commons": "File:Roopkund - The Mystery Lake.jpg",
+      "caption": "Snow above the valley on the Roopkund route",
+      "alt": "A slope of snow and rock with Himalayan ridges and valleys beyond"
+    }
+  ],
+  "related": [
+    "nanda-devi-device",
+    "kuldhara"
+  ]
+}

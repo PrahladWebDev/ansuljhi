@@ -1,0 +1,374 @@
+{
+  "slug": "dwarka",
+  "title": "The stones under the sea at Dwarka",
+  "titleHi": "समुद्र में डूबी द्वारका",
+  "category": "ancient",
+  "status": "disputed",
+  "statusNote": "The stones are real. Their age and their purpose are the argument.",
+  "tags": [
+    "underwater",
+    "mahabharata",
+    "archaeology"
+  ],
+  "place": "Dwarka",
+  "state": "Gujarat",
+  "country": "India",
+  "year": -1500,
+  "yearLabel": "Date disputed",
+  "art": "waves",
+  "question": "Is it Krishna's drowned city, or an old harbour?",
+  "summary": "Divers off Dwarka have mapped walls, blocks and dozens of stone anchors in shallow water. Some see the lost city of the Mahabharata. Later surveys by the same institute suggested a jetty.",
+  "sections": [
+    {
+      "heading": "What divers found",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Archaeologists began work around Dwarka in 1963. Underwater exploration started in 1983.",
+          "sources": [
+            "nio1"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Surveys recorded many stone structures at depths of 3 to 7 metres. They were first described as the walls, bastions and pillars of a settlement.",
+          "sources": [
+            "nio1"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A later survey described the structures as semicircular, rectangular and square, scattered at random over the area.",
+          "sources": [
+            "nio2"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Stone anchors have been found in large numbers, some of them trapped between rocks in a submerged channel.",
+          "sources": [
+            "nio2",
+            "nio3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How old is it?",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Archaeologists have dated the grapnel type of anchor to trade between the 8th and 16th centuries CE.",
+          "sources": [
+            "nio3"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Triangular anchors are hard to date. The same shape was used from about 2500 BCE until modern times.",
+          "sources": [
+            "nio3"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Earlier work dated the anchors to about 1400 BCE by comparing them with Mediterranean ones.",
+          "sources": [
+            "nio4"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Nearby Bet Dwarka does have clear evidence of a settlement from the Harappan period.",
+          "sources": [
+            "nio4"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What people believe",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "Tradition holds that Krishna's city stood here and that the sea swallowed it.",
+          "sources": []
+        },
+        {
+          "type": "theory",
+          "text": "Archaeologist S R Rao, who led the early dives, linked the ruins to the legendary city.",
+          "sources": [
+            "rao"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Surveys in 1997 to 1999 compared the site with others nearby. The authors suggested the structures may be part of an ancient jetty.",
+          "sources": [
+            "nio1"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Online posts often say the site has been proved to be more than 9,000 years old. The research records we cite here don't support it.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1963",
+      "text": "Excavation begins on land at Dwarka.",
+      "sources": [
+        "nio1"
+      ]
+    },
+    {
+      "date": "1983",
+      "text": "The first underwater exploration.",
+      "sources": [
+        "nio1"
+      ]
+    },
+    {
+      "date": "1990",
+      "text": "S R Rao publishes on the excavation of the legendary city.",
+      "sources": [
+        "rao"
+      ]
+    },
+    {
+      "date": "1997 to 1999",
+      "text": "New dives test the earlier claims.",
+      "sources": [
+        "nio1"
+      ]
+    },
+    {
+      "date": "1998 to 1999",
+      "text": "A large group of anchors is found at 10 to 14 metres.",
+      "sources": [
+        "nio3"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "city",
+      "name": "Krishna's drowned city",
+      "summary": "The structures are what is left of the Dwarka in the Mahabharata.",
+      "for": [
+        "The place and the name match.",
+        "Early dives reported walls and bastions."
+      ],
+      "against": [
+        "No find in our sources ties the stones to that story.",
+        "Later surveys questioned both the date and the purpose."
+      ]
+    },
+    {
+      "id": "harbour",
+      "name": "A busy old harbour",
+      "summary": "The stones were jetties and the anchors were left by ships over many centuries.",
+      "for": [
+        "Anchors of several types and periods lie together.",
+        "The researchers who re-surveyed the site proposed it."
+      ],
+      "against": [
+        "The authors marked their own jetty idea as uncertain."
+      ]
+    },
+    {
+      "id": "natural",
+      "name": "Part nature, part people",
+      "summary": "Some of the shapes are natural rock mixed with cut stone from later periods.",
+      "for": [
+        "The seabed there has natural rock ledges.",
+        "The blocks are scattered at random."
+      ],
+      "against": [
+        "Divers do describe worked stones and shaped structures."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "site",
+        "kind": "place",
+        "label": "The seabed off Dwarka",
+        "note": "Stone structures lie in 3 to 7 metres of water.",
+        "sources": [
+          "nio1"
+        ],
+        "image": "File:Samudra Narayan Temple in Dwarka, Gomti Sangam Ghat.jpg"
+      },
+      {
+        "id": "blocks",
+        "kind": "object",
+        "label": "The stone structures",
+        "note": "Semicircular, rectangular and square, scattered over the area.",
+        "sources": [
+          "nio2"
+        ]
+      },
+      {
+        "id": "anchors",
+        "kind": "object",
+        "label": "Stone anchors",
+        "note": "One type dates to between the 8th and 16th centuries CE. Another can't be dated by its shape.",
+        "sources": [
+          "nio3"
+        ]
+      },
+      {
+        "id": "rao",
+        "kind": "person",
+        "label": "S R Rao",
+        "note": "The archaeologist who linked the ruins to the legendary city.",
+        "sources": [
+          "rao"
+        ]
+      },
+      {
+        "id": "survey",
+        "kind": "document",
+        "label": "Surveys of 1997 to 1999",
+        "note": "Went back to test the earlier claims about age and purpose.",
+        "sources": [
+          "nio1"
+        ]
+      },
+      {
+        "id": "bet",
+        "kind": "place",
+        "label": "Bet Dwarka",
+        "note": "A nearby island with clear evidence of a Harappan period settlement.",
+        "sources": [
+          "nio4"
+        ]
+      },
+      {
+        "id": "city",
+        "kind": "theory",
+        "label": "Krishna's drowned city",
+        "note": "The city in the Mahabharata, said to have been swallowed by the sea.",
+        "sources": [
+          "rao"
+        ]
+      },
+      {
+        "id": "jetty",
+        "kind": "theory",
+        "label": "An old harbour",
+        "note": "The later survey team suggested an ancient jetty, with a question mark.",
+        "sources": [
+          "nio1"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "blocks",
+        "to": "site",
+        "label": "lie on",
+        "type": "fact"
+      },
+      {
+        "from": "anchors",
+        "to": "site",
+        "label": "were found on",
+        "type": "fact"
+      },
+      {
+        "from": "rao",
+        "to": "blocks",
+        "label": "studied",
+        "type": "fact"
+      },
+      {
+        "from": "rao",
+        "to": "city",
+        "label": "believed in",
+        "type": "theory"
+      },
+      {
+        "from": "survey",
+        "to": "blocks",
+        "label": "re-examined",
+        "type": "fact"
+      },
+      {
+        "from": "survey",
+        "to": "jetty",
+        "label": "suggested",
+        "type": "theory"
+      },
+      {
+        "from": "anchors",
+        "to": "jetty",
+        "label": "fit the idea of",
+        "type": "theory"
+      },
+      {
+        "from": "bet",
+        "to": "site",
+        "label": "is close to",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "Can any of the structures be dated directly, without comparing shapes?",
+    "Which blocks were cut by people and which are natural?",
+    "How far did the coastline move, and when?"
+  ],
+  "sources": [
+    {
+      "id": "nio1",
+      "title": "Some new thoughts on the discovery of ancient Dwarka",
+      "publisher": "National Institute of Oceanography",
+      "year": "",
+      "url": "https://krishi.icar.gov.in/ohs-2.3.1/index.php/record/view/207991"
+    },
+    {
+      "id": "nio2",
+      "title": "Ancient Dwarka: study based on recent underwater archaeological investigations",
+      "publisher": "National Institute of Oceanography",
+      "year": "",
+      "url": "https://krishi.icar.gov.in/ohs-2.3.1/index.php/record/view/207494"
+    },
+    {
+      "id": "nio3",
+      "title": "A group of 20 stone anchors from the waters of Dwarka",
+      "publisher": "National Institute of Oceanography",
+      "year": "2001",
+      "url": "https://krishi.icar.gov.in/ohs-2.3.1/index.php/record/view/208567"
+    },
+    {
+      "id": "nio4",
+      "title": "Stone anchors off Dwarka, Bet Dwarka and Armada",
+      "publisher": "National Institute of Oceanography",
+      "year": "",
+      "url": "https://krishi.icar.gov.in/ohs-2.3.1/index.php/record/view/208777"
+    },
+    {
+      "id": "rao",
+      "title": "Excavation of the legendary city of Dvaraka in the Arabian Sea",
+      "publisher": "S R Rao, Marine Archaeology",
+      "year": "1990",
+      "url": "https://www.scribd.com/document/424512226/archeology"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Samudra Narayan Temple in Dwarka, Gomti Sangam Ghat.jpg",
+      "caption": "Where the Gomti meets the Arabian Sea at Dwarka",
+      "alt": "A temple standing at the edge of the sea"
+    }
+  ],
+  "related": [
+    "kuldhara"
+  ]
+}

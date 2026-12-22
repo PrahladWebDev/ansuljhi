@@ -1,0 +1,374 @@
+{
+  "slug": "bermuda-triangle",
+  "title": "The Bermuda Triangle",
+  "titleHi": "बरमूडा ट्रायंगल",
+  "category": "unsolved",
+  "status": "explained",
+  "statusNote": "Individual losses are real. The pattern doesn't hold up when it is counted.",
+  "tags": [
+    "sea",
+    "aircraft",
+    "media"
+  ],
+  "place": "Between Florida, Bermuda and Puerto Rico",
+  "state": "Atlantic Ocean",
+  "country": "International waters",
+  "year": 1945,
+  "yearLabel": "Since 1945",
+  "art": "waves",
+  "question": "Do more ships and planes really vanish here than anywhere else?",
+  "summary": "Ships and aircraft have been lost between Florida, Bermuda and Puerto Rico, and some were never found. The mystery is whether there is a pattern at all. A librarian who checked the original reports said no.",
+  "sections": [
+    {
+      "heading": "The famous losses",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The Navy ship USS Cyclops left Barbados in March 1918 with 306 people and a cargo of manganese ore. No wreck has been found.",
+          "sources": [
+            "wiki",
+            "ebsco"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "On 5 December 1945 five Navy bombers known as Flight 19 disappeared on a training flight with 14 men. A rescue plane with 13 men was lost the same day.",
+          "sources": [
+            "list"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The Navy first blamed the flight leader. After his family protested, the finding was changed to causes or reasons unknown.",
+          "sources": [
+            "natgeo"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How the legend grew",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "A newspaper article in 1950 first suggested that the losses were unusual. A 1952 magazine story drew the triangle.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Vincent Gaddis gave it its famous name in Argosy magazine in 1964.",
+          "sources": [
+            "natgeo",
+            "argosy"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Aliens, Atlantis and time warps were added later. No evidence has been offered for them.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Checking the numbers",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Librarian Larry Kusche went back to the original reports. In 1975 he wrote that many cases were exaggerated or could not be verified, and that some happened far outside the triangle.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He also found cases described as calm-weather mysteries that had taken place in storms.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The insurance market Lloyd's of London found no unusual number of sinkings there and charges no extra to cross it.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "A busy sea, sudden storms and human error explain most of the losses. The Gulf Stream is fast enough to carry wreckage far from the place of an accident.",
+          "sources": [
+            "wiki",
+            "natgeo"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Gas bursting from the seabed has been suggested. The United States Geological Survey says no large release is believed to have happened there in 15,000 years.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "March 1918",
+      "text": "USS Cyclops disappears.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "5 December 1945",
+      "text": "Flight 19 and a rescue plane are lost.",
+      "sources": [
+        "list"
+      ]
+    },
+    {
+      "date": "1950",
+      "text": "A newspaper suggests the losses are unusual.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1964",
+      "text": "The name Bermuda Triangle appears in print.",
+      "sources": [
+        "natgeo"
+      ]
+    },
+    {
+      "date": "1975",
+      "text": "Larry Kusche publishes his check of the cases.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "ordinary",
+      "name": "Ordinary accidents, well told",
+      "summary": "Losses happen in every busy sea. Writers grouped these ones into a legend.",
+      "for": [
+        "Insurers see no extra risk.",
+        "Many cases change when the original reports are read."
+      ],
+      "against": [
+        "It doesn't tell us where Flight 19 or the Cyclops ended up."
+      ]
+    },
+    {
+      "id": "nature",
+      "name": "Unusual sea and weather",
+      "summary": "Something about this patch of ocean makes accidents more likely or hides them better.",
+      "for": [
+        "The Gulf Stream is strong and carries wreckage away.",
+        "Storms form quickly there."
+      ],
+      "against": [
+        "The number of losses isn't higher than elsewhere."
+      ]
+    },
+    {
+      "id": "strange",
+      "name": "Something unexplained",
+      "summary": "A force not yet understood is at work.",
+      "for": [
+        "A few major losses have never been solved."
+      ],
+      "against": [
+        "No unusual magnetic field has been found.",
+        "The pattern it is meant to explain isn't in the records."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "sea",
+        "kind": "place",
+        "label": "The triangle",
+        "note": "The sea between Florida, Bermuda and Puerto Rico.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "f19",
+        "kind": "event",
+        "label": "Flight 19",
+        "note": "Five Navy bombers and 14 men lost on 5 December 1945.",
+        "sources": [
+          "list"
+        ],
+        "image": "File:TBF (Avengers) flying in formation (cropped).jpg"
+      },
+      {
+        "id": "cyc",
+        "kind": "object",
+        "label": "USS Cyclops",
+        "note": "Left Barbados in March 1918 with 306 people. No wreck has been found.",
+        "sources": [
+          "wiki",
+          "ebsco"
+        ]
+      },
+      {
+        "id": "gaddis",
+        "kind": "person",
+        "label": "Vincent Gaddis",
+        "note": "Named the Bermuda Triangle in Argosy magazine in 1964.",
+        "sources": [
+          "natgeo",
+          "argosy"
+        ]
+      },
+      {
+        "id": "kusche",
+        "kind": "person",
+        "label": "Larry Kusche",
+        "note": "The librarian who checked the original reports in 1975.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "lloyds",
+        "kind": "document",
+        "label": "Lloyd's of London",
+        "note": "The insurance market found no unusual number of sinkings.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "story",
+        "kind": "theory",
+        "label": "A legend built by writers",
+        "note": "Ordinary accidents were collected and retold as one mystery.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "odd",
+        "kind": "theory",
+        "label": "Something unexplained",
+        "note": "No unusual magnetic field has been found.",
+        "sources": [
+          "wiki"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "f19",
+        "to": "sea",
+        "label": "was lost over",
+        "type": "fact"
+      },
+      {
+        "from": "cyc",
+        "to": "sea",
+        "label": "is counted among the losses of",
+        "type": "fact"
+      },
+      {
+        "from": "gaddis",
+        "to": "sea",
+        "label": "named",
+        "type": "fact"
+      },
+      {
+        "from": "gaddis",
+        "to": "f19",
+        "label": "wrote about",
+        "type": "fact"
+      },
+      {
+        "from": "kusche",
+        "to": "story",
+        "label": "argued for",
+        "type": "theory"
+      },
+      {
+        "from": "lloyds",
+        "to": "sea",
+        "label": "found no extra risk in",
+        "type": "fact"
+      },
+      {
+        "from": "gaddis",
+        "to": "story",
+        "label": "helped create",
+        "type": "theory"
+      },
+      {
+        "from": "odd",
+        "to": "sea",
+        "label": "is claimed to haunt",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Where is the wreck of USS Cyclops?",
+    "Where did the five aircraft of Flight 19 come down?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Bermuda Triangle",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Bermuda_Triangle"
+    },
+    {
+      "id": "list",
+      "title": "List of Bermuda Triangle incidents",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/List_of_Bermuda_Triangle_incidents"
+    },
+    {
+      "id": "natgeo",
+      "title": "The mystery behind the Bermuda Triangle",
+      "publisher": "National Geographic",
+      "year": "",
+      "url": "https://www.nationalgeographic.com/history/article/bermuda-triangle-mystery-disappearance"
+    },
+    {
+      "id": "argosy",
+      "title": "The Deadly Bermuda Triangle",
+      "publisher": "Vincent Gaddis, Argosy",
+      "year": "1964",
+      "url": "https://www.physics.smu.edu/pseudo/BermudaTriangle/vincentgaddis.txt"
+    },
+    {
+      "id": "ebsco",
+      "title": "Bermuda Triangle",
+      "publisher": "EBSCO Research Starters",
+      "year": "",
+      "url": "https://www.ebsco.com/research-starters/social-sciences-and-humanities/bermuda-triangle"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:TBF (Avengers) flying in formation (cropped).jpg",
+      "caption": "An Avenger bomber, the type flown by Flight 19",
+      "alt": "A single-engine Navy bomber flying above clouds"
+    }
+  ],
+  "related": [
+    "dwarka",
+    "roswell"
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "slug": "nanda-devi-device",
+  "title": "The nuclear device lost on Nanda Devi",
+  "titleHi": "नंदा देवी पर खोया परमाणु यंत्र",
+  "category": "unsolved",
+  "status": "open",
+  "statusNote": "Both governments' roles are on record. The device has never been found.",
+  "tags": [
+    "himalaya",
+    "declassified",
+    "cold war"
+  ],
+  "place": "Nanda Devi, Chamoli district",
+  "state": "Uttarakhand",
+  "country": "India",
+  "year": 1965,
+  "yearLabel": "1965",
+  "art": "peak",
+  "question": "Where is the plutonium generator that climbers left on the mountain?",
+  "summary": "In 1965 a secret Indian and American team carried a plutonium generator up Nanda Devi to listen to China. A storm forced them down and they left it secured on the slope. By spring it was gone.",
+  "sections": [
+    {
+      "heading": "The mission",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "China tested its first nuclear weapon in October 1964. The CIA and India's Intelligence Bureau then planned a listening station high in the Himalaya.",
+          "sources": [
+            "wotr"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Captain Manmohan Singh Kohli led the climbers in the autumn of 1965. They carried a SNAP-19C, a generator that makes power from the heat of plutonium.",
+          "sources": [
+            "wotr"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The plan was to install the station at about 25,000 feet. A blizzard stopped the climb, and the power pack was secured at a camp at about 23,000 feet.",
+          "sources": [
+            "desai"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "When a team returned the next spring, a large avalanche had hit the area and the device could not be found. Searches went on until 1968.",
+          "sources": [
+            "desai"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the government admitted",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "On 17 April 1978 Prime Minister Morarji Desai confirmed the operation in the Lok Sabha. He described it as a joint project of the two governments.",
+          "sources": [
+            "desai"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He said the device held 2 to 3 pounds of plutonium alloy inside sealed metal capsules, and that the generator weighed 38 pounds.",
+          "sources": [
+            "desai"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He told Parliament that ground and air searches with sensitive instruments found nothing, and that water samples tested until about 1970 showed no contamination.",
+          "sources": [
+            "desai"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A second device was placed on a neighbouring peak, Nanda Kot, in 1967. It worked for some months and was recovered in 1968.",
+          "sources": [
+            "desai",
+            "wotr"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where it could be",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "Officials concluded that the avalanche buried the device or pushed it into a crevasse.",
+          "sources": [
+            "desai",
+            "wotr"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "If it is inside a glacier, slow ice movement may be carrying it downhill.",
+          "sources": [
+            "bs"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Local leaders have said they fear the plutonium could reach a glacier and poison people downstream.",
+          "sources": [
+            "bs"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Some people blamed the device for deadly floods in the region. We found no evidence for this in the sources we read.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "October 1964",
+      "text": "China carries out its first nuclear test.",
+      "sources": [
+        "wotr"
+      ]
+    },
+    {
+      "date": "Autumn 1965",
+      "text": "The team leaves the generator at about 23,000 feet and retreats.",
+      "sources": [
+        "desai"
+      ]
+    },
+    {
+      "date": "Spring 1966",
+      "text": "A search team finds avalanche damage and no device.",
+      "sources": [
+        "desai",
+        "wotr"
+      ]
+    },
+    {
+      "date": "1967",
+      "text": "A second device is installed on Nanda Kot.",
+      "sources": [
+        "desai"
+      ]
+    },
+    {
+      "date": "1968",
+      "text": "The Nanda Kot device is recovered. The search on Nanda Devi ends.",
+      "sources": [
+        "desai"
+      ]
+    },
+    {
+      "date": "April 1978",
+      "text": "An American magazine publishes the story. Morarji Desai answers in Parliament the same month.",
+      "sources": [
+        "wotr",
+        "desai"
+      ]
+    },
+    {
+      "date": "December 2025",
+      "text": "The New York Times returns to the story.",
+      "sources": [
+        "wotr"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "buried",
+      "name": "Buried by the avalanche",
+      "summary": "It is still near the old camp, under rock and ice.",
+      "for": [
+        "An avalanche did hit the spot that winter.",
+        "No radiation was detected, which suggests the capsules are intact."
+      ],
+      "against": [
+        "Three years of searching near the camp found nothing."
+      ]
+    },
+    {
+      "id": "glacier",
+      "name": "Moving inside a glacier",
+      "summary": "The ice has carried it away from where it was left.",
+      "for": [
+        "Glaciers in the area move and break up.",
+        "It explains why searches at the camp failed."
+      ],
+      "against": [
+        "Nobody has traced it or detected leaking material."
+      ]
+    },
+    {
+      "id": "taken",
+      "name": "Quietly recovered",
+      "summary": "Somebody got it back and never said so.",
+      "for": [
+        "Parts of the operation are still not public."
+      ],
+      "against": [
+        "The recovery trips continued for years, which makes little sense if it had been found.",
+        "No document or witness in our sources supports it."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "device",
+        "kind": "object",
+        "label": "The SNAP-19C generator",
+        "note": "Makes power from the heat of plutonium. It held 2 to 3 pounds of plutonium alloy in sealed capsules.",
+        "sources": [
+          "desai",
+          "wotr"
+        ]
+      },
+      {
+        "id": "peak",
+        "kind": "place",
+        "label": "Nanda Devi",
+        "note": "The generator was left at a camp at about 23,000 feet in autumn 1965.",
+        "sources": [
+          "desai"
+        ],
+        "image": "File:Nanda Devi.jpg"
+      },
+      {
+        "id": "kohli",
+        "kind": "person",
+        "label": "Captain M S Kohli",
+        "note": "Led the climbing team in 1965.",
+        "sources": [
+          "wotr"
+        ]
+      },
+      {
+        "id": "cia",
+        "kind": "person",
+        "label": "CIA and Intelligence Bureau",
+        "note": "The American and Indian agencies that planned the listening station together.",
+        "sources": [
+          "wotr"
+        ]
+      },
+      {
+        "id": "test",
+        "kind": "event",
+        "label": "China's first nuclear test",
+        "note": "October 1964. The reason for the listening station.",
+        "sources": [
+          "wotr"
+        ]
+      },
+      {
+        "id": "kot",
+        "kind": "place",
+        "label": "Nanda Kot",
+        "note": "A second device worked here for some months from 1967 and was recovered in 1968.",
+        "sources": [
+          "desai",
+          "wotr"
+        ]
+      },
+      {
+        "id": "speech",
+        "kind": "document",
+        "label": "Statement in the Lok Sabha",
+        "note": "On 17 April 1978 Prime Minister Morarji Desai confirmed the operation.",
+        "sources": [
+          "desai"
+        ]
+      },
+      {
+        "id": "slide",
+        "kind": "theory",
+        "label": "Buried by the avalanche",
+        "note": "The official conclusion: under the slide or in a crevasse nearby.",
+        "sources": [
+          "desai",
+          "wotr"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "test",
+        "to": "cia",
+        "label": "prompted action by the",
+        "type": "fact"
+      },
+      {
+        "from": "cia",
+        "to": "device",
+        "label": "supplied and sent",
+        "type": "fact"
+      },
+      {
+        "from": "kohli",
+        "to": "peak",
+        "label": "led the climb on",
+        "type": "fact"
+      },
+      {
+        "from": "device",
+        "to": "peak",
+        "label": "was left on",
+        "type": "fact"
+      },
+      {
+        "from": "cia",
+        "to": "kot",
+        "label": "placed a second device on",
+        "type": "fact"
+      },
+      {
+        "from": "speech",
+        "to": "device",
+        "label": "confirmed the loss of",
+        "type": "fact"
+      },
+      {
+        "from": "slide",
+        "to": "device",
+        "label": "may be hiding",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Where exactly is the device today?",
+    "How long will the capsules stay sealed under moving ice?",
+    "What did the committee of scientists promised in 1978 finally recommend?"
+  ],
+  "sources": [
+    {
+      "id": "desai",
+      "title": "Statement on the nuclear device on Nanda Devi, Lok Sabha debate, 17 April 1978",
+      "publisher": "Parliament of India",
+      "year": "1978",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/808943/1/pms_md_06_04_17-04-1978.pdf"
+    },
+    {
+      "id": "wotr",
+      "title": "History of the Nanda Devi operation",
+      "publisher": "War on the Rocks",
+      "year": "",
+      "url": "https://warontherocks.com/?p=42836"
+    },
+    {
+      "id": "bs",
+      "title": "How the CIA left a nuclear device buried in Himalayas for decades",
+      "publisher": "Business Standard",
+      "year": "2025",
+      "url": "https://www.business-standard.com/external-affairs-defence-security/news/how-the-cia-left-a-nuclear-device-buried-in-himalayas-for-decades-125121400076_1.html"
+    },
+    {
+      "id": "wiki",
+      "title": "India–United States espionage on Nanda Devi",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/India%E2%80%93United_States_espionage_on_Nanda_Devi"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Nanda Devi.jpg",
+      "caption": "Nanda Devi from the west",
+      "alt": "A tall snow-covered mountain with a sharp summit"
+    }
+  ],
+  "related": [
+    "roopkund"
+  ]
+}

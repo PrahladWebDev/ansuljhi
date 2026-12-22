@@ -1,0 +1,38 @@
+import "@fontsource/rozha-one/latin-400.css";
+import "@fontsource/rozha-one/devanagari-400.css";
+import "@fontsource/mukta/latin-400.css";
+import "@fontsource/mukta/latin-600.css";
+import "@fontsource/mukta/latin-ext-400.css";
+import "@fontsource/kalam/latin-400.css";
+import "@fontsource/kalam/latin-700.css";
+import "./globals.css";
+import Link from "next/link";
+
+const site = process.env.SITE_URL || "http://localhost:3060";
+export const metadata = {
+  metadataBase: new URL(site),
+  title: { default: "Ansuljhi: the world’s unsolved files", template: "%s | Ansuljhi" },
+  description: "Mysteries from India and around the world as open case files. Every statement is marked as fact, witness account, theory or speculation, with sources you can check.",
+  openGraph: { siteName: "Ansuljhi", type: "website", locale: "en" },
+  twitter: { card: "summary_large_image" },
+};
+export const viewport = { themeColor: "#17332B" };
+
+export default function Layout({ children }) {
+  return (
+    <html lang="en">
+      <body>
+        <a className="skip" href="#main">Skip to content</a>
+        <header className="top">
+          <Link href="/" className="logo"><span lang="hi">अनसुलझी</span> Ansuljhi</Link>
+          <nav><Link href="/files">All files</Link><Link href="/method">How we label claims</Link></nav>
+        </header>
+        <main id="main">{children}</main>
+        <footer className="foot">
+          <p><b>Ansuljhi</b> Found a mistake or a better source? Tell us and we’ll correct the file.</p>
+          <p><Link href="/files">All files</Link><Link href="/method">How we label claims</Link></p>
+        </footer>
+      </body>
+    </html>
+  );
+}

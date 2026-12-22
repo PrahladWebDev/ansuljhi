@@ -1,0 +1,356 @@
+{
+  "slug": "roswell",
+  "title": "The Roswell debris",
+  "titleHi": "रॉसवेल का मलबा",
+  "category": "sky",
+  "status": "explained",
+  "statusNote": "A secret balloon project fits the debris. Destroyed records keep the doubts alive.",
+  "tags": [
+    "ufo",
+    "declassified",
+    "air force",
+    "cold war"
+  ],
+  "place": "Near Roswell, New Mexico",
+  "state": "New Mexico",
+  "country": "United States",
+  "year": 1947,
+  "yearLabel": "July 1947",
+  "art": "rings",
+  "question": "Why did an air base announce a flying disc, then take it back a day later?",
+  "summary": "In July 1947 a United States air base told the press it had recovered a flying disc. Within a day the story was a weather balloon. Decades later the Air Force said that wasn't the whole truth either.",
+  "sections": [
+    {
+      "heading": "What happened in 1947",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "A rancher named Brazel found metallic and rubber debris and told the local sheriff. The air base sent Major Jesse Marcel and Captain Sheridan Cavitt to collect it.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "On 8 July 1947 the base's press office announced that it had recovered a flying disc.",
+          "sources": [
+            "gao"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The next day newspapers carried the correction. A general in Fort Worth said it was a crashed radar-tracking balloon.",
+          "sources": [
+            "gao"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "An FBI message sent on 8 July describes a six-sided disc hanging from a large balloon. It says the object looked like a high-altitude weather balloon with a radar reflector.",
+          "sources": [
+            "gao"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How it came back",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "In 1978 Marcel, by then retired, said the weather balloon had been a cover story. He believed the debris was not from Earth.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 1994 the Air Force said the debris most likely came from Project Mogul, a secret plan to detect Soviet nuclear tests with balloons.",
+          "sources": [
+            "af",
+            "gao"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Books and films added alien bodies and a second crash site. The records found by government auditors mention neither.",
+          "sources": [
+            "gao"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The missing papers",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The auditors of the United States Congress searched for records in 1995. They found two from 1947 that mention the event, and both describe a balloon.",
+          "sources": [
+            "gao"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They also learned that the base's outgoing messages from October 1946 to December 1949 had been destroyed. The form doesn't say who did it or on whose authority.",
+          "sources": [
+            "gao"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The chief archivist said many Air Force records from those years were destroyed without the authority being noted.",
+          "sources": [
+            "gao"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "If the balloon project was secret, the base staff may not have known what they had found. That would explain the confused announcement.",
+          "sources": [
+            "af"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "8 July 1947",
+      "text": "The base announces a flying disc.",
+      "sources": [
+        "gao"
+      ]
+    },
+    {
+      "date": "9 July 1947",
+      "text": "Newspapers report that it was a balloon.",
+      "sources": [
+        "gao"
+      ]
+    },
+    {
+      "date": "1978",
+      "text": "Jesse Marcel says the balloon was a cover story.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "July 1994",
+      "text": "The Air Force names Project Mogul.",
+      "sources": [
+        "gao",
+        "af"
+      ]
+    },
+    {
+      "date": "July 1995",
+      "text": "Congress's auditors report what records survive.",
+      "sources": [
+        "gao"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "mogul",
+      "name": "A secret balloon",
+      "summary": "The debris came from Project Mogul, and the weather balloon story hid it.",
+      "for": [
+        "The materials described match a balloon with radar reflectors.",
+        "The FBI message from that day describes a balloon."
+      ],
+      "against": [
+        "The Air Force only named the project 47 years later.",
+        "It is the Air Force's own explanation of its own secret."
+      ]
+    },
+    {
+      "id": "craft",
+      "name": "A craft from elsewhere",
+      "summary": "The military recovered something not made on Earth.",
+      "for": [
+        "The base did announce a flying disc.",
+        "Marcel, who handled the debris, came to believe it."
+      ],
+      "against": [
+        "Neither surviving 1947 record supports it.",
+        "Marcel said so publicly 31 years later."
+      ]
+    },
+    {
+      "id": "mistake",
+      "name": "A simple mix-up",
+      "summary": "Staff caught up in the flying saucer craze misjudged ordinary balloon debris.",
+      "for": [
+        "Hundreds of sightings were being reported that summer.",
+        "The correction came within a day."
+      ],
+      "against": [
+        "Later reports say the balloon wasn't ordinary."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "debris",
+        "kind": "object",
+        "label": "The debris",
+        "note": "Metallic and rubber pieces found by a rancher named Brazel.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "marcel",
+        "kind": "person",
+        "label": "Major Jesse Marcel",
+        "note": "Sent to collect the debris. In 1978 he said the balloon story was a cover.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "press",
+        "kind": "document",
+        "label": "Press release, 8 July 1947",
+        "note": "The air base announced it had recovered a flying disc.",
+        "sources": [
+          "gao"
+        ],
+        "image": "File:RoswellDailyRecordJuly8,1947.jpg"
+      },
+      {
+        "id": "fbi",
+        "kind": "document",
+        "label": "FBI message, 8 July 1947",
+        "note": "Describes a six-sided disc hanging from a large balloon.",
+        "sources": [
+          "gao"
+        ]
+      },
+      {
+        "id": "burnt",
+        "kind": "document",
+        "label": "The destroyed messages",
+        "note": "The base's outgoing messages from October 1946 to December 1949 no longer exist.",
+        "sources": [
+          "gao"
+        ]
+      },
+      {
+        "id": "audit",
+        "kind": "document",
+        "label": "Auditors' report, 1995",
+        "note": "Found two 1947 records of the event. Both describe a balloon.",
+        "sources": [
+          "gao"
+        ]
+      },
+      {
+        "id": "mogul",
+        "kind": "theory",
+        "label": "Project Mogul",
+        "note": "A secret plan to detect Soviet nuclear tests with balloons.",
+        "sources": [
+          "af",
+          "gao"
+        ]
+      },
+      {
+        "id": "craft",
+        "kind": "theory",
+        "label": "A craft from elsewhere",
+        "note": "What Marcel came to believe. Neither surviving record supports it.",
+        "sources": [
+          "wiki",
+          "gao"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "marcel",
+        "to": "debris",
+        "label": "collected",
+        "type": "fact"
+      },
+      {
+        "from": "press",
+        "to": "debris",
+        "label": "gave the first account of",
+        "type": "fact"
+      },
+      {
+        "from": "fbi",
+        "to": "debris",
+        "label": "points to a balloon as the source of",
+        "type": "fact"
+      },
+      {
+        "from": "audit",
+        "to": "fbi",
+        "label": "found",
+        "type": "fact"
+      },
+      {
+        "from": "audit",
+        "to": "burnt",
+        "label": "reported on",
+        "type": "fact"
+      },
+      {
+        "from": "mogul",
+        "to": "debris",
+        "label": "most likely explains",
+        "type": "theory"
+      },
+      {
+        "from": "marcel",
+        "to": "craft",
+        "label": "believed in",
+        "type": "witness"
+      }
+    ]
+  },
+  "unanswered": [
+    "Who ordered the base's messages to be destroyed, and when?",
+    "Who approved the first press release?"
+  ],
+  "sources": [
+    {
+      "id": "gao",
+      "title": "Results of a Search for Records Concerning the 1947 Crash Near Roswell",
+      "publisher": "United States General Accounting Office",
+      "year": "1995",
+      "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-NSIAD-95-187/html/GAOREPORTS-NSIAD-95-187.htm"
+    },
+    {
+      "id": "af",
+      "title": "The Roswell Report",
+      "publisher": "United States Air Force",
+      "year": "",
+      "url": "https://www.af.mil/the-roswell-report/"
+    },
+    {
+      "id": "wiki",
+      "title": "Roswell incident",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Roswell_incident"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:RoswellDailyRecordJuly8,1947.jpg",
+      "caption": "The Roswell Daily Record, 8 July 1947",
+      "alt": "A newspaper front page with a large headline about a captured flying saucer"
+    }
+  ],
+  "related": [
+    "jodhpur-boom",
+    "nanda-devi-device"
+  ]
+}

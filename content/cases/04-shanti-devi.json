@@ -1,0 +1,388 @@
+{
+  "slug": "shanti-devi",
+  "title": "The girl who remembered Mathura",
+  "titleHi": "मथुरा को याद करने वाली लड़की",
+  "category": "paranormal",
+  "status": "disputed",
+  "statusNote": "Investigators met the same child and reached opposite conclusions.",
+  "tags": [
+    "reincarnation",
+    "gandhi",
+    "investigation"
+  ],
+  "place": "Delhi and Mathura",
+  "state": "Delhi",
+  "country": "India",
+  "year": 1935,
+  "yearLabel": "1930s",
+  "art": "threads",
+  "question": "How did a Delhi child know a dead woman's house in Mathura?",
+  "summary": "A small girl in Delhi said she had been a merchant's wife in Mathura. The husband existed, and so did the wife who had died. Mahatma Gandhi appointed a committee, and people still argue about its report.",
+  "sections": [
+    {
+      "heading": "The people in the case",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Lugdi Chaubey was born in Mathura in 1902 and married Kedar Nath Chaubey. She died on 4 October 1925, nine days after giving birth to a son.",
+          "sources": [
+            "psi"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Shanti Devi was born in Delhi in December 1926, about fourteen months after Lugdi died.",
+          "sources": [
+            "psi",
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "At about four she began talking about a husband and a home in Mathura. At about six she set off to go there by herself.",
+          "sources": [
+            "psi"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The investigation",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Her headmaster wrote to Kedar Nath, who turned out to be real. He came to Delhi to meet her.",
+          "sources": [
+            "psi"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Kedar Nath pretended to be his own brother. Witnesses said she recognised him anyway and told him private details about his marriage.",
+          "sources": [
+            "psi",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Gandhi appointed a committee of fifteen people. In November 1935 they took her to Mathura.",
+          "sources": [
+            "psi"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "The committee said she guided the carriage to the house, recognised relatives and pointed out a covered well.",
+          "sources": [
+            "psi"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Its 1936 report concluded that she was Lugdi reborn.",
+          "sources": [
+            "psi",
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where it gets shaky",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Bal Chand Nahata interviewed her too. He concluded that the evidence did not show memories of a past life.",
+          "sources": [
+            "wiki",
+            "psi"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "She described the house as yellow when it was white. The occupant said it had been repainted.",
+          "sources": [
+            "psi"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "She said Lugdi had hidden 150 rupees and pointed to the spot. Nothing was there. The committee later heard that Kedar Nath had already taken the money.",
+          "sources": [
+            "psi"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The accounts don't agree on basic dates. The Mathura visit is given as 15 November in one source and 24 November in another.",
+          "sources": [
+            "wiki",
+            "psi"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "By the time the committee tested her, she had already met Kedar Nath and one of his relatives. Details could have passed to her during those meetings.",
+          "sources": [
+            "psi"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Psychiatrist Ian Stevenson counted at least 24 of her statements as matching checked facts. He was working more than twenty years later.",
+          "sources": [
+            "psi"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "4 October 1925",
+      "text": "Lugdi Chaubey dies, aged 23.",
+      "sources": [
+        "psi"
+      ]
+    },
+    {
+      "date": "December 1926",
+      "text": "Shanti Devi is born in Delhi.",
+      "sources": [
+        "psi"
+      ]
+    },
+    {
+      "date": "About 1930",
+      "text": "She starts talking about Mathura.",
+      "sources": [
+        "psi"
+      ]
+    },
+    {
+      "date": "November 1935",
+      "text": "The committee takes her to Mathura.",
+      "sources": [
+        "psi",
+        "wiki"
+      ]
+    },
+    {
+      "date": "1936",
+      "text": "The committee's report is published. Nahata interviews her and disagrees.",
+      "sources": [
+        "psi",
+        "wiki"
+      ]
+    },
+    {
+      "date": "1960",
+      "text": "Ian Stevenson writes about the case.",
+      "sources": [
+        "psi"
+      ]
+    },
+    {
+      "date": "27 December 1987",
+      "text": "Shanti Devi dies, aged 61.",
+      "sources": [
+        "psi",
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "rebirth",
+      "name": "She was Lugdi reborn",
+      "summary": "The memories were real and came from an earlier life.",
+      "for": [
+        "The committee accepted it.",
+        "Stevenson counted at least 24 matching statements."
+      ],
+      "against": [
+        "There is no known way for memory to pass between lives.",
+        "The key tests came after the two families had met."
+      ]
+    },
+    {
+      "id": "overheard",
+      "name": "She picked it up from others",
+      "summary": "She heard about the family from visitors, neighbours or relatives, and the story grew.",
+      "for": [
+        "Delhi and Mathura are only about 145 km apart.",
+        "She had met members of the family before the main test."
+      ],
+      "against": [
+        "No specific person who could have told her has been identified."
+      ]
+    },
+    {
+      "id": "retelling",
+      "name": "The story improved with retelling",
+      "summary": "Hits were remembered, misses were explained away, and details were polished over the years.",
+      "for": [
+        "The colour and money details were wrong and then explained.",
+        "Dates differ between accounts."
+      ],
+      "against": [
+        "The first report was printed in 1936, soon after the events."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "shanti",
+        "kind": "person",
+        "label": "Shanti Devi",
+        "note": "Born in Delhi in December 1926. She said she remembered a life in Mathura.",
+        "sources": [
+          "psi",
+          "wiki"
+        ]
+      },
+      {
+        "id": "lugdi",
+        "kind": "person",
+        "label": "Lugdi Chaubey",
+        "note": "Died on 4 October 1925, about fourteen months before Shanti Devi was born.",
+        "sources": [
+          "psi"
+        ]
+      },
+      {
+        "id": "kedar",
+        "kind": "person",
+        "label": "Kedar Nath Chaubey",
+        "note": "Lugdi's husband. He travelled to Delhi to meet the girl.",
+        "sources": [
+          "psi"
+        ]
+      },
+      {
+        "id": "house",
+        "kind": "place",
+        "label": "The house in Mathura",
+        "note": "She called it yellow when it was white. The occupant said it had been repainted.",
+        "sources": [
+          "psi"
+        ]
+      },
+      {
+        "id": "gandhi",
+        "kind": "person",
+        "label": "Mahatma Gandhi",
+        "note": "Appointed a committee of fifteen people to look into the case.",
+        "sources": [
+          "psi"
+        ]
+      },
+      {
+        "id": "report",
+        "kind": "document",
+        "label": "The committee's 1936 report",
+        "note": "Concluded that Shanti Devi was Lugdi reborn.",
+        "sources": [
+          "psi",
+          "wiki"
+        ]
+      },
+      {
+        "id": "nahata",
+        "kind": "person",
+        "label": "Bal Chand Nahata",
+        "note": "Interviewed her too, and found no proof of a past life.",
+        "sources": [
+          "wiki",
+          "psi"
+        ]
+      },
+      {
+        "id": "heard",
+        "kind": "theory",
+        "label": "She picked it up from others",
+        "note": "She had already met members of the family before the main test.",
+        "sources": [
+          "psi"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "shanti",
+        "to": "lugdi",
+        "label": "said she had been",
+        "type": "witness"
+      },
+      {
+        "from": "lugdi",
+        "to": "kedar",
+        "label": "was married to",
+        "type": "fact"
+      },
+      {
+        "from": "kedar",
+        "to": "shanti",
+        "label": "came to Delhi to meet",
+        "type": "fact"
+      },
+      {
+        "from": "shanti",
+        "to": "house",
+        "label": "led the committee to",
+        "type": "witness"
+      },
+      {
+        "from": "gandhi",
+        "to": "report",
+        "label": "appointed the authors of",
+        "type": "fact"
+      },
+      {
+        "from": "report",
+        "to": "shanti",
+        "label": "believed",
+        "type": "fact"
+      },
+      {
+        "from": "nahata",
+        "to": "shanti",
+        "label": "interviewed and doubted",
+        "type": "fact"
+      },
+      {
+        "from": "heard",
+        "to": "shanti",
+        "label": "may explain what was known by",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Did anyone write down her statements before Kedar Nath was found?",
+    "Did her household have any contact with people from Mathura?",
+    "What exactly was the committee told before the trip?"
+  ],
+  "sources": [
+    {
+      "id": "psi",
+      "title": "Shanti Devi (reincarnation case)",
+      "publisher": "Psi Encyclopedia, Society for Psychical Research",
+      "year": "",
+      "url": "https://psi-encyclopedia.spr.ac.uk/articles/shanti-devi-reincarnation-case/"
+    },
+    {
+      "id": "wiki",
+      "title": "Shanti Devi",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Shanti_Devi"
+    }
+  ],
+  "images": [],
+  "related": [
+    "kuldhara"
+  ]
+}

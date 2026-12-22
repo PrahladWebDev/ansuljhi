@@ -1,0 +1,361 @@
+{
+  "slug": "kuldhara",
+  "title": "The village that left overnight",
+  "titleHi": "रातोंरात खाली हुआ कुलधरा",
+  "category": "paranormal",
+  "status": "explained",
+  "statusNote": "Recorded population figures point to a slow decline, not one night.",
+  "tags": [
+    "ghost village",
+    "curse",
+    "desert"
+  ],
+  "place": "Kuldhara, Jaisalmer district",
+  "state": "Rajasthan",
+  "country": "India",
+  "year": 1825,
+  "yearLabel": "1800s",
+  "art": "ruins",
+  "question": "Did a whole village vanish in one night, or did it empty slowly?",
+  "summary": "Legend says the Paliwal Brahmins of Kuldhara fled a cruel minister in a single night and cursed the land behind them. The population figures tell a slower story.",
+  "sections": [
+    {
+      "heading": "The village",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Paliwal Brahmins settled Kuldhara around the 13th century. Two memorial stones there record deaths in 1235 and 1238 CE.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They farmed the desert with khadins, low fields dammed on three sides that hold rainwater until the soil is ready for sowing.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Historian S A N Rezavi estimated about 1,588 residents in the 17th and 18th centuries.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The legend",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "In the best-known version, the minister Salim Singh wanted to marry a girl from the village. Rather than hand her over, everyone left in one night.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "The departing villagers are said to have cursed the place so that nobody could live there again.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "In 2013 a newspaper reported that a paranormal society had spent a night there with 30 people, who described moving shadows and voices.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A 2014 news report found that local people did not believe the ghost stories but promoted them for tourism.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the records suggest",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "James Tod recorded 800 people in 200 households in 1815. By 1890 there were 37 people.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Most of the village's wells were dry by 1815. By 1850 only the stepwell and two deep wells still worked.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Failing water could have pushed families out over several decades.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Heavy taxes under Salim Singh may have made it worse. This is a milder version of the legend.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "A 2017 paper in Current Science argued that an earthquake destroyed Kuldhara and nearby villages, pointing to collapsed roofs and fallen pillars.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1235 CE",
+      "text": "The earliest dated memorial stone at the site.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1757",
+      "text": "A pillar inscription records a stepwell.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1815",
+      "text": "Tod counts 800 people. Most wells are already dry.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1850",
+      "text": "Only three wells still work.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1890",
+      "text": "37 people remain.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "A paper proposes that an earthquake ruined the villages.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "water",
+      "name": "The wells ran dry",
+      "summary": "The village emptied over decades as water failed.",
+      "for": [
+        "Wells were failing by 1815.",
+        "Population fell in steps: 800 in 1815, 37 in 1890."
+      ],
+      "against": [
+        "It does not explain the collapsed buildings by itself."
+      ]
+    },
+    {
+      "id": "quake",
+      "name": "An earthquake",
+      "summary": "Shaking wrecked the houses and people did not rebuild.",
+      "for": [
+        "Roofs, beams and pillars lie collapsed.",
+        "Neighbouring villages show similar damage."
+      ],
+      "against": [
+        "Empty houses also collapse with time.",
+        "People were still counted there in 1890."
+      ]
+    },
+    {
+      "id": "flight",
+      "name": "One night, one escape",
+      "summary": "The whole community fled Salim Singh together.",
+      "for": [
+        "The story is told in several versions, all blaming him."
+      ],
+      "against": [
+        "People were still living there long afterwards, according to the counts."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "village",
+        "kind": "place",
+        "label": "Kuldhara",
+        "note": "Settled around the 13th century by Paliwal Brahmins.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Kuldhara Village.jpg"
+      },
+      {
+        "id": "singh",
+        "kind": "person",
+        "label": "Salim Singh",
+        "note": "A minister of Jaisalmer. Every version of the legend blames him.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "legend",
+        "kind": "event",
+        "label": "The night everyone left",
+        "note": "The story says the villagers fled together and cursed the land.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "tod",
+        "kind": "document",
+        "label": "James Tod's count, 1815",
+        "note": "800 people in 200 households.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "c1890",
+        "kind": "document",
+        "label": "Count of 1890",
+        "note": "37 people were still there.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "wells",
+        "kind": "object",
+        "label": "The village wells",
+        "note": "Most were dry by 1815. Only three worked in 1850.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "quake",
+        "kind": "theory",
+        "label": "An earthquake",
+        "note": "A 2017 paper points to collapsed roofs and fallen pillars.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "slow",
+        "kind": "theory",
+        "label": "A slow decline",
+        "note": "Water failed and families left over several decades.",
+        "sources": [
+          "wiki"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "singh",
+        "to": "legend",
+        "label": "is blamed for",
+        "type": "witness"
+      },
+      {
+        "from": "legend",
+        "to": "village",
+        "label": "is said to have emptied",
+        "type": "witness"
+      },
+      {
+        "from": "tod",
+        "to": "village",
+        "label": "counted people in",
+        "type": "fact"
+      },
+      {
+        "from": "c1890",
+        "to": "village",
+        "label": "still found people in",
+        "type": "fact"
+      },
+      {
+        "from": "c1890",
+        "to": "legend",
+        "label": "does not fit with",
+        "type": "fact"
+      },
+      {
+        "from": "wells",
+        "to": "village",
+        "label": "supplied",
+        "type": "fact"
+      },
+      {
+        "from": "wells",
+        "to": "slow",
+        "label": "support the idea of",
+        "type": "theory"
+      },
+      {
+        "from": "quake",
+        "to": "village",
+        "label": "may have ruined",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "In which decade did most families leave?",
+    "Where did they settle, and do their descendants have records?",
+    "Can the collapse of the houses be dated?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Kuldhara",
+      "publisher": "Wikipedia, citing Rezavi (1995) and Roy et al. (2017)",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Kuldhara"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Kuldhara Village.jpg",
+      "caption": "Ruins at Kuldhara",
+      "alt": "Roofless sandstone houses standing in the desert"
+    },
+    {
+      "commons": "File:Kuldhara, Rajasthan DRFX1502.jpg",
+      "caption": "The ruins in November 2016",
+      "alt": "Broken sandstone walls on both sides of a stony path"
+    }
+  ],
+  "related": [
+    "jodhpur-boom",
+    "roopkund"
+  ]
+}

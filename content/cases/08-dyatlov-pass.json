@@ -1,0 +1,388 @@
+{
+  "slug": "dyatlov-pass",
+  "title": "Nine hikers at Dyatlov Pass",
+  "titleHi": "डायटलोव दर्रे के नौ पर्वतारोही",
+  "category": "unsolved",
+  "status": "disputed",
+  "statusNote": "An avalanche is the official answer and the science allows it. Not everyone accepts it.",
+  "tags": [
+    "mountain",
+    "mass death",
+    "cold war"
+  ],
+  "place": "Kholat Syakhl, northern Urals",
+  "state": "Ural Mountains",
+  "country": "Russia",
+  "year": 1959,
+  "yearLabel": "February 1959",
+  "art": "peak",
+  "question": "Why did nine skilled hikers cut open their tent and run into the snow without shoes?",
+  "summary": "In February 1959 nine experienced hikers left their tent on a frozen slope at night, some in socks. All of them died. It took sixty years for a scientific model to show how a small avalanche could have started it.",
+  "sections": [
+    {
+      "heading": "What searchers found",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The group was led by Igor Dyatlov and came from the Ural Polytechnical Institute. They died on the night of 1 to 2 February 1959.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Searchers found the tent on 26 February. It had been cut open from the inside.",
+          "sources": [
+            "natgeo",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Footprints led down towards a forest about 1.5 km away. They were made by people in socks, in a single shoe, or barefoot.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Six of the nine died of cold. Three died of severe injuries to the head or chest.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The last four were not found until May, under about four metres of snow.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The official answers",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The 1959 inquiry closed in May of that year. It blamed a compelling natural force and named nobody.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Russia reopened the case in 2019. In July 2020 prosecutors gave an avalanche as the cause.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2021 two researchers in Switzerland published a model. It shows how cutting into the slope for the tent, with wind piling up snow above, could release a slab of snow hours later.",
+          "sources": [
+            "epfl"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Later expeditions by the same researchers found that avalanches do happen in the area.",
+          "sources": [
+            "nature"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What still bothers people",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Critics point out that searchers saw no clear avalanche debris, and that the footprints show walking, not running.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Reports on the inquiry files say some radiation was found on one victim's clothing.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Wind may have driven them out. Suggestions include a sudden violent downhill wind, or low sounds made by wind around the mountain that caused panic.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Secret weapon tests, an attack and stranger ideas are repeated online. Only the hikers' own footprints were seen near the tent.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1 to 2 February 1959",
+      "text": "The nine leave the tent at night and die.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "26 February 1959",
+      "text": "Searchers find the tent.",
+      "sources": [
+        "natgeo"
+      ]
+    },
+    {
+      "date": "May 1959",
+      "text": "The last four bodies are found and the inquiry closes.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "July 2020",
+      "text": "Russian prosecutors name an avalanche.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "January 2021",
+      "text": "The slab avalanche model is published.",
+      "sources": [
+        "epfl"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "slab",
+      "name": "A small slab avalanche",
+      "summary": "A block of packed snow hit the tent in the dark, hurt some of them and forced everyone out.",
+      "for": [
+        "The model fits the delay between pitching the tent and the release.",
+        "It can produce chest and head injuries without killing at once."
+      ],
+      "against": [
+        "Searchers reported no clear debris.",
+        "The footprints suggest an orderly walk."
+      ]
+    },
+    {
+      "id": "wind",
+      "name": "Wind forced them out",
+      "summary": "A violent wind, or the sound it made, made the tent feel unsafe.",
+      "for": [
+        "It would leave no debris.",
+        "An expedition in 2019 supported a downhill wind."
+      ],
+      "against": [
+        "It does not directly explain the crushed chests."
+      ]
+    },
+    {
+      "id": "military",
+      "name": "A weapons test",
+      "summary": "They were caught by a military test that was kept quiet.",
+      "for": [
+        "Some radiation was reported on clothing."
+      ],
+      "against": [
+        "No record of a test has been shown in the sources we read.",
+        "Nothing at the scene points to other people."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "tent",
+        "kind": "object",
+        "label": "The tent",
+        "note": "Found on 26 February 1959, cut open from the inside.",
+        "sources": [
+          "natgeo",
+          "wiki"
+        ],
+        "image": "File:Dyatlov Pass incident 02.jpg"
+      },
+      {
+        "id": "igor",
+        "kind": "person",
+        "label": "Igor Dyatlov",
+        "note": "Led the group of nine from the Ural Polytechnical Institute.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "slope",
+        "kind": "place",
+        "label": "Kholat Syakhl",
+        "note": "The mountain in the northern Urals where they camped.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "prints",
+        "kind": "object",
+        "label": "The footprints",
+        "note": "Made in socks, one shoe or bare feet. They led to a forest 1.5 km away.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "inq",
+        "kind": "document",
+        "label": "The 1959 inquiry",
+        "note": "Blamed a compelling natural force and named nobody.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "rad",
+        "kind": "object",
+        "label": "Radiation on clothing",
+        "note": "Reported on one victim's clothes. Our sources don't explain how it got there.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "model",
+        "kind": "document",
+        "label": "The 2021 snow model",
+        "note": "Shows how a slab could break loose hours after the tent was pitched.",
+        "sources": [
+          "epfl"
+        ]
+      },
+      {
+        "id": "slab",
+        "kind": "theory",
+        "label": "A small slab avalanche",
+        "note": "Also the official Russian answer since 2020.",
+        "sources": [
+          "epfl",
+          "wiki"
+        ]
+      },
+      {
+        "id": "test",
+        "kind": "theory",
+        "label": "A weapons test",
+        "note": "No record of a test appears in the sources we read.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "igor",
+        "to": "tent",
+        "label": "camped in",
+        "type": "fact"
+      },
+      {
+        "from": "tent",
+        "to": "slope",
+        "label": "was pitched on",
+        "type": "fact"
+      },
+      {
+        "from": "prints",
+        "to": "tent",
+        "label": "led away from",
+        "type": "fact"
+      },
+      {
+        "from": "inq",
+        "to": "slope",
+        "label": "looked into the deaths on",
+        "type": "fact"
+      },
+      {
+        "from": "model",
+        "to": "slab",
+        "label": "supports",
+        "type": "fact"
+      },
+      {
+        "from": "slab",
+        "to": "tent",
+        "label": "may have hit",
+        "type": "theory"
+      },
+      {
+        "from": "rad",
+        "to": "test",
+        "label": "is used to argue for",
+        "type": "theory"
+      },
+      {
+        "from": "inq",
+        "to": "rad",
+        "label": "has files that mention",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "Why did they walk so far from the tent and their warm clothes?",
+    "How did radiation get on the clothing?",
+    "Could an avalanche have left no trace that searchers noticed 25 days later?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Dyatlov Pass incident",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Dyatlov_Pass_incident"
+    },
+    {
+      "id": "epfl",
+      "title": "Mechanisms of slab avalanche release and impact in the Dyatlov Pass incident in 1959",
+      "publisher": "Communications Earth & Environment, via EPFL",
+      "year": "2021",
+      "url": "https://infoscience.epfl.ch/entities/publication/cc46c95a-9cd5-4748-ac51-5e4094128089"
+    },
+    {
+      "id": "nature",
+      "title": "Follow-up on the Dyatlov Pass expeditions",
+      "publisher": "Communications Earth & Environment",
+      "year": "2022",
+      "url": "https://www.nature.com/articles/s43247-022-00393-x"
+    },
+    {
+      "id": "natgeo",
+      "title": "Has science solved one of history's greatest adventure mysteries?",
+      "publisher": "National Geographic",
+      "year": "2021",
+      "url": "https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Dyatlov Pass incident 02.jpg",
+      "caption": "The tent as investigators found it in February 1959",
+      "alt": "Two people standing beside a collapsed tent half buried in snow"
+    }
+  ],
+  "related": [
+    "roopkund",
+    "nanda-devi-device"
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "slug": "roanoke",
+  "title": "The lost colony of Roanoke",
+  "titleHi": "रोआनोक की खोई बस्ती",
+  "category": "unsolved",
+  "status": "open",
+  "statusNote": "The settlers left a clue. Nobody followed it in time.",
+  "tags": [
+    "colony",
+    "archaeology",
+    "disappearance"
+  ],
+  "place": "Roanoke Island, North Carolina",
+  "state": "North Carolina",
+  "country": "United States",
+  "year": 1587,
+  "yearLabel": "1587 to 1590",
+  "art": "ruins",
+  "question": "Where did more than a hundred settlers go, and why did they leave one word behind?",
+  "summary": "In 1587 an English governor left his settlers on an island and sailed home for supplies. War kept him away for three years. When he came back the houses had been taken down and one word was carved on a post.",
+  "sections": [
+    {
+      "heading": "The empty settlement",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "John White brought the settlers to Roanoke Island in 1587 and went back to England for supplies later that year. War with Spain delayed his return.",
+          "sources": [
+            "natgeo",
+            "history"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Sources disagree on how many people there were. The National Park Service says White led 117. Other accounts say 115 disappeared.",
+          "sources": [
+            "nps3",
+            "history"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "White landed on 18 August 1590 and found nobody. CROATOAN was carved on a post, and CRO on a tree.",
+          "sources": [
+            "natgeo2"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The buildings had been taken down, not wrecked. He saw no graves and no sign of a Spanish attack.",
+          "sources": [
+            "nps"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "White had told the settlers to leave a message if they moved. Croatoan was both a people and an island, now called Hatteras.",
+          "sources": [
+            "nps"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Bad weather stopped his ships from going there, and he returned to England.",
+          "sources": [
+            "nps2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What digging has shown",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Archaeologists on Hatteras Island have found European objects from the period.",
+          "sources": [
+            "nps",
+            "natgeo2"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2012 a hidden symbol was noticed under a patch on one of White's maps. It marks a place about 50 miles inland.",
+          "sources": [
+            "history"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Digs near that spot, called Site X, found European pottery that some archaeologists link to the settlers.",
+          "sources": [
+            "natgeo2",
+            "history"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "At neither place have graves or houses been tied to the settlers. The objects could have arrived through trade.",
+          "sources": [
+            "nps"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What was said later",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "Indigenous people told settlers at Jamestown about people in European clothes living further inland.",
+          "sources": [
+            "natgeo"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "In 1701 the explorer John Lawson wrote that people on Hatteras had grey eyes and knew Walter Raleigh's name.",
+          "sources": [
+            "ap"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "The settlers may have split up, with some going to Hatteras and some inland. That would fit finds at both places.",
+          "sources": [
+            "nps"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1587",
+      "text": "The settlers land. John White sails home for supplies.",
+      "sources": [
+        "history"
+      ]
+    },
+    {
+      "date": "1588",
+      "text": "A Spanish captain searching for the English finds nobody.",
+      "sources": [
+        "nps"
+      ]
+    },
+    {
+      "date": "18 August 1590",
+      "text": "White returns to an empty settlement.",
+      "sources": [
+        "natgeo2"
+      ]
+    },
+    {
+      "date": "1701",
+      "text": "John Lawson writes about the people of Hatteras.",
+      "sources": [
+        "ap"
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "A hidden mark is noticed on White's map.",
+      "sources": [
+        "history"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "croatoan",
+      "name": "They joined the Croatoan",
+      "summary": "The settlers moved to Hatteras Island and lived with the people there.",
+      "for": [
+        "They carved the name, as they had been told to.",
+        "Objects from the period were found on the island."
+      ],
+      "against": [
+        "No grave or house there has been linked to them.",
+        "The objects may have been traded."
+      ]
+    },
+    {
+      "id": "inland",
+      "name": "They moved inland",
+      "summary": "A group went up the Albemarle Sound, to the place marked on the map.",
+      "for": [
+        "White's plan was to move about 50 miles inland.",
+        "European pottery was found there."
+      ],
+      "against": [
+        "No settlement or graves have been found."
+      ]
+    },
+    {
+      "id": "chesapeake",
+      "name": "They went to Chesapeake Bay",
+      "summary": "They headed for the place the colony was first meant to be.",
+      "for": [
+        "It was the original plan.",
+        "People at Jamestown heard stories about them."
+      ],
+      "against": [
+        "No archaeological evidence has been found there."
+      ]
+    },
+    {
+      "id": "disaster",
+      "name": "They died on the island",
+      "summary": "Hunger, disease, storm or attack ended the colony.",
+      "for": [
+        "A drought began in 1587 and lasted three years."
+      ],
+      "against": [
+        "White found no graves and no sign of a fight.",
+        "The buildings had been taken down with care."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "isle",
+        "kind": "place",
+        "label": "Roanoke Island",
+        "note": "Where the settlers landed in 1587. Found empty in 1590.",
+        "sources": [
+          "natgeo2",
+          "history"
+        ]
+      },
+      {
+        "id": "white",
+        "kind": "person",
+        "label": "John White",
+        "note": "The governor. He left for supplies and could not return for three years.",
+        "sources": [
+          "natgeo",
+          "history"
+        ]
+      },
+      {
+        "id": "word",
+        "kind": "object",
+        "label": "The word CROATOAN",
+        "note": "Carved on a post. CRO was cut into a tree.",
+        "sources": [
+          "natgeo2"
+        ],
+        "image": "File:Roanoke Colonists Croatoan image from page 146 of Stories of the three Americas. Their discovery and settlement (1890).jpg"
+      },
+      {
+        "id": "hat",
+        "kind": "place",
+        "label": "Hatteras Island",
+        "note": "Called Croatoan at the time. European objects have been dug up here.",
+        "sources": [
+          "nps",
+          "natgeo2"
+        ]
+      },
+      {
+        "id": "map",
+        "kind": "document",
+        "label": "White's patched map",
+        "note": "A mark about 50 miles inland was hidden under a patch until 2012.",
+        "sources": [
+          "history"
+        ]
+      },
+      {
+        "id": "sitex",
+        "kind": "place",
+        "label": "Site X",
+        "note": "Near the hidden mark. European pottery was found here.",
+        "sources": [
+          "natgeo2",
+          "history"
+        ]
+      },
+      {
+        "id": "lawson",
+        "kind": "person",
+        "label": "John Lawson",
+        "note": "Wrote in 1701 of grey-eyed people on Hatteras who knew Raleigh's name.",
+        "sources": [
+          "ap"
+        ]
+      },
+      {
+        "id": "split",
+        "kind": "theory",
+        "label": "They split up",
+        "note": "Some went to Hatteras and some inland. It would fit both sets of finds.",
+        "sources": [
+          "nps"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "white",
+        "to": "isle",
+        "label": "returned too late to",
+        "type": "fact"
+      },
+      {
+        "from": "word",
+        "to": "isle",
+        "label": "was carved on",
+        "type": "fact"
+      },
+      {
+        "from": "word",
+        "to": "hat",
+        "label": "names",
+        "type": "fact"
+      },
+      {
+        "from": "white",
+        "to": "map",
+        "label": "painted",
+        "type": "fact"
+      },
+      {
+        "from": "map",
+        "to": "sitex",
+        "label": "led archaeologists to",
+        "type": "fact"
+      },
+      {
+        "from": "lawson",
+        "to": "hat",
+        "label": "visited",
+        "type": "fact"
+      },
+      {
+        "from": "split",
+        "to": "hat",
+        "label": "would explain the finds on",
+        "type": "theory"
+      },
+      {
+        "from": "split",
+        "to": "sitex",
+        "label": "would explain the finds at",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Did the settlers stay together or split up?",
+    "Can DNA from living families or burials settle it?",
+    "What did White mean the hidden mark on his map to show?"
+  ],
+  "sources": [
+    {
+      "id": "nps",
+      "title": "Major theories of the lost colony",
+      "publisher": "United States National Park Service",
+      "year": "",
+      "url": "https://www.nps.gov/fora/learn/historyculture/major-theories-of-the-lost-colony.htm"
+    },
+    {
+      "id": "nps2",
+      "title": "Search for the lost colony",
+      "publisher": "United States National Park Service",
+      "year": "",
+      "url": "https://www.nps.gov/fora/learn/education/search-for-the-lost-colony.htm"
+    },
+    {
+      "id": "nps3",
+      "title": "The lost colony",
+      "publisher": "United States National Park Service",
+      "year": "",
+      "url": "https://www.nps.gov/fora/learn/historyculture/the-lost-colony.htm"
+    },
+    {
+      "id": "natgeo",
+      "title": "It was America's first English colony. Then it was gone.",
+      "publisher": "National Geographic",
+      "year": "2018",
+      "url": "https://www.nationalgeographic.com/magazine/article/lost-colony-roanoke-history-theories-croatoan"
+    },
+    {
+      "id": "natgeo2",
+      "title": "Lost colony of Roanoke: archaeology on Hatteras and the mainland",
+      "publisher": "National Geographic",
+      "year": "2015",
+      "url": "https://www.nationalgeographic.com/culture/article/150807-lost-colony-roanoke-hatteras-outer-banks-archaeology"
+    },
+    {
+      "id": "history",
+      "title": "Archaeologists find new clues to lost colony mystery",
+      "publisher": "History",
+      "year": "",
+      "url": "https://www.history.com/articles/archaeologists-find-new-clues-to-lost-colony-mystery"
+    },
+    {
+      "id": "ap",
+      "title": "Artifacts show lost colony settlers lived with native people",
+      "publisher": "Associated Press via The Washington Times",
+      "year": "2017",
+      "url": "https://m.washingtontimes.com/news/2017/jul/8/artifacts-show-lost-colony-settlers-lived-with-nat/"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Roanoke Colonists Croatoan image from page 146 of Stories of the three Americas. Their discovery and settlement (1890).jpg",
+      "caption": "An 1890 book illustration of the carving",
+      "alt": "Four men and a dog beside a tree with the letters CROAT carved into it"
+    }
+  ],
+  "related": [
+    "kuldhara",
+    "roopkund"
+  ]
+}

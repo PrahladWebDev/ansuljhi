@@ -1,0 +1,32 @@
+{
+  "name": "ansuljhi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "dev": "next dev -p 3060",
+    "build": "next build",
+    "start": "next start -p 3060",
+    "seed": "node --env-file=.env scripts/import.mjs --dir content/cases --publish --keep",
+    "inbox": "node --env-file=.env scripts/import.mjs --dir content/inbox",
+    "images": "node --env-file=.env scripts/images.mjs",
+    "admin": "node --env-file=.env scripts/create-admin.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "dependencies": {
+    "@fontsource/kalam": "^5.3.1",
+    "@fontsource/mukta": "^5.3.1",
+    "@fontsource/rozha-one": "^5.3.1",
+    "bcryptjs": "^3.0.3",
+    "jose": "^6.3.1",
+    "mongoose": "^9.13.6",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  }
+}

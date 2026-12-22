@@ -1,0 +1,336 @@
+{
+  "slug": "jodhpur-boom",
+  "title": "The Jodhpur boom",
+  "titleHi": "जोधपुर का धमाका",
+  "category": "sky",
+  "status": "disputed",
+  "statusNote": "A jet is the simplest answer, but nobody has confirmed one.",
+  "tags": [
+    "sound",
+    "air force",
+    "media"
+  ],
+  "place": "Jodhpur",
+  "state": "Rajasthan",
+  "country": "India",
+  "year": 2012,
+  "yearLabel": "December 2012",
+  "art": "rings",
+  "question": "What made the sound that shook a city, and why is its date wrong almost everywhere?",
+  "summary": "In December 2012 a deafening bang was heard across Jodhpur and nobody claimed it. Most retellings give the date as 18 December. A news agency report about it was published the night before.",
+  "sections": [
+    {
+      "heading": "What was reported",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "A PTI report published on 17 December 2012 at 10:25 pm said a deafening sound had been heard in Jodhpur that day, and that many people had called the police.",
+          "sources": [
+            "pti"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Defence spokesman Colonel S D Goswami denied that it was an explosion. He said the Air Force was trying to find out what had happened.",
+          "sources": [
+            "pti"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The same report noted that aircraft are not supposed to make sonic booms over populated areas.",
+          "sources": [
+            "pti"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The report mentions no damage and no injuries.",
+          "sources": [
+            "pti"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The date problem",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Popular retellings say the boom came on 18 December at 11:25 am. That is after the PTI report had already been published.",
+          "sources": [
+            "zee",
+            "pti"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "The likely reason is a copying error. One early article got the date wrong and later ones repeated it. We have not found the first one.",
+          "sources": [
+            "zee"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Many retellings say a wave of matching booms was heard worldwide that month. The ones we read offer no records for it.",
+          "sources": [
+            "zee"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What could have made it",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "A military aircraft may have gone faster than sound. That creates a bang much like an explosion and leaves nothing behind.",
+          "sources": [
+            "pti"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Something similar happened in Bengaluru on 20 May 2020. The Air Force's Training Command denied involvement, and later the same day the Defence Ministry confirmed an Air Force test flight.",
+          "sources": [
+            "scroll",
+            "tnm"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In that case the ministry said a sonic boom can be heard as far as 80 km from the aircraft.",
+          "sources": [
+            "scroll"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Secret weapons, aliens and the 2012 doomsday prediction were all suggested online. None came with evidence.",
+          "sources": [
+            "zee"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "17 December 2012",
+      "text": "The sound is heard. PTI publishes its report at 10:25 pm.",
+      "sources": [
+        "pti"
+      ]
+    },
+    {
+      "date": "18 December 2012",
+      "text": "The date most websites give for the event.",
+      "sources": [
+        "zee"
+      ]
+    },
+    {
+      "date": "20 May 2020",
+      "text": "A similar boom shakes Bengaluru. It is denied, then traced to an Air Force test flight.",
+      "sources": [
+        "scroll",
+        "tnm"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "jet",
+      "name": "A supersonic jet",
+      "summary": "A military aircraft broke the sound barrier within earshot of the city.",
+      "for": [
+        "The sound matches a sonic boom.",
+        "In Bengaluru in 2020, a first denial was followed by confirmation."
+      ],
+      "against": [
+        "No flight has been confirmed for Jodhpur."
+      ]
+    },
+    {
+      "id": "blast",
+      "name": "An explosion on the ground",
+      "summary": "Ammunition, mining or industrial blasting made the noise.",
+      "for": [
+        "People compared it to an explosion."
+      ],
+      "against": [
+        "The defence spokesman denied an explosion.",
+        "The report mentions no damage or blast site."
+      ]
+    },
+    {
+      "id": "meteor",
+      "name": "A meteor breaking up",
+      "summary": "A space rock exploded high in the air and only the sound reached the city.",
+      "for": [
+        "Meteors can cause loud booms with no trace on the ground."
+      ],
+      "against": [
+        "The sources we read mention no fireball or fragments."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "boom",
+        "kind": "event",
+        "label": "The boom",
+        "note": "A deafening sound over Jodhpur in December 2012. No damage or injuries were reported.",
+        "sources": [
+          "pti"
+        ]
+      },
+      {
+        "id": "city",
+        "kind": "place",
+        "label": "Jodhpur",
+        "note": "People across the city called the police to ask what it was.",
+        "sources": [
+          "pti"
+        ],
+        "image": "File:Skyline of Jodhpur city.jpg"
+      },
+      {
+        "id": "pti",
+        "kind": "document",
+        "label": "PTI report, 17 December",
+        "note": "Published at 10:25 pm. It says the sound was heard that day.",
+        "sources": [
+          "pti"
+        ]
+      },
+      {
+        "id": "web",
+        "kind": "document",
+        "label": "Web retellings, 18 December",
+        "note": "Most later articles give this date and 11:25 am.",
+        "sources": [
+          "zee"
+        ]
+      },
+      {
+        "id": "spoke",
+        "kind": "person",
+        "label": "Colonel S D Goswami",
+        "note": "The defence spokesman. He denied an explosion and said the Air Force was checking.",
+        "sources": [
+          "pti"
+        ]
+      },
+      {
+        "id": "blr",
+        "kind": "event",
+        "label": "Bengaluru boom, 2020",
+        "note": "Denied at first, then confirmed as an Air Force test flight.",
+        "sources": [
+          "scroll",
+          "tnm"
+        ]
+      },
+      {
+        "id": "jet",
+        "kind": "theory",
+        "label": "A supersonic jet",
+        "note": "Would sound like an explosion and leave nothing behind. No flight has been confirmed.",
+        "sources": [
+          "pti"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "boom",
+        "to": "city",
+        "label": "was heard across",
+        "type": "fact"
+      },
+      {
+        "from": "pti",
+        "to": "boom",
+        "label": "reported",
+        "type": "fact"
+      },
+      {
+        "from": "web",
+        "to": "boom",
+        "label": "gives a later date for",
+        "type": "fact"
+      },
+      {
+        "from": "pti",
+        "to": "web",
+        "label": "contradicts",
+        "type": "fact"
+      },
+      {
+        "from": "spoke",
+        "to": "boom",
+        "label": "denied an explosion caused",
+        "type": "fact"
+      },
+      {
+        "from": "jet",
+        "to": "boom",
+        "label": "may explain",
+        "type": "theory"
+      },
+      {
+        "from": "blr",
+        "to": "jet",
+        "label": "is a precedent for",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "What did the Air Force find when it checked?",
+    "Do flight or seismic records for 17 December 2012 still exist?",
+    "Which article first printed the wrong date?"
+  ],
+  "sources": [
+    {
+      "id": "pti",
+      "title": "Deafening sound triggers concern in Jodhpur",
+      "publisher": "PTI via Business Standard",
+      "year": "2012",
+      "url": "https://www.business-standard.com/amp/article/pti-stories/deafening-sound-triggers-concern-in-jodhpur-112121700557_1.html"
+    },
+    {
+      "id": "zee",
+      "title": "7 shocking facts about the December 2012 incident in Jodhpur",
+      "publisher": "Zee News",
+      "year": "",
+      "url": "https://zeenews.india.com/web-stories/lifestyle/7-shocking-facts-about-the-december-2012-incident-in-jodhpur-2767906"
+    },
+    {
+      "id": "scroll",
+      "title": "Bengaluru residents puzzled by mysterious 'boom'",
+      "publisher": "Scroll",
+      "year": "2020",
+      "url": "https://scroll.in/latest/962516/scroll_in"
+    },
+    {
+      "id": "tnm",
+      "title": "Def Min says Bengaluru boom was routine IAF test flight",
+      "publisher": "The News Minute",
+      "year": "2020",
+      "url": "https://www.thenewsminute.com/article/no-aliens-no-avengers-def-min-says-bengaluru-boom-routine-iaf-test-flight-124962"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Skyline of Jodhpur city.jpg",
+      "caption": "Jodhpur from Mehrangarh Fort",
+      "alt": "Blue and white houses of Jodhpur spreading to the horizon"
+    }
+  ],
+  "related": [
+    "kuldhara"
+  ]
+}
