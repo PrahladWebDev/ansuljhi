@@ -16,7 +16,7 @@ export default function Method() {
           <li>A fact needs at least one source. The system refuses to save a file without it.</li>
           <li>“Fact” means the source records it. Sources can be wrong, so the link is always there for you to check.</li>
           <li>When sources disagree, we show the disagreement.</li>
-          <li>We leave out recent crimes. We call someone guilty only when a court convicted them, and we never name a private person as a suspect.</li>
+          <li>We leave out most recent crimes, and handle the few we cover with extra care. We call someone guilty only when a court convicted them, and we never name a private person as a suspect.</li>
           <li>In crime files we leave out graphic details and remember the people who were harmed.</li>
           <li>Research and first drafts are made with AI help. A person reviews a file before it is published.</li>
         </ul>

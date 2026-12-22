@@ -33,6 +33,7 @@ Give this to Claude (chat or the CLI on the VPS) with a topic:
 - `country`: full name in English, such as India or United States. Use International waters for the open sea.
 - `map`: `{ "lat": 26.24, "lng": 73.02 }`, the place most closely tied to the story. Minus is south for `lat` and west for `lng`. Leave `map` out if there is no such place.
 - `state`: the state, province or region. For the open sea, the ocean.
+- `care`: true for suicides, mass deaths or anything that may distress readers. It shows a helpline and turns off votes. Never describe the method.
 - `titleHi`: a Hindi title. Leave it as "" if you are not sure.
 - `year`: one whole number for sorting. Use a minus sign for BCE.
 - `slug` and all ids: small letters, numbers and dashes

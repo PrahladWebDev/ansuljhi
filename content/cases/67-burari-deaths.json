@@ -1,0 +1,224 @@
+{
+  "slug": "burari-deaths",
+  "title": "The Burari family",
+  "titleHi": "बुराड़ी का परिवार",
+  "category": "unsolved",
+  "status": "explained",
+  "care": true,
+  "statusNote": "Investigators found no sign of an outsider. The forensic study called it an accident during a ritual. Some relatives disagreed.",
+  "tags": [
+    "delhi",
+    "family",
+    "2018"
+  ],
+  "place": "Burari, Delhi",
+  "state": "Delhi",
+  "country": "India",
+  "map": {
+    "lat": 28.754,
+    "lng": 77.197
+  },
+  "year": 2018,
+  "yearLabel": "1 July 2018",
+  "art": "threads",
+  "question": "How did a whole family come to be lost in one night?",
+  "summary": "Eleven members of one family, from teenagers to a grandmother, were found dead at their home in north Delhi. Investigators came to believe that nobody in the house had expected to die. This file leaves out how it happened.",
+  "sections": [
+    {
+      "heading": "What is known",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Eleven members of one family were found dead at their home in Burari on 1 July 2018.",
+          "sources": [
+            "zee",
+            "quint"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They included a grandmother, her grown-up children and teenagers.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Police found no sign that anyone had broken in.",
+          "sources": [
+            "scroll"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Some relatives said that someone else must have been involved.",
+          "sources": [
+            "scroll"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The notebooks",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Police found 11 diaries in the house, with notes on rituals.",
+          "sources": [
+            "zee",
+            "scroll"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Investigators said that the notes had gone on for more than ten years, and that one son had written or dictated them.",
+          "sources": [
+            "scroll2"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Investigators thought that the family trusted him completely and expected the ritual to make their lives better.",
+          "sources": [
+            "scroll"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the experts found",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Delhi Police asked for a psychological autopsy. This is a study of people's state of mind before they died, using their notes and talks with those who knew them.",
+          "sources": [
+            "dh",
+            "outlook"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The Central Forensic Science Laboratory reported in September 2018. It called the deaths an accident during a ritual and said that nobody in the family had meant to die.",
+          "sources": [
+            "dh"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "One newspaper first reported the finding differently and said that the family had meant to die. The wording quoted from the report says that they had not.",
+          "sources": [
+            "scroll2",
+            "dh"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1 July 2018",
+      "text": "The family is found.",
+      "sources": [
+        "quint"
+      ]
+    },
+    {
+      "date": "July 2018",
+      "text": "Police ask for a psychological autopsy.",
+      "sources": [
+        "dh"
+      ]
+    },
+    {
+      "date": "September 2018",
+      "text": "The forensic report is handed over.",
+      "sources": [
+        "dh"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "accident",
+      "name": "An accident during a ritual",
+      "summary": "The family followed instructions that they trusted and did not expect to come to harm.",
+      "for": [
+        "The forensic report reached this view.",
+        "The diaries describe rituals.",
+        "There was no sign of an outsider."
+      ],
+      "against": [
+        "Nobody survived to say what they believed that night."
+      ]
+    },
+    {
+      "id": "outsider",
+      "name": "Someone else was involved",
+      "summary": "Some relatives did not accept the official view.",
+      "for": [
+        "People who knew the family found it hard to believe."
+      ],
+      "against": [
+        "Police found no sign of forced entry or other evidence of it."
+      ]
+    }
+  ],
+  "unanswered": [
+    "Could someone outside the family have noticed and helped in time?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Burari deaths",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Burari_deaths"
+    },
+    {
+      "id": "dh",
+      "title": "Burari deaths not suicide but an accident, says psychological autopsy report",
+      "publisher": "Deccan Herald",
+      "year": "2018",
+      "url": "https://www.deccanherald.com/india/burari-deaths-not-suicide-692739.html"
+    },
+    {
+      "id": "scroll",
+      "title": "Burari deaths: Delhi Police wants psychological autopsy of the 11 family members",
+      "publisher": "Scroll",
+      "year": "2018",
+      "url": "https://scroll.in/latest/888088/scroll_in"
+    },
+    {
+      "id": "scroll2",
+      "title": "Burari deaths: psychological autopsy report",
+      "publisher": "Scroll",
+      "year": "2018",
+      "url": "https://scroll.in/latest/894372/scroll_in"
+    },
+    {
+      "id": "zee",
+      "title": "Burari deaths: psychological autopsy report",
+      "publisher": "Zee News",
+      "year": "2018",
+      "url": "https://zeenews.india.com/india/burari-deaths-not-suicide-but-accident-reveals-psychological-autopsy-report-2141249.html"
+    },
+    {
+      "id": "quint",
+      "title": "Burari deaths: a ritual gone wrong, says forensic report",
+      "publisher": "The Quint",
+      "year": "2018",
+      "url": "https://www.thequint.com/news/india/burari-deaths-not-suicide-accident"
+    },
+    {
+      "id": "outlook",
+      "title": "Burari deaths: accident during ritual, says CFSL report",
+      "publisher": "Outlook",
+      "year": "2018",
+      "url": "https://www.outlookindia.com/national/burari-deaths-family-members-died-due-to-accident-during-ritual-not-suicide-says-forensic-report-news-316549"
+    }
+  ],
+  "images": [],
+  "related": [
+    "dancing-plague"
+  ]
+}
