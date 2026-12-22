@@ -1,0 +1,429 @@
+{
+  "slug": "amelia-earhart",
+  "title": "The last flight of Amelia Earhart",
+  "titleHi": "अमेलिया इयरहार्ट की आख़िरी उड़ान",
+  "category": "unsolved",
+  "status": "open",
+  "statusNote": "Most likely lost at sea near Howland Island. No wreck has been found.",
+  "tags": [
+    "aviation",
+    "pacific",
+    "search"
+  ],
+  "place": "Near Howland Island",
+  "state": "Pacific Ocean",
+  "country": "International waters",
+  "year": 1937,
+  "yearLabel": "2 July 1937",
+  "art": "waves",
+  "question": "Where did the most famous pilot in the world come down?",
+  "summary": "Amelia Earhart and Fred Noonan were near the end of a flight around the world when they failed to find a tiny island in the Pacific. A ship heard her voice on the radio. The newest search, in October 2026, didn't find her plane either.",
+  "sections": [
+    {
+      "heading": "The last morning",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "On 2 July 1937 they took off from Lae in New Guinea for Howland Island, over 4,000 km away.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The US ship Itasca was waiting there. It heard her loud and clear, but she couldn't hear its voice messages.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The ship's log says she reported about half an hour of fuel left.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In her last message she gave a line of position, 157 to 337. That line runs roughly north-west to south-east.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The searches",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The official search ran until 19 July 1937. It was the most expensive in US history at that time, and found nothing.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Earhart was declared dead on 5 January 1939.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Sonar searches in 2003 and 2006 covered about 1,200 square miles of sea floor near Howland and found nothing.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2024 a company showed a sonar picture of something shaped like a plane. It turned out to be rock.",
+          "sources": [
+            "cnn25"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Nikumaroro",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 1940 a British officer found 13 human bones on the island of Nikumaroro, then called Gardner Island. The bones have since been lost.",
+          "sources": [
+            "gsnsp"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They were examined in Fiji and described as belonging to a short, stocky man.",
+          "sources": [
+            "yahoo"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "In 2018 Richard Jantz went back to the old measurements. He said they fit Earhart better than 99% of people in a large sample.",
+          "sources": [
+            "gsnsp"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A plane-shaped object in the island's lagoon, called the Taraia Object, was spotted in satellite pictures in 2020. An expedition went to look in October 2026.",
+          "sources": [
+            "cnn26"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Purdue University said the team found no conclusive evidence that it was her plane.",
+          "sources": [
+            "yahoo26",
+            "natgeo"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2 July 1937",
+      "text": "Earhart and Noonan vanish.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "19 July 1937",
+      "text": "The official search ends.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "5 January 1939",
+      "text": "She is declared dead.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1940",
+      "text": "Bones are found on Nikumaroro.",
+      "sources": [
+        "gsnsp"
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "A sonar shape near Howland turns out to be rock.",
+      "sources": [
+        "cnn25"
+      ]
+    },
+    {
+      "date": "October 2026",
+      "text": "The Taraia Object is checked. No plane is confirmed.",
+      "sources": [
+        "yahoo26",
+        "natgeo"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "sea",
+      "name": "They ran out of fuel and sank",
+      "summary": "The plane came down in the ocean near Howland.",
+      "for": [
+        "She had said fuel was low.",
+        "Her radio was loud, so she was probably close.",
+        "It was the US government's conclusion."
+      ],
+      "against": [
+        "No wreck has been found, even after sonar searches."
+      ]
+    },
+    {
+      "id": "castaway",
+      "name": "They landed on Nikumaroro",
+      "summary": "They missed Howland, came down on another island and died as castaways.",
+      "for": [
+        "Supporters say the line she gave passes near the island.",
+        "Bones were found there in 1940."
+      ],
+      "against": [
+        "The bones are lost, so they can't be tested.",
+        "Many expeditions have found no definite link.",
+        "The latest search didn't confirm a plane."
+      ]
+    },
+    {
+      "id": "japan",
+      "name": "Captured by Japan",
+      "summary": "They came down in islands held by Japan and died as prisoners.",
+      "for": [
+        "Some people later said they had seen them."
+      ],
+      "against": [
+        "We found no document or object that supports it."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "amelia",
+        "kind": "person",
+        "label": "Amelia Earhart",
+        "note": "The pilot, trying to fly around the world.",
+        "sources": [
+          "cnn26",
+          "wiki"
+        ]
+      },
+      {
+        "id": "noonan",
+        "kind": "person",
+        "label": "Fred Noonan",
+        "note": "Her navigator.",
+        "sources": [
+          "cnn26"
+        ]
+      },
+      {
+        "id": "howland",
+        "kind": "place",
+        "label": "Howland Island",
+        "note": "The island they were looking for.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "itasca",
+        "kind": "document",
+        "label": "The Itasca's radio log",
+        "note": "Records her last messages.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "niku",
+        "kind": "place",
+        "label": "Nikumaroro",
+        "note": "A coral island with a lagoon.",
+        "sources": [
+          "natgeo"
+        ],
+        "image": "File:Nikumaroro Atoll 2014.jpg"
+      },
+      {
+        "id": "bones",
+        "kind": "object",
+        "label": "The bones of 1940",
+        "note": "Found on Nikumaroro and since lost.",
+        "sources": [
+          "gsnsp",
+          "yahoo"
+        ]
+      },
+      {
+        "id": "taraia",
+        "kind": "object",
+        "label": "The Taraia Object",
+        "note": "Seen in satellite pictures. Checked in October 2026.",
+        "sources": [
+          "cnn26",
+          "natgeo"
+        ]
+      },
+      {
+        "id": "sea",
+        "kind": "theory",
+        "label": "Lost at sea",
+        "note": "The most widely held view.",
+        "sources": []
+      },
+      {
+        "id": "castaway",
+        "kind": "theory",
+        "label": "Castaways",
+        "note": "Still being searched for.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "amelia",
+        "to": "howland",
+        "label": "was flying to",
+        "type": "fact"
+      },
+      {
+        "from": "noonan",
+        "to": "amelia",
+        "label": "flew with",
+        "type": "fact"
+      },
+      {
+        "from": "itasca",
+        "to": "amelia",
+        "label": "records the voice of",
+        "type": "fact"
+      },
+      {
+        "from": "itasca",
+        "to": "sea",
+        "label": "supports",
+        "type": "theory"
+      },
+      {
+        "from": "bones",
+        "to": "niku",
+        "label": "were found on",
+        "type": "fact"
+      },
+      {
+        "from": "taraia",
+        "to": "niku",
+        "label": "lies in the lagoon of",
+        "type": "fact"
+      },
+      {
+        "from": "bones",
+        "to": "castaway",
+        "label": "are used to support",
+        "type": "theory"
+      },
+      {
+        "from": "taraia",
+        "to": "castaway",
+        "label": "failed to confirm",
+        "type": "fact"
+      },
+      {
+        "from": "castaway",
+        "to": "amelia",
+        "label": "would explain the loss of",
+        "type": "theory"
+      },
+      {
+        "from": "sea",
+        "to": "howland",
+        "label": "places the wreck near",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Where is the plane?",
+    "Whose bones were found in 1940, and where are they now?",
+    "Why couldn't she hear the ship's voice messages?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Amelia Earhart",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Amelia_Earhart"
+    },
+    {
+      "id": "natgeo",
+      "title": "The Taraia Object isn't Amelia Earhart's plane. So what is it?",
+      "publisher": "National Geographic",
+      "year": "2026",
+      "url": "https://www.nationalgeographic.com/history/article/amelia-earhart-plane-nikumaroro-taraia-object"
+    },
+    {
+      "id": "cnn26",
+      "title": "Expedition to a remote Pacific island fails to find fresh clues in hunt for Amelia Earhart's plane",
+      "publisher": "CNN",
+      "year": "2026",
+      "url": "https://www.cnn.com/2026/10/19/science/amelia-earhart-plane-pacific-search-hnk"
+    },
+    {
+      "id": "yahoo26",
+      "title": "A new search for Amelia Earhart's plane came up empty",
+      "publisher": "Yahoo News",
+      "year": "2026",
+      "url": "https://www.yahoo.com/news/world/articles/search-amelia-earhart-plane-came-193347938.html"
+    },
+    {
+      "id": "cnn25",
+      "title": "Amelia Earhart mystery: new clues spark expeditions that hinge on rival theories",
+      "publisher": "CNN",
+      "year": "2025",
+      "url": "https://edition.cnn.com/2025/10/28/science/amelia-earhart-mystery-nikumaroro-howland-islands"
+    },
+    {
+      "id": "yahoo",
+      "title": "Search for Amelia Earhart's plane delayed",
+      "publisher": "Yahoo News",
+      "year": "2025",
+      "url": "https://www.yahoo.com/news/articles/search-amelia-earharts-plane-delayed-132422861.html"
+    },
+    {
+      "id": "gsnsp",
+      "title": "Amelia Earhart's disappearance: comparing the top theories",
+      "publisher": "GSNSP",
+      "year": "2026",
+      "url": "https://www.gsnsp.com/amelia-earharts-disappearance"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Nikumaroro Atoll 2014.jpg",
+      "caption": "Nikumaroro from space. The Seven Site is marked on the right",
+      "alt": "Satellite picture of a long, narrow island ringed by white surf, with a green lagoon in the middle"
+    }
+  ],
+  "related": [
+    "bermuda-triangle",
+    "mary-celeste"
+  ]
+}

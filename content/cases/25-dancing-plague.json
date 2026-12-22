@@ -1,0 +1,387 @@
+{
+  "slug": "dancing-plague",
+  "title": "The dancing plague of 1518",
+  "titleHi": "1518 की नाचने वाली महामारी",
+  "category": "unsolved",
+  "status": "disputed",
+  "statusNote": "The dancing is well recorded. The cause is argued, and so are the deaths.",
+  "tags": [
+    "medicine",
+    "history",
+    "crowds"
+  ],
+  "place": "Strasbourg",
+  "state": "Alsace",
+  "country": "France",
+  "year": 1518,
+  "yearLabel": "July to September 1518",
+  "art": "threads",
+  "question": "What made hundreds of people in one city dance until they collapsed?",
+  "summary": "A woman began dancing in a Strasbourg street in July 1518 and couldn't stop. Within weeks, as many as 400 people had joined her. The council's first cure was more dancing.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "It began in mid-July 1518 with one woman. Four of the six chronicles call her Frau Troffea.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Accounts disagree on how long she danced. Some say four to six days, others about a week.",
+          "sources": [
+            "pdr",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Within days more than 30 people were dancing. By August it was between 50 and 400, depending on the source.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Strasbourg was then in the Holy Roman Empire. It is now in France.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The cure that failed",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Doctors said the dancers should dance it out. The council opened halls and hired musicians and strong men to keep them upright.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It got worse. The council then banned dancing and music in public.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The dancers were taken to a shrine of Saint Vitus, where they were given red shoes and prayed over.",
+          "sources": [
+            "wiki",
+            "pdr"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "By September it had faded.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Did people die?",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "Later accounts say as many as 15 people died each day at the worst point.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The city's own records from the time don't mention any deaths.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "The line that hundreds danced themselves to death is repeated everywhere. Nobody knows the true number, or if there was one.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "14 July 1518",
+      "text": "Frau Troffea starts to dance.",
+      "sources": [
+        "wiki",
+        "pdr"
+      ]
+    },
+    {
+      "date": "Late July 1518",
+      "text": "More than 30 people have joined. The council hires musicians.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "August 1518",
+      "text": "Up to 400 people are dancing.",
+      "sources": [
+        "wiki",
+        "popsci"
+      ]
+    },
+    {
+      "date": "September 1518",
+      "text": "The outbreak ends.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "About 1526",
+      "text": "The doctor Paracelsus comes to Strasbourg and studies the case.",
+      "sources": [
+        "pdr"
+      ]
+    },
+    {
+      "date": "1950s",
+      "text": "Eugene Backman suggests poisoned grain.",
+      "sources": [
+        "natgeo"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "stress",
+      "name": "Mass psychogenic illness",
+      "summary": "Hunger, disease and fear of a saint's curse pushed people into a trance, and it spread.",
+      "for": [
+        "The region had just been through famine and disease.",
+        "People believed Saint Vitus could punish them with dancing.",
+        "There had been similar outbreaks along the Rhine."
+      ],
+      "against": [
+        "It can't be tested five hundred years later."
+      ]
+    },
+    {
+      "id": "ergot",
+      "name": "Poisoned rye bread",
+      "summary": "A fungus on rye, called ergot, caused fits and visions.",
+      "for": [
+        "Ergot can cause spasms and hallucinations."
+      ],
+      "against": [
+        "Poisoned people would be unlikely to dance for days.",
+        "Not everyone would react in the same way.",
+        "Outbreaks also happened where rye wasn't the main food."
+      ]
+    },
+    {
+      "id": "curse",
+      "name": "The anger of Saint Vitus",
+      "summary": "People at the time believed the dancers were cursed or possessed.",
+      "for": [
+        "It is what many of the dancers themselves may have believed."
+      ],
+      "against": [
+        "It explains their fear, but not the cause."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "troffea",
+        "kind": "person",
+        "label": "Frau Troffea",
+        "note": "The first dancer, in most accounts.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "dance",
+        "kind": "event",
+        "label": "The dancing",
+        "note": "Lasted from July to September 1518.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:The dancing mania, by Hondius Wellcome M0013485.jpg"
+      },
+      {
+        "id": "council",
+        "kind": "document",
+        "label": "The council's orders",
+        "note": "First more dancing, then a ban.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "music",
+        "kind": "object",
+        "label": "Hired musicians",
+        "note": "Paid to help the dancers dance it out.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "shrine",
+        "kind": "place",
+        "label": "The shrine of Saint Vitus",
+        "note": "Where the dancers were taken to be healed.",
+        "sources": [
+          "wiki",
+          "pdr"
+        ]
+      },
+      {
+        "id": "paracelsus",
+        "kind": "person",
+        "label": "Paracelsus",
+        "note": "A doctor who looked into it eight years later.",
+        "sources": [
+          "pdr"
+        ]
+      },
+      {
+        "id": "deaths",
+        "kind": "document",
+        "label": "The missing deaths",
+        "note": "City records from the time mention none.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "stress",
+        "kind": "theory",
+        "label": "Mass psychogenic illness",
+        "note": "The most widely accepted idea.",
+        "sources": []
+      },
+      {
+        "id": "ergot",
+        "kind": "theory",
+        "label": "Poisoned rye",
+        "note": "Popular, but disputed.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "troffea",
+        "to": "dance",
+        "label": "started",
+        "type": "fact"
+      },
+      {
+        "from": "council",
+        "to": "music",
+        "label": "paid for",
+        "type": "fact"
+      },
+      {
+        "from": "music",
+        "to": "dance",
+        "label": "failed to stop",
+        "type": "fact"
+      },
+      {
+        "from": "shrine",
+        "to": "dance",
+        "label": "is linked to the end of",
+        "type": "fact"
+      },
+      {
+        "from": "paracelsus",
+        "to": "troffea",
+        "label": "wrote about",
+        "type": "fact"
+      },
+      {
+        "from": "deaths",
+        "to": "dance",
+        "label": "casts doubt on stories about",
+        "type": "fact"
+      },
+      {
+        "from": "stress",
+        "to": "dance",
+        "label": "may explain",
+        "type": "theory"
+      },
+      {
+        "from": "ergot",
+        "to": "dance",
+        "label": "might explain",
+        "type": "theory"
+      },
+      {
+        "from": "shrine",
+        "to": "stress",
+        "label": "fits the beliefs behind",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Did anyone actually die?",
+    "Why did outbreaks like this stop?",
+    "Was Frau Troffea ill?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Dancing plague of 1518",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
+    },
+    {
+      "id": "pdr",
+      "title": "The dancing plague of 1518",
+      "publisher": "The Public Domain Review",
+      "year": "2018",
+      "url": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
+    },
+    {
+      "id": "natgeo",
+      "title": "The dancing plague of 1518",
+      "publisher": "National Geographic",
+      "year": "",
+      "url": "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania"
+    },
+    {
+      "id": "popsci",
+      "title": "The mysterious dancing plague that killed people in 1518",
+      "publisher": "Popular Science",
+      "year": "",
+      "url": "https://www.popsci.com/science/dancing-plague-medieval-strasbourg/"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:The dancing mania, by Hondius Wellcome M0013485.jpg",
+      "caption": "Dancing mania, engraved by Hondius in 1642. This was made long after 1518 and doesn't show Strasbourg",
+      "alt": "Engraving of two women leaning back in distress, each held up by two men, beside a stream with a bridge"
+    }
+  ],
+  "related": [
+    "delhi-monkey-man",
+    "shanti-devi"
+  ]
+}

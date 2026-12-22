@@ -1,0 +1,430 @@
+{
+  "slug": "bhangarh-fort",
+  "title": "Bhangarh, the fort that shuts at sunset",
+  "titleHi": "भानगढ़ का क़िला",
+  "category": "paranormal",
+  "status": "explained",
+  "statusNote": "War, decline and famine explain the empty town. No evidence of a haunting has been shown.",
+  "tags": [
+    "ghost town",
+    "legend",
+    "rajasthan"
+  ],
+  "place": "Alwar district",
+  "state": "Rajasthan",
+  "country": "India",
+  "year": 1783,
+  "yearLabel": "Built 1573, empty since 1783",
+  "art": "ruins",
+  "question": "Why did a whole town empty out, and why is nobody allowed in after dark?",
+  "summary": "Bhangarh is often called the most haunted place in India. A government sign bans entry between sunset and sunrise. Two different curses are said to have killed the town. The records point to politics and hunger.",
+  "sections": [
+    {
+      "heading": "What is recorded",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The fort was built in 1573 by the ruler of Amber for his younger son, Madho Singh. His other son, Man Singh, was a general of Emperor Akbar.",
+          "sources": [
+            "shethe",
+            "inditales"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 1720 Jai Singh II took Bhangarh into his own state by force. The population shrank after that.",
+          "sources": [
+            "ancient"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The town has been uninhabited since the famine of 1783.",
+          "sources": [
+            "wiki",
+            "ancient"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The Archaeological Survey of India looks after the ruins. It carried out repairs in 2009.",
+          "sources": [
+            "floss"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The two curses",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "In one story, a holy man named Balu Nath lived here. He said no building could throw its shadow on his home. One did, and the town was doomed.",
+          "sources": [
+            "inditales",
+            "atlasw"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "In the other, a tantrik named Singhiya wanted the princess Ratnavati and tried to win her by magic. He failed, and cursed Bhangarh.",
+          "sources": [
+            "ancient",
+            "tribune"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "The story goes on that a battle with nearby Ajabgarh came soon after, and that Ratnavati died in it.",
+          "sources": [
+            "ancient"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "The two stories blame different men for different reasons. We found no record from the time that supports either.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "heading": "The sign",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "A sign put up by the Archaeological Survey bans entry before sunrise and after sunset, and warns of legal action.",
+          "sources": [
+            "floss"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The wording that is quoted in translation doesn't mention ghosts.",
+          "sources": [
+            "floss"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Some travel guides say the rule exists because of the ghosts. Another says it followed fatal accidents involving visitors.",
+          "sources": [
+            "atlas",
+            "trip"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "The ruins stand among hills close to Sariska National Park. Broken steps, open drops and wild animals are reasons enough to keep people out at night.",
+          "sources": [
+            "tribune"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1573",
+      "text": "The fort is built for Madho Singh.",
+      "sources": [
+        "shethe",
+        "inditales"
+      ]
+    },
+    {
+      "date": "1720",
+      "text": "Jai Singh II takes Bhangarh by force.",
+      "sources": [
+        "ancient"
+      ]
+    },
+    {
+      "date": "1783",
+      "text": "A famine empties what is left of the town.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "The Archaeological Survey restores parts of the site.",
+      "sources": [
+        "floss"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "decline",
+      "name": "War, decline and famine",
+      "summary": "The town lost its importance, then its people, and the famine of 1783 finished it.",
+      "for": [
+        "The takeover of 1720 and the famine of 1783 are both recorded.",
+        "The population was already falling before the famine."
+      ],
+      "against": [
+        "The records we found don't say where the last families went."
+      ]
+    },
+    {
+      "id": "curse",
+      "name": "A curse",
+      "summary": "A holy man or a rejected tantrik doomed the town.",
+      "for": [
+        "The stories are old, detailed and still told by people living nearby."
+      ],
+      "against": [
+        "The two versions contradict each other.",
+        "We found no record from the time."
+      ]
+    },
+    {
+      "id": "haunted",
+      "name": "The ruins are haunted",
+      "summary": "Spirits walk in Bhangarh after dark, which is why the gates are shut.",
+      "for": [
+        "Many people living nearby believe it."
+      ],
+      "against": [
+        "Nobody has shown evidence that can be checked.",
+        "The sign gives hours, not ghosts."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "fort",
+        "kind": "place",
+        "label": "Bhangarh",
+        "note": "A walled town with a palace, temples and a market. Empty since 1783.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Ruins of Bhangarh fort.jpg"
+      },
+      {
+        "id": "madho",
+        "kind": "person",
+        "label": "Madho Singh",
+        "note": "The younger son the fort was built for in 1573.",
+        "sources": [
+          "inditales"
+        ]
+      },
+      {
+        "id": "jai",
+        "kind": "event",
+        "label": "The takeover of 1720",
+        "note": "Jai Singh II joined Bhangarh to his state by force.",
+        "sources": [
+          "ancient"
+        ]
+      },
+      {
+        "id": "famine",
+        "kind": "event",
+        "label": "The famine of 1783",
+        "note": "After it, nobody lived here.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "sign",
+        "kind": "document",
+        "label": "The night ban",
+        "note": "The Archaeological Survey's sign. No entry between sunset and sunrise.",
+        "sources": [
+          "floss"
+        ]
+      },
+      {
+        "id": "balu",
+        "kind": "person",
+        "label": "Balu Nath",
+        "note": "The holy man of the first legend. His home was not to be touched by a shadow.",
+        "sources": [
+          "inditales",
+          "atlasw"
+        ]
+      },
+      {
+        "id": "singhiya",
+        "kind": "person",
+        "label": "Singhiya",
+        "note": "The tantrik of the second legend, who wanted the princess.",
+        "sources": [
+          "ancient"
+        ]
+      },
+      {
+        "id": "ratna",
+        "kind": "person",
+        "label": "Princess Ratnavati",
+        "note": "At the centre of the second legend.",
+        "sources": [
+          "ancient",
+          "tribune"
+        ]
+      },
+      {
+        "id": "curse",
+        "kind": "theory",
+        "label": "A curse",
+        "note": "Two stories, two culprits, no record from the time.",
+        "sources": []
+      },
+      {
+        "id": "decline",
+        "kind": "theory",
+        "label": "War and hunger",
+        "note": "The explanation the dates support.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "fort",
+        "to": "madho",
+        "label": "was built for",
+        "type": "fact"
+      },
+      {
+        "from": "jai",
+        "to": "fort",
+        "label": "took away the independence of",
+        "type": "fact"
+      },
+      {
+        "from": "famine",
+        "to": "fort",
+        "label": "emptied",
+        "type": "fact"
+      },
+      {
+        "from": "sign",
+        "to": "fort",
+        "label": "closes at night",
+        "type": "fact"
+      },
+      {
+        "from": "balu",
+        "to": "curse",
+        "label": "is blamed for",
+        "type": "witness"
+      },
+      {
+        "from": "singhiya",
+        "to": "curse",
+        "label": "is also blamed for",
+        "type": "witness"
+      },
+      {
+        "from": "singhiya",
+        "to": "ratna",
+        "label": "is said to have wanted",
+        "type": "witness"
+      },
+      {
+        "from": "jai",
+        "to": "decline",
+        "label": "supports",
+        "type": "theory"
+      },
+      {
+        "from": "famine",
+        "to": "decline",
+        "label": "supports",
+        "type": "theory"
+      },
+      {
+        "from": "curse",
+        "to": "fort",
+        "label": "is said to have doomed",
+        "type": "witness"
+      }
+    ]
+  },
+  "unanswered": [
+    "Where did the last families go?",
+    "When were the two curse stories first written down?",
+    "Was Ratnavati a real person?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Bhangarh",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://www.wikipedia.org/wiki/Bhangarh"
+    },
+    {
+      "id": "ancient",
+      "title": "Mysterious ancient ghost city of Bhangarh and the curse of the holy magician",
+      "publisher": "Ancient Pages",
+      "year": "2015",
+      "url": "https://ancientpages.com/2015/09/22/mysterious-ancient-ghost-city-of-bhangarh-and-the-curse-of-the-holy-magician"
+    },
+    {
+      "id": "floss",
+      "title": "India's haunted fort",
+      "publisher": "Mental Floss",
+      "year": "",
+      "url": "https://www.mentalfloss.com/article/70543/indias-haunted-fort"
+    },
+    {
+      "id": "inditales",
+      "title": "Bhangarh Fort",
+      "publisher": "Inditales",
+      "year": "",
+      "url": "https://inditales.com/?p=18908"
+    },
+    {
+      "id": "tribune",
+      "title": "House of horrors",
+      "publisher": "The Tribune",
+      "year": "",
+      "url": "https://m.tribuneindia.com/article/house-of-horrors/693838"
+    },
+    {
+      "id": "shethe",
+      "title": "Bhangarh Fort, a haunted beauty",
+      "publisher": "SheThePeople",
+      "year": "",
+      "url": "https://www.shethepeople.tv/home-top-video/travelher-bhangarh-fort-haunted-beauty"
+    },
+    {
+      "id": "atlasw",
+      "title": "Is Bhangarh Fort really haunted?",
+      "publisher": "WorldAtlas",
+      "year": "",
+      "url": "https://worldatlas.com/articles/is-bhangarh-fort-really-haunted.html"
+    },
+    {
+      "id": "atlas",
+      "title": "Bhangarh Fort",
+      "publisher": "Atlas Obscura",
+      "year": "",
+      "url": "https://www.atlasobscura.com/places/bhangarh-fort"
+    },
+    {
+      "id": "trip",
+      "title": "The story of Bhangarh Fort, India's most notorious haunted site",
+      "publisher": "Culture Trip",
+      "year": "",
+      "url": "https://theculturetrip.com/india/articles/the-story-of-bhangarh-fort-indias-most-notorious-haunted-site"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Ruins of Bhangarh fort.jpg",
+      "caption": "Roofless buildings at Bhangarh, by day",
+      "alt": "Broken stone walls and arches around a courtyard full of rubble, with a few visitors and green hills behind"
+    }
+  ],
+  "related": [
+    "kuldhara",
+    "roanoke"
+  ]
+}

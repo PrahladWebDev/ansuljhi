@@ -1,0 +1,408 @@
+{
+  "slug": "indus-script",
+  "title": "The Indus script",
+  "titleHi": "सिंधु लिपि",
+  "category": "ancient",
+  "status": "open",
+  "statusNote": "Over 100 attempts have been published. None is accepted.",
+  "tags": [
+    "writing",
+    "harappa",
+    "undeciphered"
+  ],
+  "place": "The Indus Valley",
+  "state": "Punjab, Sindh and Gujarat",
+  "country": "India and Pakistan",
+  "year": -2600,
+  "yearLabel": "About 2600 to 1900 BCE",
+  "art": "threads",
+  "question": "What did the people of Harappa write, and in which language?",
+  "summary": "One of the world's first great city cultures left thousands of tiny inscriptions, most about five signs long. Nobody can read them. Some scholars doubt it is writing at all. Tamil Nadu has offered a million dollars for the answer.",
+  "sections": [
+    {
+      "heading": "What we have",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The script was in full use from about 2600 to 1900 BCE. Early examples go back to about 2800 BCE.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "About 5,000 inscriptions have been reported, many on small stone seals with an animal below the signs.",
+          "sources": [
+            "wiki",
+            "iflscience"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "An average text has only about five signs. The longest has 34.",
+          "sources": [
+            "mymodern",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Lists of the signs run from about 400 to nearly 700, because scholars disagree on which ones are the same.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Most scholars think it was read from right to left.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why it is so hard",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "No text has been found that gives the same words in a known script, as the Rosetta Stone did for Egypt.",
+          "sources": [
+            "smith"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Nobody knows which language its writers spoke.",
+          "sources": [
+            "natgeo"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Researchers don't yet know if a sign stands for a whole word or part of one.",
+          "sources": [
+            "smith"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Sixty-seven signs do 80% of the work. More than a hundred appear only once.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The arguments",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "Many scholars favour an early Dravidian language, the family that includes Tamil. One of them, Iravatham Mahadevan, said he had proof of this but not a full reading.",
+          "sources": [
+            "wiki",
+            "natgeo"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Others have proposed an early form of Sanskrit. Critics say the signs lack the word endings that Sanskrit needs.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "In 2004 three researchers argued it isn't writing. They pointed to how short the texts are and how many signs are rare.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2009 a computer study found that the order of the signs behaves much like language. Its authors said that alone is not proof.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A study of pottery in Tamil Nadu found marks that look like about 60% of the signs. It compared shapes, not meanings.",
+          "sources": [
+            "smith"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "About 2600 BCE",
+      "text": "The script is in full use.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "About 1900 BCE",
+      "text": "The main period of use ends.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1875",
+      "text": "The first seal is published, drawn by Alexander Cunningham.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1977",
+      "text": "Mahadevan publishes a list of 419 signs.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2004",
+      "text": "Three researchers argue it isn't writing.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "January 2025",
+      "text": "Tamil Nadu offers one million dollars for a reading that experts accept.",
+      "sources": [
+        "smith"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "dravidian",
+      "name": "An early Dravidian language",
+      "summary": "The people of the cities spoke a language related to Tamil.",
+      "for": [
+        "Leading scholars such as Yuri Knorozov, Asko Parpola and Iravatham Mahadevan have supported it.",
+        "Mahadevan proposed a meaning for one phrase of four signs."
+      ],
+      "against": [
+        "No reading has been confirmed."
+      ]
+    },
+    {
+      "id": "sanskrit",
+      "name": "An early Indo-Aryan language",
+      "summary": "The signs write an early relative of Sanskrit.",
+      "for": [
+        "Several decipherments have been published."
+      ],
+      "against": [
+        "Reviewers found them subjective.",
+        "The signs don't show the word endings Sanskrit uses."
+      ]
+    },
+    {
+      "id": "symbols",
+      "name": "Not writing at all",
+      "summary": "The signs are emblems, such as names of families, gods or offices.",
+      "for": [
+        "The texts are extremely short.",
+        "Many signs appear only once."
+      ],
+      "against": [
+        "The signs follow an order, as language does.",
+        "Other scholars say the main arguments can be answered."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "seals",
+        "kind": "object",
+        "label": "The seals",
+        "note": "Small carved stones, most with an animal and a line of signs.",
+        "sources": [
+          "iflscience",
+          "wiki"
+        ],
+        "image": "File:IndusValleySeals.JPG"
+      },
+      {
+        "id": "harappa",
+        "kind": "place",
+        "label": "Harappa and Mohenjo-daro",
+        "note": "The great cities of the Indus civilisation.",
+        "sources": [
+          "smith"
+        ]
+      },
+      {
+        "id": "short",
+        "kind": "document",
+        "label": "Five signs long",
+        "note": "The average text. The longest has 34.",
+        "sources": [
+          "mymodern"
+        ]
+      },
+      {
+        "id": "cunningham",
+        "kind": "person",
+        "label": "Alexander Cunningham",
+        "note": "Drew the first seal to be published, in 1875.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "mahadevan",
+        "kind": "person",
+        "label": "Iravatham Mahadevan",
+        "note": "Listed 419 signs in 1977.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "entropy",
+        "kind": "document",
+        "label": "The 2009 computer study",
+        "note": "Measured how predictable the order of the signs is.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "prize",
+        "kind": "event",
+        "label": "The million-dollar prize",
+        "note": "Offered by Tamil Nadu in January 2025.",
+        "sources": [
+          "smith"
+        ]
+      },
+      {
+        "id": "dravidian",
+        "kind": "theory",
+        "label": "A Dravidian language",
+        "note": "Backed by several leading scholars.",
+        "sources": []
+      },
+      {
+        "id": "symbols",
+        "kind": "theory",
+        "label": "Not writing at all",
+        "note": "Argued in 2004, and disputed since.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "seals",
+        "to": "harappa",
+        "label": "were used in",
+        "type": "fact"
+      },
+      {
+        "from": "short",
+        "to": "seals",
+        "label": "describes the text on",
+        "type": "fact"
+      },
+      {
+        "from": "cunningham",
+        "to": "seals",
+        "label": "made the first published drawing of the",
+        "type": "fact"
+      },
+      {
+        "from": "mahadevan",
+        "to": "dravidian",
+        "label": "argued for",
+        "type": "theory"
+      },
+      {
+        "from": "entropy",
+        "to": "symbols",
+        "label": "counts against",
+        "type": "theory"
+      },
+      {
+        "from": "short",
+        "to": "symbols",
+        "label": "is the main argument for",
+        "type": "theory"
+      },
+      {
+        "from": "prize",
+        "to": "seals",
+        "label": "is for reading the",
+        "type": "fact"
+      },
+      {
+        "from": "mahadevan",
+        "to": "seals",
+        "label": "listed the signs on the",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "Which language, if any, do the signs record?",
+    "Did the people write longer texts on cloth or leaves that rotted away?",
+    "How many different signs are there really?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Indus script",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Indus_script"
+    },
+    {
+      "id": "smith",
+      "title": "Officials are offering $1 million to anyone who can decode this ancient script",
+      "publisher": "Smithsonian Magazine",
+      "year": "2025",
+      "url": "https://www.smithsonianmag.com/smart-news/officials-are-offering-1-million-to-anyone-who-can-decode-this-ancient-script-180985922/"
+    },
+    {
+      "id": "natgeo",
+      "title": "Can AI crack the code to the Indus script?",
+      "publisher": "National Geographic",
+      "year": "",
+      "url": "https://www.nationalgeographic.com/history/article/indus-script-ai-debate"
+    },
+    {
+      "id": "mymodern",
+      "title": "Indian official offers $1 million reward to anyone who can decode an ancient script",
+      "publisher": "My Modern Met",
+      "year": "2025",
+      "url": "https://mymodernmet.com/indus-script-reward/"
+    },
+    {
+      "id": "iflscience",
+      "title": "$1 million prize offered to whoever deciphers this 5,000-year-old script",
+      "publisher": "IFLScience",
+      "year": "2025",
+      "url": "https://www.iflscience.com/1-million-prize-offered-to-whoever-deciphers-this-5000-year-old-script-77790"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:IndusValleySeals.JPG",
+      "caption": "Seals beside modern impressions of them",
+      "alt": "Rows of small square carved seals in a museum case showing bulls, an elephant and one-horned animals under lines of signs"
+    }
+  ],
+  "related": [
+    "voynich-manuscript",
+    "dwarka"
+  ]
+}

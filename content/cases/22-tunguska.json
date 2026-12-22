@@ -1,0 +1,408 @@
+{
+  "slug": "tunguska",
+  "title": "The Tunguska explosion",
+  "titleHi": "तुंगुस्का विस्फोट",
+  "category": "sky",
+  "status": "disputed",
+  "statusNote": "Something from space blew up in the air. Asteroid or comet is still argued.",
+  "tags": [
+    "asteroid",
+    "siberia",
+    "explosion"
+  ],
+  "place": "Near the Podkamennaya Tunguska River, Siberia",
+  "state": "Krasnoyarsk Krai",
+  "country": "Russia",
+  "year": 1908,
+  "yearLabel": "30 June 1908",
+  "art": "rings",
+  "question": "What flattened a Siberian forest and left no crater?",
+  "summary": "Early one summer morning in 1908, a blast knocked down forest across more than 2,000 square kilometres. When scientists finally got there 19 years later, they looked for a crater. There wasn't one.",
+  "sections": [
+    {
+      "heading": "The morning",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "It happened at about 7:14 a.m. local time on 30 June 1908.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "About 2,150 square km of forest was flattened.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Almost nobody lived there. Up to three people may have died.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "A man named Semenov told investigators that the sky split and fire appeared above the forest. He felt great heat, and was then thrown by a blast.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The search",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Leonid Kulik led the first scientific expedition to the spot in 1927.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He expected a crater. He found an area about 8 km wide where scorched trees still stood upright, stripped of their branches.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Further out, the trees lay flat and pointed away from the centre.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2007 an Italian team suggested that nearby Lake Cheko was a crater from a fragment. A Russian study in 2017 said the lake is at least 280 years old, which is too old.",
+          "sources": [
+            "gasperini",
+            "rogozin",
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How big was it?",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Estimates of its force have ranged from 3 to 50 megatons of TNT.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The often repeated figure of 80 million fallen trees is probably too high.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Most scientists think a stony asteroid about 50 to 60 metres across burst several kilometres up, so nothing large reached the ground.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Stories about crashed spacecraft and secret weapons are popular. We found no physical evidence for either.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "30 June 1908",
+      "text": "The explosion.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2 July 1908",
+      "text": "A Siberian newspaper prints one of the first accounts.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1927",
+      "text": "Kulik reaches the site and finds no crater.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1930",
+      "text": "Kulik's expedition records Semenov's account. The British scientist F. J. W. Whipple suggests a comet.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2001",
+      "text": "A study of possible orbits finds an asteroid more likely than a comet.",
+      "sources": [
+        "farinella",
+        "wiki"
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "A new paper suggests a large iron asteroid that skimmed past.",
+      "sources": [
+        "khrennikov",
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "asteroid",
+      "name": "A stony asteroid burst in the air",
+      "summary": "A rock about 50 to 60 m wide broke up before it hit the ground.",
+      "for": [
+        "It explains the standing trees at the centre and the missing crater.",
+        "A 2001 study of orbits put the chance of an asteroid at 83%."
+      ],
+      "against": [
+        "No large piece has been found."
+      ]
+    },
+    {
+      "id": "comet",
+      "name": "A piece of a comet",
+      "summary": "A lump of ice and dust exploded and left almost nothing behind.",
+      "for": [
+        "It would explain why there are no large fragments."
+      ],
+      "against": [
+        "A fragile comet may have broken up too high to do this damage."
+      ]
+    },
+    {
+      "id": "graze",
+      "name": "An iron asteroid that flew on",
+      "summary": "A body up to 200 m wide passed through the air and went back into space.",
+      "for": [
+        "It would explain why nothing was found."
+      ],
+      "against": [
+        "It is a computer model from 2020, not yet widely accepted."
+      ]
+    },
+    {
+      "id": "gas",
+      "name": "Gas from underground",
+      "summary": "About 10 million tonnes of natural gas escaped and exploded.",
+      "for": [
+        "No crater or meteorite is needed."
+      ],
+      "against": [
+        "People reported something in the sky.",
+        "Few scientists support it."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "blast",
+        "kind": "event",
+        "label": "The explosion",
+        "note": "30 June 1908, about 7:14 in the morning.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "trees",
+        "kind": "object",
+        "label": "The fallen forest",
+        "note": "2,150 square km. The trees point away from the centre.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Tunguska fallen trees.jpg"
+      },
+      {
+        "id": "semenov",
+        "kind": "person",
+        "label": "S. Semenov",
+        "note": "Said the sky split and fire appeared above the forest.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "kulik",
+        "kind": "person",
+        "label": "Leonid Kulik",
+        "note": "Led the 1927 expedition.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "nocrater",
+        "kind": "place",
+        "label": "No crater",
+        "note": "Standing, scorched trees at the centre instead.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "cheko",
+        "kind": "place",
+        "label": "Lake Cheko",
+        "note": "Proposed as a crater in 2007. Probably too old.",
+        "sources": [
+          "gasperini",
+          "rogozin"
+        ]
+      },
+      {
+        "id": "orbits",
+        "kind": "document",
+        "label": "The 2001 orbit study",
+        "note": "83% asteroid, 17% comet.",
+        "sources": [
+          "farinella",
+          "wiki"
+        ]
+      },
+      {
+        "id": "asteroid",
+        "kind": "theory",
+        "label": "An asteroid",
+        "note": "The leading explanation.",
+        "sources": []
+      },
+      {
+        "id": "comet",
+        "kind": "theory",
+        "label": "A comet",
+        "note": "First proposed in 1930.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "blast",
+        "to": "trees",
+        "label": "flattened",
+        "type": "fact"
+      },
+      {
+        "from": "semenov",
+        "to": "blast",
+        "label": "described",
+        "type": "witness"
+      },
+      {
+        "from": "kulik",
+        "to": "trees",
+        "label": "studied",
+        "type": "fact"
+      },
+      {
+        "from": "kulik",
+        "to": "nocrater",
+        "label": "was surprised by",
+        "type": "fact"
+      },
+      {
+        "from": "nocrater",
+        "to": "asteroid",
+        "label": "fits an air burst of",
+        "type": "theory"
+      },
+      {
+        "from": "orbits",
+        "to": "asteroid",
+        "label": "favours",
+        "type": "theory"
+      },
+      {
+        "from": "orbits",
+        "to": "comet",
+        "label": "makes less likely",
+        "type": "theory"
+      },
+      {
+        "from": "comet",
+        "to": "blast",
+        "label": "might also explain",
+        "type": "theory"
+      },
+      {
+        "from": "cheko",
+        "to": "asteroid",
+        "label": "was once linked to",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Why has no large fragment been found?",
+    "How often does something this size hit the Earth?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Tunguska event",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Tunguska_event"
+    },
+    {
+      "id": "farinella",
+      "title": "Probable asteroidal origin of the Tunguska Cosmic Body",
+      "publisher": "Astronomy and Astrophysics",
+      "year": "2001",
+      "url": "https://doi.org/10.1051/0004-6361:20011054"
+    },
+    {
+      "id": "gasperini",
+      "title": "Paper on Lake Cheko as a possible impact crater",
+      "publisher": "Terra Nova",
+      "year": "2009",
+      "url": "https://doi.org/10.1111/j.1365-3121.2009.00906.x"
+    },
+    {
+      "id": "rogozin",
+      "title": "Study of the age of Lake Cheko",
+      "publisher": "Doklady Earth Sciences",
+      "year": "2017",
+      "url": "https://doi.org/10.1134/S1028334X17100269"
+    },
+    {
+      "id": "khrennikov",
+      "title": "On the possibility of through passage of asteroid bodies across the Earth's atmosphere",
+      "publisher": "Monthly Notices of the Royal Astronomical Society",
+      "year": "2020",
+      "url": "https://doi.org/10.1093/mnras/staa329"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Tunguska fallen trees.jpg",
+      "caption": "A plot of the directions in which the trees fell",
+      "alt": "A grid covered with hundreds of short green lines spreading outward from a red dot near the centre"
+    }
+  ],
+  "related": [
+    "wow-signal",
+    "kerala-red-rain"
+  ]
+}

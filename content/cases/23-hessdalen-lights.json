@@ -1,0 +1,409 @@
+{
+  "slug": "hessdalen-lights",
+  "title": "The Hessdalen lights",
+  "titleHi": "हेसडालेन की रोशनियाँ",
+  "category": "sky",
+  "status": "open",
+  "statusNote": "Some sightings were planes, stars or headlights. The rest have no agreed cause.",
+  "tags": [
+    "lights",
+    "norway",
+    "field study"
+  ],
+  "place": "Hessdalen valley",
+  "state": "Trøndelag",
+  "country": "Norway",
+  "year": 1981,
+  "yearLabel": "From December 1981",
+  "art": "peak",
+  "question": "What are the lights that researchers have chased in one Norwegian valley for over forty years?",
+  "summary": "In the early 1980s, people in a small valley saw strange lights up to 20 times a week. Engineers came with radar, cameras and a laser. They recorded the lights, and wrote that they had not found out what they were.",
+  "sections": [
+    {
+      "heading": "What people see",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The lights appear in a stretch of valley about 12 km long. They are usually white, yellow or red.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "People say they hover, sway slowly or shoot off. Some last seconds, others more than an hour.",
+          "sources": [
+            "wiki",
+            "historic"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Between December 1981 and mid-1984 there were 15 to 20 sightings a week. By 2010 it was 10 to 20 a year.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Unusual lights had been reported in the area since the 1930s.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The 1984 field study",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "From 21 January to 26 February 1984, a team led by the engineer Erling Strand watched the valley in the cold with instruments.",
+          "sources": [
+            "historic"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They logged 188 reports. They kept 53 as possible examples, and set aside the rest as too weak or too easily explained.",
+          "sources": [
+            "historic",
+            "egu"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Radar made 36 recordings. Only three of those were probably also seen by eye.",
+          "sources": [
+            "historic"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They pointed a laser at flashing lights nine times. Eight times, the team recorded a reaction.",
+          "sources": [
+            "historic"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Their report said they had not found out what the phenomenon was.",
+          "sources": [
+            "historic"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The explanations",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Some sightings have been identified as aircraft, car headlights, stars or planets, and mirages.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "One idea is glowing dust, charged up by radon gas from the ground.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Another treats the valley as a natural battery. The rocks on each side act as the two ends, and the river joins them.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The Norwegian scientist Bjørn Samset said he had seen no convincing calculations, and that the two sides are too far apart for a battery.",
+          "sources": [
+            "historic"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "The sceptical writer Brian Dunning argues that the true cause is much simpler than the exotic theories.",
+          "sources": [
+            "skeptoid"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "The lights are often listed as UFOs. We found nothing that shows a craft or a pilot.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1930s",
+      "text": "The first reports of strange lights.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "December 1981",
+      "text": "Sightings rise sharply.",
+      "sources": [
+        "wiki",
+        "historic"
+      ]
+    },
+    {
+      "date": "1983",
+      "text": "Project Hessdalen is set up.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "January to February 1984",
+      "text": "Five weeks of measurements.",
+      "sources": [
+        "historic",
+        "egu"
+      ]
+    },
+    {
+      "date": "August 1998",
+      "text": "An automatic camera station starts work.",
+      "sources": [
+        "egu"
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "The natural battery idea is proposed.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "ordinary",
+      "name": "Planes, cars and stars",
+      "summary": "People are seeing ordinary lights under unusual conditions.",
+      "for": [
+        "Some sightings have been matched to them.",
+        "Sightings may rise when many people are looking."
+      ],
+      "against": [
+        "The team tried to filter these out and still had 53 reports."
+      ]
+    },
+    {
+      "id": "plasma",
+      "name": "Glowing dust and gas",
+      "summary": "Radon from the ground charges dust, which then glows and moves.",
+      "for": [
+        "Computer models give shapes a little like those seen."
+      ],
+      "against": [
+        "It hasn't been shown to happen in the valley."
+      ]
+    },
+    {
+      "id": "battery",
+      "name": "A natural battery",
+      "summary": "Different rocks on each side of the river create a current, and gas bubbles glow.",
+      "for": [
+        "The valley has metal-bearing rocks and a river that could carry current."
+      ],
+      "against": [
+        "A critic says the distance is far too great."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "lights",
+        "kind": "event",
+        "label": "The lights",
+        "note": "Reported 15 to 20 times a week at their peak.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "valley",
+        "kind": "place",
+        "label": "Hessdalen",
+        "note": "About 150 people lived here when it began.",
+        "sources": [
+          "historic"
+        ],
+        "image": "File:Hessdalen - Fo30141603210113.jpg"
+      },
+      {
+        "id": "strand",
+        "kind": "person",
+        "label": "Erling Strand",
+        "note": "The engineer who led the study and wrote its report.",
+        "sources": [
+          "historic"
+        ]
+      },
+      {
+        "id": "study",
+        "kind": "document",
+        "label": "The 1984 report",
+        "note": "188 reports, 53 kept.",
+        "sources": [
+          "historic",
+          "egu"
+        ]
+      },
+      {
+        "id": "radar",
+        "kind": "object",
+        "label": "The radar",
+        "note": "36 recordings. Only three probably matched something seen.",
+        "sources": [
+          "historic"
+        ]
+      },
+      {
+        "id": "laser",
+        "kind": "object",
+        "label": "The laser",
+        "note": "Aimed nine times. A reaction was recorded eight times.",
+        "sources": [
+          "historic"
+        ]
+      },
+      {
+        "id": "station",
+        "kind": "place",
+        "label": "The camera station",
+        "note": "Running since August 1998.",
+        "sources": [
+          "egu"
+        ]
+      },
+      {
+        "id": "ordinary",
+        "kind": "theory",
+        "label": "Planes, cars and stars",
+        "note": "Explains some sightings.",
+        "sources": []
+      },
+      {
+        "id": "plasma",
+        "kind": "theory",
+        "label": "Glowing dust and gas",
+        "note": "One of several natural explanations.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "lights",
+        "to": "valley",
+        "label": "appear in",
+        "type": "fact"
+      },
+      {
+        "from": "strand",
+        "to": "study",
+        "label": "wrote",
+        "type": "fact"
+      },
+      {
+        "from": "study",
+        "to": "lights",
+        "label": "tried to measure",
+        "type": "fact"
+      },
+      {
+        "from": "radar",
+        "to": "study",
+        "label": "is described in",
+        "type": "fact"
+      },
+      {
+        "from": "laser",
+        "to": "study",
+        "label": "is described in",
+        "type": "fact"
+      },
+      {
+        "from": "laser",
+        "to": "lights",
+        "label": "was pointed at",
+        "type": "fact"
+      },
+      {
+        "from": "station",
+        "to": "lights",
+        "label": "watches for",
+        "type": "fact"
+      },
+      {
+        "from": "ordinary",
+        "to": "lights",
+        "label": "explain some of",
+        "type": "theory"
+      },
+      {
+        "from": "plasma",
+        "to": "lights",
+        "label": "might explain",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Why did the sightings peak in the early 1980s and then drop?",
+    "Why did radar and eyes so rarely agree?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Hessdalen lights",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Hessdalen_lights"
+    },
+    {
+      "id": "historic",
+      "title": "The Hessdalen lights",
+      "publisher": "Historic Mysteries",
+      "year": "",
+      "url": "https://www.historicmysteries.com/?p=40226"
+    },
+    {
+      "id": "egu",
+      "title": "The Hessdalen Phenomena",
+      "publisher": "Østfold University College, EGU presentation",
+      "year": "2011",
+      "url": "https://presentations.copernicus.org/EGU2011/EGU2011-9137_presentation.pdf"
+    },
+    {
+      "id": "skeptoid",
+      "title": "The Hessdalen Lights",
+      "publisher": "Skeptoid",
+      "year": "2011",
+      "url": "https://skeptoid.com/episodes/270"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Hessdalen - Fo30141603210113.jpg",
+      "caption": "An archive photograph from Hessdalen in winter",
+      "alt": "Black and white photograph of an adult and two children walking over deep snow towards wooden farm buildings"
+    }
+  ],
+  "related": [
+    "wow-signal",
+    "jodhpur-boom"
+  ]
+}

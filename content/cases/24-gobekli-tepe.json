@@ -1,0 +1,399 @@
+{
+  "slug": "gobekli-tepe",
+  "title": "Göbekli Tepe",
+  "titleHi": "गोबेक्ली तेपे",
+  "category": "ancient",
+  "status": "disputed",
+  "statusNote": "Its age is well established. What the great circles were for is debated.",
+  "tags": [
+    "archaeology",
+    "stone age",
+    "temple"
+  ],
+  "place": "Near Şanlıurfa",
+  "state": "Şanlıurfa Province",
+  "country": "Turkey",
+  "year": -9500,
+  "yearLabel": "About 9600 to 8000 BCE",
+  "art": "ruins",
+  "question": "Who raised five-metre stone pillars before farming, pottery or the wheel?",
+  "summary": "On a hill in Turkey, people carved huge T-shaped pillars and set them in circles more than 10,000 years ago. The man who dug it up called it a temple. The team working there now thinks people also lived on the hill.",
+  "sections": [
+    {
+      "heading": "What is there",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The oldest layers date to about 9600 to 8800 BCE. The site was used until about 8000 BCE.",
+          "sources": [
+            "dai"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The builders cut T-shaped pillars, each from a single block. The tallest, in the centre of the circles, stand over 5 metres.",
+          "sources": [
+            "dai"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Foxes, birds, spiders and other wild animals are carved on them.",
+          "sources": [
+            "dai"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It was built before pottery, metal tools, writing and the wheel.",
+          "sources": [
+            "whe"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Less than 5% had been dug up by 2021. Radar shows more large buildings underground.",
+          "sources": [
+            "wiki",
+            "dai"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Temple or town?",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "A survey in the 1960s noticed flint tools here but missed the buildings. Klaus Schmidt recognised them in 1994, and digging began in 1995.",
+          "sources": [
+            "dai"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Schmidt saw a holy place where hunters gathered from far away, with few or no people living there. He argued that religion came before farming and villages.",
+          "sources": [
+            "wiki",
+            "openarch"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Since then archaeologists have found houses, hearths, food remains and possible water tanks.",
+          "sources": [
+            "dai",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The team now describes a settlement, lived in all year, with a strong ritual side. It says temple is perhaps not the best word.",
+          "sources": [
+            "dai"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "In 2011 Edward Banning argued that the circles themselves could have been richly decorated houses.",
+          "sources": [
+            "banning"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Was it buried on purpose?",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "Schmidt believed the circles were filled in deliberately, as a ritual.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The team now says it was more complicated. Rubbish, slope slides, heavy rain and earthquakes all played a part.",
+          "sources": [
+            "dai"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Television shows credit a lost civilisation or aliens. The excavators' own answer on aliens is no.",
+          "sources": [
+            "dai"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "About 9600 BCE",
+      "text": "The oldest layers.",
+      "sources": [
+        "dai"
+      ]
+    },
+    {
+      "date": "About 8000 BCE",
+      "text": "The site falls out of use.",
+      "sources": [
+        "dai"
+      ]
+    },
+    {
+      "date": "1994",
+      "text": "Klaus Schmidt recognises what is on the hill.",
+      "sources": [
+        "dai"
+      ]
+    },
+    {
+      "date": "1995",
+      "text": "Excavation begins.",
+      "sources": [
+        "dai"
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "Schmidt dies. His team carries on.",
+      "sources": [
+        "dai"
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "It becomes a UNESCO World Heritage Site.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "temple",
+      "name": "A holy place for visitors",
+      "summary": "Hunters from a wide area met here for ceremonies and then went home.",
+      "for": [
+        "The carvings and huge pillars go beyond daily needs.",
+        "At first, no houses had been found."
+      ],
+      "against": [
+        "Houses, hearths and signs of all-year living have now been found."
+      ]
+    },
+    {
+      "id": "village",
+      "name": "A settlement with ritual buildings",
+      "summary": "People lived here, and used the large circles for ceremonies.",
+      "for": [
+        "It fits the houses and the special buildings together.",
+        "It is the view of the present team."
+      ],
+      "against": [
+        "Most of the hill has not been dug."
+      ]
+    },
+    {
+      "id": "houses",
+      "name": "Decorated houses",
+      "summary": "The circles were homes, full of meaning for the people in them.",
+      "for": [
+        "At Çatalhöyük, rooms once called shrines turned out to be homes."
+      ],
+      "against": [
+        "The excavators still see the circles as special buildings."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "hill",
+        "kind": "place",
+        "label": "Göbekli Tepe",
+        "note": "A mound about 300 m across and up to 15 m high.",
+        "sources": [
+          "dai"
+        ],
+        "image": "File:Göbekli Tepe, Urfa.jpg"
+      },
+      {
+        "id": "pillars",
+        "kind": "object",
+        "label": "The T-shaped pillars",
+        "note": "The central ones are over 5 m tall. Read as human figures.",
+        "sources": [
+          "dai"
+        ]
+      },
+      {
+        "id": "animals",
+        "kind": "object",
+        "label": "The carved animals",
+        "note": "Foxes, birds, spiders and insects.",
+        "sources": [
+          "dai"
+        ]
+      },
+      {
+        "id": "schmidt",
+        "kind": "person",
+        "label": "Klaus Schmidt",
+        "note": "Recognised the site in 1994 and led the dig until he died in 2014.",
+        "sources": [
+          "dai"
+        ]
+      },
+      {
+        "id": "houses",
+        "kind": "object",
+        "label": "Homes and hearths",
+        "note": "Found by later digging, with food remains.",
+        "sources": [
+          "dai",
+          "wiki"
+        ]
+      },
+      {
+        "id": "banning",
+        "kind": "document",
+        "label": "The 2011 paper",
+        "note": "Edward Banning asked if the temples were houses.",
+        "sources": [
+          "banning"
+        ]
+      },
+      {
+        "id": "radar",
+        "kind": "document",
+        "label": "The radar survey",
+        "note": "Shows more large buildings still underground.",
+        "sources": [
+          "dai"
+        ]
+      },
+      {
+        "id": "temple",
+        "kind": "theory",
+        "label": "A holy place",
+        "note": "Schmidt's idea.",
+        "sources": []
+      },
+      {
+        "id": "village",
+        "kind": "theory",
+        "label": "A settlement",
+        "note": "The present team's view.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "pillars",
+        "to": "hill",
+        "label": "stand in circles on",
+        "type": "fact"
+      },
+      {
+        "from": "animals",
+        "to": "pillars",
+        "label": "are carved on",
+        "type": "fact"
+      },
+      {
+        "from": "schmidt",
+        "to": "hill",
+        "label": "recognised",
+        "type": "fact"
+      },
+      {
+        "from": "schmidt",
+        "to": "temple",
+        "label": "argued for",
+        "type": "theory"
+      },
+      {
+        "from": "houses",
+        "to": "village",
+        "label": "support",
+        "type": "theory"
+      },
+      {
+        "from": "houses",
+        "to": "temple",
+        "label": "count against",
+        "type": "theory"
+      },
+      {
+        "from": "banning",
+        "to": "temple",
+        "label": "questioned",
+        "type": "theory"
+      },
+      {
+        "from": "radar",
+        "to": "hill",
+        "label": "looked under",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "How many people did it take to move one pillar?",
+    "What do the animals mean?",
+    "What lies in the part that hasn't been dug?"
+  ],
+  "sources": [
+    {
+      "id": "dai",
+      "title": "Göbekli Tepe: frequently asked questions",
+      "publisher": "The Tepe Telegrams, German Archaeological Institute",
+      "year": "",
+      "url": "https://www.dainst.blog/the-tepe-telegrams/faq/"
+    },
+    {
+      "id": "wiki",
+      "title": "Göbekli Tepe",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
+    },
+    {
+      "id": "banning",
+      "title": "So fair a house: Göbekli Tepe and the identification of temples",
+      "publisher": "Current Anthropology",
+      "year": "2011",
+      "url": "https://journals.uchicago.edu/doi/full/10.1086/661207"
+    },
+    {
+      "id": "openarch",
+      "title": "Review of research at Göbekli Tepe",
+      "publisher": "Open Archaeology",
+      "year": "2023",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/opar-2022-0317/html"
+    },
+    {
+      "id": "whe",
+      "title": "Göbekli Tepe, the world's first temple?",
+      "publisher": "World History Encyclopedia",
+      "year": "",
+      "url": "https://www.worldhistory.org/article/234/gobekli-tepe---the-worlds-first-temple/"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Göbekli Tepe, Urfa.jpg",
+      "caption": "The excavated circles on the hill",
+      "alt": "Stone circles with tall standing slabs dug into a dry brown hillside under a deep blue sky"
+    }
+  ],
+  "related": [
+    "nazca-lines",
+    "antikythera-mechanism"
+  ]
+}

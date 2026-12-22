@@ -1,0 +1,398 @@
+{
+  "slug": "jatinga-birds",
+  "title": "The birds of Jatinga",
+  "titleHi": "जटिंगा के पक्षी",
+  "category": "unsolved",
+  "status": "explained",
+  "statusNote": "They aren't killing themselves. Fog, wind and lamps bring them down. What the birds see is still not clear.",
+  "tags": [
+    "birds",
+    "nature",
+    "assam"
+  ],
+  "place": "Jatinga, near Haflong",
+  "state": "Assam",
+  "country": "India",
+  "year": 1905,
+  "yearLabel": "Every year since at least 1905",
+  "art": "peak",
+  "question": "Why do hundreds of birds drop out of the fog into one small village?",
+  "summary": "On dark, foggy nights after the monsoon, birds fly down to the lamps of Jatinga and seem unable to leave. It became famous as a mass suicide. It isn't one, and for years people did much of the killing.",
+  "sections": [
+    {
+      "heading": "What happens",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "It happens from about mid-August to the end of October.",
+          "sources": [
+            "kba"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It needs a moonless night, thick fog or cloud, and usually light drizzle.",
+          "sources": [
+            "kba",
+            "birdlife"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The birds come singly or in small groups and circle the lights. Some land on the ground or on rooftops.",
+          "sources": [
+            "birdlife"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Herons, egrets, kingfishers, pittas and doves are among them. Most are young birds that live in the region or move only short distances.",
+          "sources": [
+            "kba"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Is it suicide?",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "No. The suicide story was shown to be false.",
+          "sources": [
+            "kba"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Kalyan Gupta studied the birds for five years and published his results in 2001. About 50 species were involved, out of more than 200 in the hills. Eight of them made up about three quarters of the sightings.",
+          "sources": [
+            "oddity"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Many birds that landed were wet, cold and worn out. Some recovered when kept warm, and flew away.",
+          "sources": [
+            "oddity"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Villagers once caught them for food with lamps and bamboo poles. One night could bring 500 to 600 birds.",
+          "sources": [
+            "kba"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why here",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "The valley is shaped like a funnel. Strong wind rushes through it and packs the ridge with fog. Birds shaken from their roosts may head for the only thing they can see.",
+          "sources": [
+            "kba"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "It is the only gap in the hills for over 350 km, so birds on short journeys may be using it as a pass.",
+          "sources": [
+            "kba"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Gupta thought the birds were missing the sights they normally steer by.",
+          "sources": [
+            "oddity"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Another scientist, Dr Sengupta, was reported to think that the weather changed the magnetism of underground water here.",
+          "sources": [
+            "scribd"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "What exactly the birds see in the lights has not been settled.",
+          "sources": [
+            "oddity"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1905",
+      "text": "Villagers searching with torches at night notice birds coming to the light.",
+      "sources": [
+        "kba"
+      ]
+    },
+    {
+      "date": "1960s",
+      "text": "Naturalists Salim Ali and E. P. Gee visit, and the story spreads.",
+      "sources": [
+        "jbnhs",
+        "kba"
+      ]
+    },
+    {
+      "date": "1982",
+      "text": "A birdwatching club is formed.",
+      "sources": [
+        "kba"
+      ]
+    },
+    {
+      "date": "1997",
+      "text": "About 4,000 birds are reported killed in one year.",
+      "sources": [
+        "kba"
+      ]
+    },
+    {
+      "date": "2001",
+      "text": "Gupta's five-year study is published.",
+      "sources": [
+        "oddity"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "light",
+      "name": "Lost in fog, drawn to lamps",
+      "summary": "Wind and fog confuse birds in the dark, and the village lights pull them in.",
+      "for": [
+        "It happens only on dark, foggy nights.",
+        "The birds come to the lamps.",
+        "Birds are drawn to lights in other places too."
+      ],
+      "against": [
+        "It doesn't fully explain why most of the nearby species never come."
+      ]
+    },
+    {
+      "id": "magnet",
+      "name": "A change in magnetism",
+      "summary": "Something in the ground or water upsets the birds' sense of direction.",
+      "for": [
+        "A scientist who studied the site is reported to have suggested it."
+      ],
+      "against": [
+        "We found no measurements that support it.",
+        "It doesn't explain why the lamps matter."
+      ]
+    },
+    {
+      "id": "suicide",
+      "name": "Mass suicide",
+      "summary": "The birds choose to die at Jatinga.",
+      "for": [
+        "The birds often don't try to escape."
+      ],
+      "against": [
+        "Exhausted birds recover and fly off when left alone.",
+        "People did much of the killing."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "village",
+        "kind": "place",
+        "label": "Jatinga",
+        "note": "A village on a ridge near Haflong, in the hills of Assam.",
+        "sources": [
+          "kba"
+        ],
+        "image": "File:Overhead view of Jatinga village, Assam.jpg"
+      },
+      {
+        "id": "birds",
+        "kind": "event",
+        "label": "The birds come down",
+        "note": "On certain nights from August to October.",
+        "sources": [
+          "kba"
+        ]
+      },
+      {
+        "id": "fog",
+        "kind": "event",
+        "label": "Fog, drizzle, no moon",
+        "note": "The weather it needs.",
+        "sources": [
+          "birdlife",
+          "kba"
+        ]
+      },
+      {
+        "id": "lamps",
+        "kind": "object",
+        "label": "The lamps",
+        "note": "Bright lamps on poles, used in the past to catch birds.",
+        "sources": [
+          "kba"
+        ]
+      },
+      {
+        "id": "wind",
+        "kind": "place",
+        "label": "The funnel valley",
+        "note": "The only gap in the hills for over 350 km.",
+        "sources": [
+          "kba"
+        ]
+      },
+      {
+        "id": "gupta",
+        "kind": "document",
+        "label": "The five-year study",
+        "note": "Kalyan Gupta, 2001. About 50 species, many of the birds young.",
+        "sources": [
+          "oddity"
+        ]
+      },
+      {
+        "id": "ali",
+        "kind": "person",
+        "label": "Salim Ali",
+        "note": "India's best-known ornithologist. He came in the 1960s with E. P. Gee.",
+        "sources": [
+          "jbnhs"
+        ]
+      },
+      {
+        "id": "light",
+        "kind": "theory",
+        "label": "Lost, then drawn to light",
+        "note": "The explanation the evidence supports.",
+        "sources": []
+      },
+      {
+        "id": "suicide",
+        "kind": "theory",
+        "label": "Mass suicide",
+        "note": "The famous version. Shown to be false.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "birds",
+        "to": "village",
+        "label": "happens at",
+        "type": "fact"
+      },
+      {
+        "from": "fog",
+        "to": "birds",
+        "label": "is needed before",
+        "type": "fact"
+      },
+      {
+        "from": "lamps",
+        "to": "birds",
+        "label": "are where it ends when",
+        "type": "fact"
+      },
+      {
+        "from": "wind",
+        "to": "fog",
+        "label": "fills with",
+        "type": "fact"
+      },
+      {
+        "from": "gupta",
+        "to": "light",
+        "label": "supports",
+        "type": "theory"
+      },
+      {
+        "from": "fog",
+        "to": "light",
+        "label": "fits",
+        "type": "theory"
+      },
+      {
+        "from": "lamps",
+        "to": "light",
+        "label": "fit",
+        "type": "theory"
+      },
+      {
+        "from": "ali",
+        "to": "village",
+        "label": "travelled to",
+        "type": "fact"
+      },
+      {
+        "from": "gupta",
+        "to": "suicide",
+        "label": "counts against",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "What do the birds see when they look at the lamps?",
+    "Why only about 50 of the 200 or more species in these hills?"
+  ],
+  "sources": [
+    {
+      "id": "kba",
+      "title": "Jatinga site factsheet",
+      "publisher": "Key Biodiversity Areas",
+      "year": "",
+      "url": "https://www.keybiodiversityareas.org/site/factsheet/18084"
+    },
+    {
+      "id": "birdlife",
+      "title": "Jatinga, important bird area",
+      "publisher": "BirdLife International",
+      "year": "",
+      "url": "https://datazone.birdlife.org/site/factsheet/jatinga-iba-india"
+    },
+    {
+      "id": "oddity",
+      "title": "The bird phenomenon of Jatinga",
+      "publisher": "Oddity Central",
+      "year": "",
+      "url": "https://www.odditycentral.com/news/the-mind-boggling-bird-suicide-phenomenon-of-jatinga.html"
+    },
+    {
+      "id": "jbnhs",
+      "title": "Note on the mass bird deaths at Jatinga (scan)",
+      "publisher": "Internet Archive, BioStor",
+      "year": "",
+      "url": "https://archive.org/download/biostor-152425/biostor-152425.pdf"
+    },
+    {
+      "id": "scribd",
+      "title": "Jatinga (uploaded note)",
+      "publisher": "Scribd",
+      "year": "",
+      "url": "https://www.scribd.com/doc/76367027/Jatinga2"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Overhead view of Jatinga village, Assam.jpg",
+      "caption": "The valley at Jatinga, with haze on the hills",
+      "alt": "Tin-roofed houses among trees in a wide valley, with misty hills rising behind"
+    }
+  ],
+  "related": [
+    "kerala-red-rain",
+    "roopkund"
+  ]
+}
