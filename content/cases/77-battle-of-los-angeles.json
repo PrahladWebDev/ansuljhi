@@ -1,0 +1,329 @@
+{
+  "slug": "battle-of-los-angeles",
+  "category": "sky",
+  "title": "The Battle of Los Angeles",
+  "titleHi": "लॉस एंजिल्स की लड़ाई",
+  "status": "explained",
+  "statusNote": "Official reviews blame war nerves and a weather balloon. No enemy plane was ever found.",
+  "tags": [
+    "ww2",
+    "balloon",
+    "los angeles"
+  ],
+  "place": "Los Angeles",
+  "state": "California",
+  "country": "United States",
+  "map": {
+    "lat": 34.0522,
+    "lng": -118.2437
+  },
+  "year": 1942,
+  "yearLabel": "25 February 1942",
+  "art": "rings",
+  "question": "What were the guns of Los Angeles shooting at?",
+  "summary": "Less than three months after Pearl Harbor, sirens woke Los Angeles. The guns fired more than 1,400 shells into the night. No bomb fell and no plane was hit. By morning nobody could say what had been up there.",
+  "sections": [
+    {
+      "heading": "The night",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The sirens went at 2:25 am on 25 February 1942, and the whole city went dark.",
+          "sources": [
+            "boing",
+            "mm"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "At about 3 am a balloon with a red flare was reported over Santa Monica, and the guns opened fire.",
+          "sources": [
+            "mm"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They fired about 1,440 rounds. No bombs were dropped and no planes were lost.",
+          "sources": [
+            "mm"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Five people died: three in car crashes and two of heart attacks.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The explanations",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The next day the Navy Secretary, Frank Knox, called it a false alarm.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 1949 an artillery association said that a weather balloon sent up at 1 am had started the shooting.",
+          "sources": [
+            "wiki",
+            "who"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 1983 the Office of Air Force History blamed war nerves and balloons.",
+          "sources": [
+            "mil",
+            "hist"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The photograph",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The Los Angeles Times printed a picture of searchlights meeting on a bright spot. It had been retouched for printing, which was normal then.",
+          "sources": [
+            "mil",
+            "boing"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "People at the time did not talk about visitors from space. That idea grew later, mostly from this picture.",
+          "sources": [
+            "mt"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "25 February 1942",
+      "text": "The guns fire over Los Angeles.",
+      "sources": [
+        "mm"
+      ]
+    },
+    {
+      "date": "1983",
+      "text": "The Air Force review.",
+      "sources": [
+        "mil"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "nerves",
+      "name": "Nerves and a balloon",
+      "summary": "One balloon set off the guns, and the bursts looked like more targets.",
+      "for": [
+        "A balloon had been sent up at 1 am.",
+        "Nothing was shot down."
+      ],
+      "against": [
+        "Reports from the night don't agree with each other."
+      ]
+    },
+    {
+      "id": "planes",
+      "name": "Real aircraft",
+      "summary": "Enemy planes flew over and got away.",
+      "for": [
+        "At first it was thought to be a Japanese attack."
+      ],
+      "against": [
+        "No bombs fell."
+      ]
+    },
+    {
+      "id": "ufo",
+      "name": "Something from elsewhere",
+      "summary": "The searchlights caught an unknown craft.",
+      "for": [
+        "The famous photograph."
+      ],
+      "against": [
+        "The photograph was retouched.",
+        "Nobody said this at the time."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "la",
+        "kind": "place",
+        "label": "Los Angeles",
+        "note": "In the dark by order.",
+        "sources": [
+          "mm"
+        ]
+      },
+      {
+        "id": "bal",
+        "kind": "object",
+        "label": "The balloon",
+        "note": "Sent up at 1 am.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "guns",
+        "kind": "object",
+        "label": "The guns",
+        "note": "About 1,440 rounds.",
+        "sources": [
+          "mm"
+        ]
+      },
+      {
+        "id": "pic",
+        "kind": "document",
+        "label": "The newspaper page",
+        "note": "A retouched picture.",
+        "sources": [
+          "mil"
+        ],
+        "image": "File:Battle of Los Angeles LATimes.jpg"
+      },
+      {
+        "id": "knox",
+        "kind": "person",
+        "label": "Frank Knox",
+        "note": "He called it a false alarm.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "nerv",
+        "kind": "theory",
+        "label": "War nerves",
+        "note": "The official view.",
+        "sources": []
+      },
+      {
+        "id": "ufo",
+        "kind": "theory",
+        "label": "An unknown craft",
+        "note": "It came from the picture.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "guns",
+        "to": "la",
+        "label": "fired over",
+        "type": "fact"
+      },
+      {
+        "from": "bal",
+        "to": "guns",
+        "label": "probably set off",
+        "type": "theory"
+      },
+      {
+        "from": "pic",
+        "to": "la",
+        "label": "shows the sky over",
+        "type": "fact"
+      },
+      {
+        "from": "nerv",
+        "to": "guns",
+        "label": "explains",
+        "type": "theory"
+      },
+      {
+        "from": "knox",
+        "to": "nerv",
+        "label": "agreed with",
+        "type": "fact"
+      },
+      {
+        "from": "ufo",
+        "to": "pic",
+        "label": "is based on",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "How many of the reports were of the same balloon?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Battle of Los Angeles",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Los_Angeles"
+    },
+    {
+      "id": "mm",
+      "title": "The Battle of Los Angeles",
+      "publisher": "California State Military Museum",
+      "year": "",
+      "url": "https://www.militarymuseum.org/BattleofLA.html"
+    },
+    {
+      "id": "mil",
+      "title": "The mystery behind the 1942 Battle of Los Angeles",
+      "publisher": "Military.com",
+      "year": "2025",
+      "url": "https://www.military.com/daily-news/investigations-and-features/2025/11/13/wwii-mystery-behind-1942-battle-of-los-angeles-axis-planes-aliens-or-mass-hysteria.html"
+    },
+    {
+      "id": "mt",
+      "title": "The Battle of Los Angeles nears its 75th anniversary",
+      "publisher": "Military Times",
+      "year": "2017",
+      "url": "https://www.militarytimes.com/off-duty/2017/02/19/ufos-or-no-battle-of-los-angeles-nears-75th-anniversary/"
+    },
+    {
+      "id": "hist",
+      "title": "World War II's bizarre Battle of Los Angeles",
+      "publisher": "History.com",
+      "year": "2017",
+      "url": "https://www.history.com/articles/world-war-iis-bizarre-battle-of-los-angeles"
+    },
+    {
+      "id": "who",
+      "title": "The enemy attack that never happened",
+      "publisher": "War History Online",
+      "year": "",
+      "url": "https://www.warhistoryonline.com/instant-articles/battle-of-los-angeles-the-attack-that-never-happened.html"
+    },
+    {
+      "id": "boing",
+      "title": "Los Angeles fired 1,440 rounds at nothing",
+      "publisher": "Boing Boing",
+      "year": "",
+      "url": "https://boingboing.net/?p=1115071"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Battle of Los Angeles LATimes.jpg",
+      "caption": "The Los Angeles Times, 26 February 1942",
+      "alt": "Newspaper page with a photo of searchlight beams meeting at one bright spot in the night sky"
+    }
+  ],
+  "related": [
+    "foo-fighters",
+    "roswell"
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "slug": "irish-crown-jewels",
+  "category": "crime",
+  "title": "The Irish Crown Jewels",
+  "titleHi": "आयरलैंड के शाही गहने",
+  "status": "open",
+  "statusNote": "The jewels have never been found, and nobody has been charged.",
+  "tags": [
+    "dublin",
+    "jewels",
+    "theft"
+  ],
+  "place": "Dublin Castle",
+  "state": "Dublin",
+  "country": "Ireland",
+  "map": {
+    "lat": 53.3429,
+    "lng": -6.2674
+  },
+  "year": 1907,
+  "yearLabel": "July 1907",
+  "art": "ruins",
+  "question": "Who opened the safe with a key, a few steps from the police?",
+  "summary": "The jewels were locked in a safe inside Dublin Castle, next to the police headquarters. In July 1907 the safe was found unlocked and empty. The lock hadn't been forced.",
+  "sections": [
+    {
+      "heading": "The jewels",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "They were a star and a badge made in 1831 for the Order of St Patrick. The newspapers called them crown jewels after they were stolen.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They belonged in a strongroom, but the new safe didn't fit through its door. It stood in the library.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 1907 they were valued at about 33,000 pounds.",
+          "sources": [
+            "na"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A bad week",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Sir Arthur Vicars, who looked after the jewels, last showed them to a visitor on 11 June 1907.",
+          "sources": [
+            "na"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "On 28 June his key to the front door went missing. On 3 July a cleaner found that door unlocked, and he took no action.",
+          "sources": [
+            "mf",
+            "vn"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "On 6 July a messenger went to put a gold collar in the safe and found it already open. The jewels were gone.",
+          "sources": [
+            "mf",
+            "na"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The safe had not been broken into. The thief must have used a key or a copy.",
+          "sources": [
+            "ng"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Afterwards",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "A commission looked into it in January 1908. Vicars walked out because it was held in private.",
+          "sources": [
+            "ow"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Vicars lost his post.",
+          "sources": [
+            "dc",
+            "av"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Rumours of scandal and a cover-up began at once. None has been proved, so this file names no suspect.",
+          "sources": [
+            "mf"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "11 June 1907",
+      "text": "The jewels are seen for the last time.",
+      "sources": [
+        "na"
+      ]
+    },
+    {
+      "date": "28 June 1907",
+      "text": "A door key goes missing.",
+      "sources": [
+        "mf"
+      ]
+    },
+    {
+      "date": "6 July 1907",
+      "text": "The safe is found empty.",
+      "sources": [
+        "na"
+      ]
+    },
+    {
+      "date": "January 1908",
+      "text": "The commission of inquiry.",
+      "sources": [
+        "ow"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "inside",
+      "name": "Someone who worked there",
+      "summary": "A person with access borrowed or copied the keys.",
+      "for": [
+        "The lock wasn't forced.",
+        "A key disappeared and came back."
+      ],
+      "against": [
+        "Nobody was ever charged."
+      ]
+    },
+    {
+      "id": "outside",
+      "name": "A thief with a copied key",
+      "summary": "Someone from outside used the careless habits of the office.",
+      "for": [
+        "Keys and doors were not well looked after."
+      ],
+      "against": [
+        "The castle was full of police and soldiers."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "jew",
+        "kind": "object",
+        "label": "The star and the badge",
+        "note": "Never found.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Irish Crown Jewels.jpg"
+      },
+      {
+        "id": "safe",
+        "kind": "object",
+        "label": "The safe",
+        "note": "Too big for the strongroom.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "vic",
+        "kind": "person",
+        "label": "Sir Arthur Vicars",
+        "note": "He kept the keys.",
+        "sources": [
+          "na"
+        ]
+      },
+      {
+        "id": "key",
+        "kind": "object",
+        "label": "The lost key",
+        "note": "Gone on 28 June, back later.",
+        "sources": [
+          "mf"
+        ]
+      },
+      {
+        "id": "cas",
+        "kind": "place",
+        "label": "Dublin Castle",
+        "note": "Beside the police.",
+        "sources": [
+          "ao"
+        ]
+      },
+      {
+        "id": "com",
+        "kind": "event",
+        "label": "The commission",
+        "note": "It sat in private.",
+        "sources": [
+          "ow"
+        ]
+      },
+      {
+        "id": "ins",
+        "kind": "theory",
+        "label": "Someone inside",
+        "note": "Never proved.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "jew",
+        "to": "safe",
+        "label": "were kept in",
+        "type": "fact"
+      },
+      {
+        "from": "safe",
+        "to": "cas",
+        "label": "stood in",
+        "type": "fact"
+      },
+      {
+        "from": "vic",
+        "to": "safe",
+        "label": "held the keys to",
+        "type": "fact"
+      },
+      {
+        "from": "key",
+        "to": "vic",
+        "label": "was lost by",
+        "type": "fact"
+      },
+      {
+        "from": "com",
+        "to": "vic",
+        "label": "looked into the care taken by",
+        "type": "fact"
+      },
+      {
+        "from": "ins",
+        "to": "key",
+        "label": "may have copied",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Who had the keys?",
+    "Were the jewels broken up?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Irish Crown Jewels",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Irish_Crown_Jewels"
+    },
+    {
+      "id": "na",
+      "title": "The theft of the Irish Crown Jewels",
+      "publisher": "National Archives of Ireland",
+      "year": "",
+      "url": "https://nationalarchives.ie/topics/crown_jewels"
+    },
+    {
+      "id": "ng",
+      "title": "Ireland's missing crown jewels",
+      "publisher": "National Geographic",
+      "year": "",
+      "url": "https://www.nationalgeographic.com/culture/article/ireland-crown-jewels-heist-unsolved-mystery"
+    },
+    {
+      "id": "mf",
+      "title": "A very Irish scandal",
+      "publisher": "Mental Floss",
+      "year": "",
+      "url": "https://www.mentalfloss.com/crime/irish-crown-jewels-theft-gay-scandal"
+    },
+    {
+      "id": "vn",
+      "title": "The missing Irish Crown Jewels",
+      "publisher": "The Vintage News",
+      "year": "2023",
+      "url": "https://thevintagenews.com/2023/01/10/irish-crown-jewels-missing"
+    },
+    {
+      "id": "ow",
+      "title": "Dublin Castle robbery",
+      "publisher": "Otago Witness, on Papers Past",
+      "year": "1908",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/OW19080115.2.145"
+    },
+    {
+      "id": "dc",
+      "title": "The theft of the Irish Crown Jewels",
+      "publisher": "Dublin Castle",
+      "year": "",
+      "url": "https://dublincastle.ie/the-theft-of-the-irish-crown-jewels/"
+    },
+    {
+      "id": "av",
+      "title": "Arthur Vicars",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Arthur_Vicars"
+    },
+    {
+      "id": "ao",
+      "title": "The Irish Crown Jewels theft",
+      "publisher": "Atlas Obscura",
+      "year": "",
+      "url": "https://www.atlasobscura.com/articles/irish-crown-jewels-theft"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Irish Crown Jewels.jpg",
+      "caption": "The police notice of July 1907, with the stolen jewels",
+      "alt": "Old police notice with the word Stolen above a diamond star, beside photos of a collar, a badge and a star"
+    }
+  ],
+  "related": [
+    "gardner-museum-theft",
+    "mona-lisa-theft"
+  ]
+}

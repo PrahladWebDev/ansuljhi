@@ -1,0 +1,342 @@
+{
+  "slug": "kailasa-temple",
+  "category": "ancient",
+  "title": "The temple carved from the top down",
+  "titleHi": "कैलास मंदिर, एलोरा",
+  "status": "explained",
+  "statusNote": "It was cut with hand tools by many workers. How long it took and where the stone went are still discussed.",
+  "tags": [
+    "ellora",
+    "rock-cut",
+    "rashtrakuta"
+  ],
+  "place": "Ellora",
+  "state": "Maharashtra",
+  "country": "India",
+  "map": {
+    "lat": 20.0239,
+    "lng": 75.1792
+  },
+  "year": 760,
+  "yearLabel": "8th century",
+  "art": "ruins",
+  "question": "How do you carve a whole temple out of a cliff without scaffolding?",
+  "summary": "The Kailasa temple at Ellora was not built. It was dug out of the hill, from the top down, in one piece. People online say that it needed lost machines. The evidence points to people with hammers and chisels.",
+  "sections": [
+    {
+      "heading": "The temple",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "It is Cave 16 of the 34 caves at Ellora. The top stands about 32.6 metres above the court.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It is about 300 feet long and 175 feet wide and was cut from one cliff.",
+          "sources": [
+            "gov"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Most of the work is credited to the Rashtrakuta king Krishna I, who ruled from about 756 to 773.",
+          "sources": [
+            "wiki",
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How they did it",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Workers first dug three deep trenches into the rock and then carved the block in the middle.",
+          "sources": [
+            "lhi2"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They worked downwards, so they had no need for scaffolding.",
+          "sources": [
+            "alt",
+            "dh"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "About 200,000 tonnes of rock are thought to have been removed.",
+          "sources": [
+            "lhi",
+            "scmp"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The archaeologist M. K. Dhavalikar estimated that 250 workers could have done the main digging in about five and a half years.",
+          "sources": [
+            "wikiold"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The myths",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "A story says that a queen would not eat until she saw the top of the temple, so the builders began at the top.",
+          "sources": [
+            "lhi",
+            "mmm"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "No record says that it took 18 years. That number seems to come from the length of the king's reign.",
+          "sources": [
+            "alt"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Parts were added later, under other rulers.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Claims about lost machines and visitors from space have no evidence behind them.",
+          "sources": [
+            "alt"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "About 756 to 773",
+      "text": "The reign of Krishna I.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "hands",
+      "name": "Many hands and simple tools",
+      "summary": "Large teams cut the rock with hammers and chisels.",
+      "for": [
+        "The sums work with a few hundred people.",
+        "Other caves at Ellora show the same skill."
+      ],
+      "against": [
+        "No record names the builders or their number."
+      ]
+    },
+    {
+      "id": "long",
+      "name": "It took much longer",
+      "summary": "Work went on for a hundred years or more.",
+      "for": [
+        "Several styles can be seen in the carving."
+      ],
+      "against": [
+        "Most of it is credited to one king."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "tem",
+        "kind": "place",
+        "label": "The Kailasa temple",
+        "note": "Cave 16 at Ellora.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Kailasa Temple Cave 16 Hindu Cave Ellora Caves India - panoramio (4).jpg"
+      },
+      {
+        "id": "king",
+        "kind": "person",
+        "label": "Krishna I",
+        "note": "A Rashtrakuta king.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "tren",
+        "kind": "object",
+        "label": "Three trenches",
+        "note": "The first cuts.",
+        "sources": [
+          "lhi2"
+        ]
+      },
+      {
+        "id": "rock",
+        "kind": "object",
+        "label": "200,000 tonnes of rock",
+        "note": "Where it went isn't known.",
+        "sources": [
+          "lhi"
+        ]
+      },
+      {
+        "id": "sum",
+        "kind": "document",
+        "label": "Dhavalikar's estimate",
+        "note": "250 workers.",
+        "sources": [
+          "wikiold"
+        ]
+      },
+      {
+        "id": "queen",
+        "kind": "person",
+        "label": "The queen",
+        "note": "From an old story.",
+        "sources": [
+          "mmm"
+        ]
+      },
+      {
+        "id": "hands",
+        "kind": "theory",
+        "label": "Hammers and chisels",
+        "note": "What experts think.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "king",
+        "to": "tem",
+        "label": "ordered",
+        "type": "fact"
+      },
+      {
+        "from": "tren",
+        "to": "tem",
+        "label": "shaped",
+        "type": "fact"
+      },
+      {
+        "from": "rock",
+        "to": "tem",
+        "label": "was cut away from",
+        "type": "fact"
+      },
+      {
+        "from": "sum",
+        "to": "hands",
+        "label": "supports",
+        "type": "fact"
+      },
+      {
+        "from": "hands",
+        "to": "tem",
+        "label": "explain",
+        "type": "fact"
+      },
+      {
+        "from": "queen",
+        "to": "tem",
+        "label": "is said to have waited for",
+        "type": "witness"
+      }
+    ]
+  },
+  "unanswered": [
+    "Where did all the stone go?",
+    "Who was the architect?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Kailasa Temple, Ellora",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora"
+    },
+    {
+      "id": "wikiold",
+      "title": "Kailasa Temple, Ellora: construction estimate",
+      "publisher": "Wikipedia, older version",
+      "year": "",
+      "url": "https://www.wikipedia.org/wiki/Kailasa_temple,_Ellora"
+    },
+    {
+      "id": "gov",
+      "title": "Kailasa: the majestic temple at Ellora",
+      "publisher": "Indian Culture, Government of India",
+      "year": "",
+      "url": "https://indianculture.gov.in/stories/kailasa-majestic-temple-ellora"
+    },
+    {
+      "id": "lhi",
+      "title": "Ellora's Kailasa temple: built from the top",
+      "publisher": "Live History India",
+      "year": "",
+      "url": "https://livehistoryindia.com/story/amazing-india/ellora-kailasa-temple"
+    },
+    {
+      "id": "lhi2",
+      "title": "Ellora's Kailasa temple",
+      "publisher": "Live History India",
+      "year": "",
+      "url": "https://livehistoryindia.com/story/monuments/ellora-kailasa-temple"
+    },
+    {
+      "id": "scmp",
+      "title": "Ellora and Ajanta",
+      "publisher": "South China Morning Post",
+      "year": "",
+      "url": "https://www.scmp.com/postmag/travel/article/3372148/ellora-and-ajanta-history-and-mystery-indias-ancient-cave-temples"
+    },
+    {
+      "id": "dh",
+      "title": "Making a mountain",
+      "publisher": "Deccan Herald",
+      "year": "",
+      "url": "https://www.deccanherald.com/archives/making-mountain-mountain-2313354"
+    },
+    {
+      "id": "alt",
+      "title": "Did it really take only 18 years?",
+      "publisher": "Alt Bollywood",
+      "year": "",
+      "url": "https://www.altbollywood.com/post/kailasa-temple-ellora-18-years-carved"
+    },
+    {
+      "id": "mmm",
+      "title": "A temple carved from one rock",
+      "publisher": "My Modern Met",
+      "year": "",
+      "url": "https://mymodernmet.com/kailasa-temple-ellora-caves/"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Kailasa Temple Cave 16 Hindu Cave Ellora Caves India - panoramio (4).jpg",
+      "caption": "The court of the Kailasa temple. All of it is one piece of rock",
+      "alt": "Dark carved stone temple with a tall square pillar in a deep court cut into a hill, with small visitors"
+    }
+  ],
+  "related": [
+    "konark-temple",
+    "longyou-caves",
+    "iron-pillar-delhi"
+  ]
+}

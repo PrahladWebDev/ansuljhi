@@ -1,0 +1,369 @@
+{
+  "slug": "mona-lisa-theft",
+  "category": "crime",
+  "title": "The man who took the Mona Lisa home",
+  "titleHi": "मोना लिसा की चोरी",
+  "status": "solved",
+  "statusNote": "The thief was caught and pleaded guilty. People still argue about why he did it.",
+  "tags": [
+    "paris",
+    "art",
+    "theft",
+    "louvre"
+  ],
+  "place": "The Louvre, Paris",
+  "state": "Paris",
+  "country": "France",
+  "map": {
+    "lat": 48.8606,
+    "lng": 2.3376
+  },
+  "year": 1911,
+  "yearLabel": "21 August 1911",
+  "art": "ruins",
+  "question": "Did he steal it for Italy, or for money?",
+  "summary": "In 1911 a workman took the Mona Lisa from the Louvre. The police questioned Picasso. They even visited the thief at his home and left without it. It stayed there for more than two years.",
+  "sections": [
+    {
+      "heading": "A quiet Monday",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Vincenzo Peruggia took the painting from the Louvre on 21 August 1911. He had worked there as a glazier.",
+          "sources": [
+            "wiki",
+            "hist"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He said later that he went in through the workers' door, dressed like everyone else on the staff.",
+          "sources": [
+            "hit",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "At that time the Mona Lisa was not yet the best-known picture in the museum.",
+          "sources": [
+            "smith",
+            "artnet"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The wrong suspects",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The poet Guillaume Apollinaire was arrested and then released. The painter Pablo Picasso was questioned too.",
+          "sources": [
+            "hist",
+            "hit"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Police spoke to Peruggia about it but never treated him as a serious suspect.",
+          "sources": [
+            "hist",
+            "nzh"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The painting was in his room in Paris for 28 months.",
+          "sources": [
+            "fin",
+            "npr"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Florence",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In December 1913 he took it to Florence and offered it to an art dealer. The dealer brought in the head of the Uffizi gallery, and Peruggia was arrested.",
+          "sources": [
+            "npr",
+            "hist"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Peruggia said that he wanted to bring it home to Italy.",
+          "sources": [
+            "nzh"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Four months after the theft he had written to his father that he would make his fortune.",
+          "sources": [
+            "nzh"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He was sentenced to one year and 15 days. Sources differ on whether he served seven or eight months.",
+          "sources": [
+            "nzh",
+            "smith"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The painting was back in the Louvre in January 1914, more famous than before.",
+          "sources": [
+            "hist",
+            "smith"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "21 August 1911",
+      "text": "The painting is taken.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "December 1913",
+      "text": "Peruggia is arrested in Florence.",
+      "sources": [
+        "hist"
+      ]
+    },
+    {
+      "date": "January 1914",
+      "text": "The Mona Lisa is back in Paris.",
+      "sources": [
+        "hist"
+      ]
+    },
+    {
+      "date": "June 1914",
+      "text": "Peruggia is sentenced.",
+      "sources": [
+        "nzh"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "italy",
+      "name": "For Italy",
+      "summary": "He believed that the painting belonged there.",
+      "for": [
+        "He told the court so.",
+        "He took it to Italy."
+      ],
+      "against": [
+        "He wrote home about making a fortune."
+      ]
+    },
+    {
+      "id": "money",
+      "name": "For money",
+      "summary": "He hoped to sell it or collect a reward.",
+      "for": [
+        "His letter to his father.",
+        "He went to a dealer."
+      ],
+      "against": [
+        "He did not try to sell it for two years."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "mona",
+        "kind": "object",
+        "label": "The Mona Lisa",
+        "note": "Gone for more than two years.",
+        "sources": [
+          "hist"
+        ]
+      },
+      {
+        "id": "wall",
+        "kind": "place",
+        "label": "The empty wall",
+        "note": "Four hooks in the Louvre.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Mona Lisa stolen-1911.jpg"
+      },
+      {
+        "id": "per",
+        "kind": "person",
+        "label": "Vincenzo Peruggia",
+        "note": "A glazier from Italy.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Vincenzo peruggia.jpg"
+      },
+      {
+        "id": "pic",
+        "kind": "person",
+        "label": "Pablo Picasso",
+        "note": "Questioned and cleared.",
+        "sources": [
+          "hist"
+        ]
+      },
+      {
+        "id": "room",
+        "kind": "place",
+        "label": "A room in Paris",
+        "note": "Where he kept it.",
+        "sources": [
+          "fin"
+        ]
+      },
+      {
+        "id": "let",
+        "kind": "document",
+        "label": "The letter home",
+        "note": "About making a fortune.",
+        "sources": [
+          "nzh"
+        ]
+      },
+      {
+        "id": "flo",
+        "kind": "place",
+        "label": "Florence",
+        "note": "Where he was caught.",
+        "sources": [
+          "npr"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "mona",
+        "to": "wall",
+        "label": "hung on",
+        "type": "fact"
+      },
+      {
+        "from": "per",
+        "to": "mona",
+        "label": "stole",
+        "type": "fact"
+      },
+      {
+        "from": "pic",
+        "to": "mona",
+        "label": "was asked about",
+        "type": "fact"
+      },
+      {
+        "from": "mona",
+        "to": "room",
+        "label": "was hidden in",
+        "type": "fact"
+      },
+      {
+        "from": "per",
+        "to": "let",
+        "label": "wrote",
+        "type": "fact"
+      },
+      {
+        "from": "per",
+        "to": "flo",
+        "label": "was arrested in",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "What did he plan to do with it for those two years?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Vincenzo Peruggia",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Vincenzo_Peruggia"
+    },
+    {
+      "id": "hist",
+      "title": "The heist that made the Mona Lisa famous",
+      "publisher": "History.com",
+      "year": "2016",
+      "url": "https://www.history.com/articles/the-heist-that-made-the-mona-lisa-famous"
+    },
+    {
+      "id": "npr",
+      "title": "The theft that made the Mona Lisa a masterpiece",
+      "publisher": "NPR",
+      "year": "2011",
+      "url": "https://www.npr.org/2011/07/30/138800110/the-theft-that-made-the-mona-lisa-a-masterpiece"
+    },
+    {
+      "id": "smith",
+      "title": "The theft that made the Mona Lisa a masterpiece",
+      "publisher": "Smithsonian Magazine",
+      "year": "",
+      "url": "https://www.smithsonianmag.com/arts-culture/the-theft-that-made-the-mona-lisa-a-masterpiece-16406234/"
+    },
+    {
+      "id": "nzh",
+      "title": "How the 1911 theft made the Mona Lisa famous",
+      "publisher": "New Zealand Herald",
+      "year": "",
+      "url": "https://www.nzherald.co.nz/world/how-the-1911-theft-of-the-mona-lisa-made-it-the-worlds-most-famous-painting/TDSKRDVASHSDKPJ6JWT227CSAI/"
+    },
+    {
+      "id": "hit",
+      "title": "10 facts about the theft of the Mona Lisa",
+      "publisher": "History Hit",
+      "year": "2022",
+      "url": "https://www.historyhit.com/theft-mona-lisa/"
+    },
+    {
+      "id": "fin",
+      "title": "The theft of the Mona Lisa",
+      "publisher": "Finestre sull'Arte",
+      "year": "",
+      "url": "https://www.finestresullarte.info/en/works-and-artists/the-theft-of-the-mona-lisa-when-vincenzo-peruggia-stole-leonardo-s-famous-painting"
+    },
+    {
+      "id": "artnet",
+      "title": "Art bites: the Mona Lisa heist",
+      "publisher": "Artnet News",
+      "year": "",
+      "url": "https://news.artnet.com/art-world/art-bites-mona-lisa-louvre-heist-2708512"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Mona Lisa stolen-1911.jpg",
+      "caption": "The empty space on the wall of the Louvre, 1911",
+      "alt": "Bare wall with four hooks between two large framed paintings"
+    },
+    {
+      "commons": "File:Vincenzo peruggia.jpg",
+      "caption": "The police photo of Vincenzo Peruggia",
+      "alt": "Black and white police photo of a man with a moustache, a high collar and a tie"
+    }
+  ],
+  "related": [
+    "gardner-museum-theft",
+    "irish-crown-jewels"
+  ]
+}

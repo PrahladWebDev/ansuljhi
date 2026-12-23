@@ -1,0 +1,314 @@
+{
+  "slug": "foo-fighters",
+  "category": "sky",
+  "title": "Foo fighters",
+  "titleHi": "फ़ू फ़ाइटर्स",
+  "status": "open",
+  "statusNote": "Several natural causes have been suggested. None has been shown to be the answer.",
+  "tags": [
+    "ww2",
+    "pilots",
+    "lights"
+  ],
+  "place": "Rhine valley, near Strasbourg",
+  "state": "Grand Est",
+  "country": "France",
+  "map": {
+    "lat": 48.5734,
+    "lng": 7.7521
+  },
+  "year": 1944,
+  "yearLabel": "From November 1944",
+  "art": "rings",
+  "question": "What followed the night pilots over the Rhine?",
+  "summary": "In the last winter of the war American night pilots said that glowing lights were following their planes. The lights didn't attack and they didn't show on radar. The crews gave them a name from a comic strip.",
+  "sections": [
+    {
+      "heading": "The first report",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In November 1944 Edward Schlueter, Donald Meiers and Fred Ringwald were flying a Beaufighter along the Rhine, north of Strasbourg.",
+          "sources": [
+            "smith",
+            "hist"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "They saw a row of eight to ten orange lights over the hills.",
+          "sources": [
+            "grunge"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They were in the 415th Night Fighter Squadron. Other crews soon reported lights too.",
+          "sources": [
+            "smith"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The name",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The name comes from Smokey Stover, a comic about a fireman who said that where there's foo, there's fire.",
+          "sources": [
+            "hist"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A reporter who spent New Year's Eve with the squadron wrote about the lights. By 2 January 1945 the story was in the New York Times.",
+          "sources": [
+            "tp"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What were they?",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The lights did not appear on radar.",
+          "sources": [
+            "smith",
+            "mig"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Many crews thought that they were secret German weapons.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "In the 1950s a US panel suggested electric glows like St Elmo's fire, or light reflected by ice crystals. It gave no firm answer.",
+          "sources": [
+            "wiki",
+            "smith"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "November 1944",
+      "text": "The first report.",
+      "sources": [
+        "smith"
+      ]
+    },
+    {
+      "date": "2 January 1945",
+      "text": "The story is in the New York Times.",
+      "sources": [
+        "tp"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "electric",
+      "name": "Electricity in the air",
+      "summary": "A glow like St Elmo's fire formed near the planes.",
+      "for": [
+        "It would not show up on radar."
+      ],
+      "against": [
+        "Crews said that the lights kept their distance and moved."
+      ]
+    },
+    {
+      "id": "weapon",
+      "name": "A secret weapon",
+      "summary": "Germany was testing something new.",
+      "for": [
+        "It was wartime, and the crews believed it."
+      ],
+      "against": [
+        "The lights never did any harm."
+      ]
+    },
+    {
+      "id": "eyes",
+      "name": "Tired eyes",
+      "summary": "Long night flights play tricks on people.",
+      "for": [
+        "The crews were flying in great danger."
+      ],
+      "against": [
+        "Several people saw the same lights."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "crew",
+        "kind": "person",
+        "label": "Schlueter and his crew",
+        "note": "Three men in one plane.",
+        "sources": [
+          "smith"
+        ]
+      },
+      {
+        "id": "plane",
+        "kind": "object",
+        "label": "The Beaufighter",
+        "note": "A night fighter of the 415th.",
+        "sources": [
+          "smith"
+        ],
+        "image": "File:415th Night Fighter Squadron - Bristol Beaufighter.jpg"
+      },
+      {
+        "id": "rhine",
+        "kind": "place",
+        "label": "The Rhine valley",
+        "note": "Where the lights were seen.",
+        "sources": [
+          "smith"
+        ]
+      },
+      {
+        "id": "lights",
+        "kind": "event",
+        "label": "The orange lights",
+        "note": "Eight to ten in a row.",
+        "sources": [
+          "grunge"
+        ]
+      },
+      {
+        "id": "comic",
+        "kind": "document",
+        "label": "Smokey Stover",
+        "note": "The comic behind the name.",
+        "sources": [
+          "hist"
+        ]
+      },
+      {
+        "id": "radar",
+        "kind": "object",
+        "label": "The radar",
+        "note": "It showed nothing.",
+        "sources": [
+          "smith"
+        ]
+      },
+      {
+        "id": "glow",
+        "kind": "theory",
+        "label": "An electric glow",
+        "note": "Suggested later.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "crew",
+        "to": "plane",
+        "label": "flew",
+        "type": "fact"
+      },
+      {
+        "from": "plane",
+        "to": "rhine",
+        "label": "was over",
+        "type": "fact"
+      },
+      {
+        "from": "crew",
+        "to": "lights",
+        "label": "reported",
+        "type": "witness"
+      },
+      {
+        "from": "comic",
+        "to": "lights",
+        "label": "gave a name to",
+        "type": "fact"
+      },
+      {
+        "from": "radar",
+        "to": "lights",
+        "label": "did not show",
+        "type": "fact"
+      },
+      {
+        "from": "glow",
+        "to": "lights",
+        "label": "might explain",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Did all the crews see the same thing?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Foo fighter",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Foo_fighter"
+    },
+    {
+      "id": "smith",
+      "title": "What were the mysterious foo fighters?",
+      "publisher": "Smithsonian Magazine",
+      "year": "",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/what-were-mysterious-foo-fighters-sighted-ww2-night-flyers-180959847/"
+    },
+    {
+      "id": "hist",
+      "title": "Orange lights and the foo fighters",
+      "publisher": "History.com",
+      "year": "",
+      "url": "https://www.history.com/articles/wwii-ufos-allied-airmen-orange-lights-foo-fighters"
+    },
+    {
+      "id": "tp",
+      "title": "The first time US pilots met UFOs",
+      "publisher": "Task and Purpose",
+      "year": "",
+      "url": "https://taskandpurpose.com/history/foo-fighters-military-world-war-ii/"
+    },
+    {
+      "id": "grunge",
+      "title": "The foo fighters of World War II",
+      "publisher": "Grunge",
+      "year": "",
+      "url": "https://www.grunge.com/1215167/the-mysterious-foo-fighters-of-world-war-ii/"
+    },
+    {
+      "id": "mig",
+      "title": "The glowing orbs that chased pilots",
+      "publisher": "MiGFlug",
+      "year": "",
+      "url": "https://migflug.com/jetflights/?p=12125928"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:415th Night Fighter Squadron - Bristol Beaufighter.jpg",
+      "caption": "A Beaufighter of the 415th Night Fighter Squadron",
+      "alt": "Old photo of a two-engine fighter plane parked on an airfield"
+    }
+  ],
+  "related": [
+    "battle-of-los-angeles",
+    "kenneth-arnold"
+  ]
+}

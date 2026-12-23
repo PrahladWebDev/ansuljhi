@@ -1,0 +1,384 @@
+{
+  "slug": "shastri-death",
+  "category": "unsolved",
+  "title": "The death of Lal Bahadur Shastri",
+  "titleHi": "लाल बहादुर शास्त्री की मृत्यु",
+  "status": "disputed",
+  "statusNote": "The official cause is a heart attack. No post-mortem was done, and his family has asked for the papers to be opened.",
+  "tags": [
+    "prime minister",
+    "tashkent",
+    "1966",
+    "rti"
+  ],
+  "place": "Tashkent",
+  "state": "Tashkent",
+  "country": "Uzbekistan",
+  "map": {
+    "lat": 41.3111,
+    "lng": 69.2797
+  },
+  "year": 1966,
+  "yearLabel": "11 January 1966",
+  "art": "threads",
+  "question": "Was it a heart attack, and why was there no post-mortem?",
+  "summary": "India's Prime Minister signed a peace agreement with Pakistan in Tashkent. A few hours later he was dead. Doctors said that it was his heart. The questions have lasted for sixty years.",
+  "sections": [
+    {
+      "heading": "The last night",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Shastri had been in Tashkent since 4 January 1966 for peace talks led by the Soviet premier, Alexei Kosygin.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He signed the Tashkent Declaration on 10 January. He died early the next morning, aged 61.",
+          "sources": [
+            "wiki",
+            "wire"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The doctors' report said that he had felt well that evening. It gave an acute heart attack as the likely cause and noted earlier heart trouble.",
+          "sources": [
+            "cic"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The questions",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "No post-mortem was done in Tashkent or in Delhi.",
+          "sources": [
+            "dh",
+            "wire"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "His wife Lalita said that his face was blue and that it had white spots.",
+          "sources": [
+            "quint"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Kuldip Nayar, his media adviser, said that a post-mortem hadn't crossed his mind at the time but could have been done.",
+          "sources": [
+            "dh"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "The senior minister Morarji Desai said in 1970 that he was sure there was no foul play.",
+          "sources": [
+            "dna"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The papers",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The Prime Minister's Office said that it held one classified document about the death and would not release it.",
+          "sources": [
+            "dh"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2018 the Central Information Commission said that people's right to know the truth couldn't be brushed aside.",
+          "sources": [
+            "wire2",
+            "hans"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Records of an inquiry by a committee under Raj Narain can't be found.",
+          "sources": [
+            "out",
+            "hans"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Two of his sons asked for the papers to be opened. A grandson said that he was willing to accept a heart attack but wanted to see the letters from 1966.",
+          "sources": [
+            "gulf",
+            "out"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Many stories name a poisoner or a foreign power. None has evidence behind it that anyone can check.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "4 January 1966",
+      "text": "The talks in Tashkent begin.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "10 January 1966",
+      "text": "The declaration is signed.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "11 January 1966",
+      "text": "Shastri dies.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "The Information Commission asks for openness.",
+      "sources": [
+        "wire2"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "heart",
+      "name": "A heart attack",
+      "summary": "The strain was too much for a heart that was already weak.",
+      "for": [
+        "The doctors' report says so.",
+        "He had had heart trouble before."
+      ],
+      "against": [
+        "No post-mortem was done to confirm it."
+      ]
+    },
+    {
+      "id": "foul",
+      "name": "Foul play",
+      "summary": "Someone caused his death.",
+      "for": [
+        "His family noticed marks on his face and body.",
+        "Some papers are still closed."
+      ],
+      "against": [
+        "No evidence of poison has been made public.",
+        "Closed papers are not proof of a crime."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "sha",
+        "kind": "person",
+        "label": "Lal Bahadur Shastri",
+        "note": "Prime Minister of India.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "tash",
+        "kind": "document",
+        "label": "The Tashkent Declaration",
+        "note": "Signed hours before.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "med",
+        "kind": "document",
+        "label": "The doctors' report",
+        "note": "An acute heart attack.",
+        "sources": [
+          "cic"
+        ]
+      },
+      {
+        "id": "lal",
+        "kind": "person",
+        "label": "Lalita Shastri",
+        "note": "She noticed the marks.",
+        "sources": [
+          "quint"
+        ]
+      },
+      {
+        "id": "pmo",
+        "kind": "document",
+        "label": "One closed document",
+        "note": "Held by the PMO.",
+        "sources": [
+          "dh"
+        ]
+      },
+      {
+        "id": "raj",
+        "kind": "document",
+        "label": "The Raj Narain inquiry",
+        "note": "Its records are lost.",
+        "sources": [
+          "out"
+        ]
+      },
+      {
+        "id": "heart",
+        "kind": "theory",
+        "label": "A heart attack",
+        "note": "The official cause.",
+        "sources": []
+      },
+      {
+        "id": "foul",
+        "kind": "theory",
+        "label": "Foul play",
+        "note": "Never proved.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "sha",
+        "to": "tash",
+        "label": "signed",
+        "type": "fact"
+      },
+      {
+        "from": "med",
+        "to": "sha",
+        "label": "explains the death of",
+        "type": "fact"
+      },
+      {
+        "from": "med",
+        "to": "heart",
+        "label": "supports",
+        "type": "fact"
+      },
+      {
+        "from": "lal",
+        "to": "sha",
+        "label": "saw marks on",
+        "type": "witness"
+      },
+      {
+        "from": "lal",
+        "to": "foul",
+        "label": "suspected",
+        "type": "witness"
+      },
+      {
+        "from": "raj",
+        "to": "sha",
+        "label": "looked into the death of",
+        "type": "fact"
+      },
+      {
+        "from": "pmo",
+        "to": "sha",
+        "label": "is about",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "What does the closed document say?",
+    "Where are the records of the inquiry?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Death and state funeral of Lal Bahadur Shastri",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Death_and_state_funeral_of_Lal_Bahadur_Shastri"
+    },
+    {
+      "id": "cic",
+      "title": "Central Information Commission order on Shastri's death",
+      "publisher": "Indian Kanoon",
+      "year": "2018",
+      "url": "https://indiankanoon.org/doc/79503354/"
+    },
+    {
+      "id": "dh",
+      "title": "Autopsy on Shastri could have been done",
+      "publisher": "Deccan Herald",
+      "year": "",
+      "url": "https://www.deccanherald.com/india/autopsy-shastri-could-have-been-2556391"
+    },
+    {
+      "id": "wire",
+      "title": "CIC order puts spotlight on the death of Lal Bahadur Shastri",
+      "publisher": "The Wire",
+      "year": "",
+      "url": "https://thewire.in/government/cic-order-puts-spotlight-on-mysterious-death-of-lal-bahadur-shastri"
+    },
+    {
+      "id": "wire2",
+      "title": "Lal Bahadur Shastri death records",
+      "publisher": "The Wire",
+      "year": "",
+      "url": "https://thewire.in/government/lal-bahadur-shastri-death-records-cic"
+    },
+    {
+      "id": "hans",
+      "title": "Make Raj Narain committee records public",
+      "publisher": "The Hans India",
+      "year": "2018",
+      "url": "https://www.thehansindia.com/posts/index/National/2018-05-13/Make-Raj-Narain-committee-records-on-Lal-Bahadur-Shastris-death-public-CIC-directs-PMO/381022"
+    },
+    {
+      "id": "out",
+      "title": "Tashkent whodunit: an enduring tale",
+      "publisher": "Outlook",
+      "year": "",
+      "url": "https://www.outlookindia.com/national/tashkent-whodunit-an-enduring-tale-news-281537"
+    },
+    {
+      "id": "gulf",
+      "title": "Lal Bahadur Shastri's kin ask for the papers",
+      "publisher": "Gulf News",
+      "year": "",
+      "url": "https://gulfnews.com/world/asia/india/ex-pm-lal-bahadur-shastris-kin-say-he-may-have-been-killed-1.1590280"
+    },
+    {
+      "id": "quint",
+      "title": "The family wants the death demystified",
+      "publisher": "The Quint",
+      "year": "",
+      "url": "https://www.thequint.com/news/india/yes-to-neta-ji-why-not-shastri-ji-family-wants-death-demystified"
+    },
+    {
+      "id": "dna",
+      "title": "All you need to know about the death of Shastri",
+      "publisher": "DNA",
+      "year": "2019",
+      "url": "https://dnaindia.com/bollywood/photo-gallery-the-tashkent-files-here-s-all-you-need-to-know-about-the-mysterious-death-of-dr-lal-bahadur-shastri-2730995"
+    }
+  ],
+  "images": [],
+  "related": [
+    "netaji-bose",
+    "nagarwala-case"
+  ]
+}

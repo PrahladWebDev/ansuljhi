@@ -1,0 +1,314 @@
+{
+  "slug": "cottingley-fairies",
+  "category": "paranormal",
+  "title": "The Cottingley fairies",
+  "titleHi": "कॉटिंगली की परियाँ",
+  "status": "solved",
+  "statusNote": "The two cousins said in 1983 that they had used paper cut-outs. One of them always stood by the last photo.",
+  "tags": [
+    "photos",
+    "hoax",
+    "england"
+  ],
+  "place": "Cottingley, near Bradford",
+  "state": "England",
+  "country": "United Kingdom",
+  "map": {
+    "lat": 53.8289,
+    "lng": -1.8207
+  },
+  "year": 1917,
+  "yearLabel": "1917 to 1920",
+  "art": "lake",
+  "question": "How did two girls fool the man who invented Sherlock Holmes?",
+  "summary": "Two cousins borrowed a camera and came back with photographs of fairies. Sir Arthur Conan Doyle told the world that they were real. The girls kept the secret for more than sixty years.",
+  "sections": [
+    {
+      "heading": "By the stream",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 1917 Elsie Wright, 16, and Frances Griffiths, 9, took photos behind Elsie's house in Cottingley.",
+          "sources": [
+            "wiki",
+            "gac"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The story began when Frances was told off for getting her shoes wet. She said that she went to the stream to see the fairies.",
+          "sources": [
+            "gac"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Elsie had been to art college and had worked in a photo studio.",
+          "sources": [
+            "psi",
+            "gac"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Conan Doyle",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Elsie's mother talked about the photos at a meeting in Bradford, and they reached Sir Arthur Conan Doyle.",
+          "sources": [
+            "psi",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He used them in an article for the Christmas 1920 issue of The Strand Magazine. He believed that they were real.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The confession",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 1983 both women said that the fairies were drawings, copied from Princess Mary's Gift Book and held up with hatpins.",
+          "sources": [
+            "psi",
+            "huk"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Frances said until the end that the fifth photo was real. Elsie said that all five were fakes.",
+          "sources": [
+            "bm",
+            "huk"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The photos and cameras are in the National Science and Media Museum in Bradford.",
+          "sources": [
+            "wiki",
+            "nsmm"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "July 1917",
+      "text": "The first photo.",
+      "sources": [
+        "nsmm"
+      ]
+    },
+    {
+      "date": "December 1920",
+      "text": "The article in The Strand.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1983",
+      "text": "The cousins tell the truth.",
+      "sources": [
+        "psi"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "cutouts",
+      "name": "Paper and hatpins",
+      "summary": "The girls drew the fairies and photographed them.",
+      "for": [
+        "Both of them said so.",
+        "The same figures are in a children's book."
+      ],
+      "against": [
+        "It doesn't settle what Frances believed about the fifth photo."
+      ]
+    },
+    {
+      "id": "fifth",
+      "name": "One photo was real",
+      "summary": "The last picture is different from the others.",
+      "for": [
+        "Frances never changed her story."
+      ],
+      "against": [
+        "Elsie said that it was a fake too."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "girls",
+        "kind": "person",
+        "label": "Elsie and Frances",
+        "note": "Cousins, 16 and 9.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "beck",
+        "kind": "place",
+        "label": "The stream",
+        "note": "Behind the house.",
+        "sources": [
+          "gac"
+        ]
+      },
+      {
+        "id": "photos",
+        "kind": "document",
+        "label": "The five photographs",
+        "note": "Taken from 1917 to 1920.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "doyle",
+        "kind": "person",
+        "label": "Arthur Conan Doyle",
+        "note": "He believed them.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "strand",
+        "kind": "document",
+        "label": "The Strand article",
+        "note": "Christmas 1920.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Cottingley Fairies, page 463, The Strand Magazine - 1920 - Vol.Jul-Dec.jpg"
+      },
+      {
+        "id": "book",
+        "kind": "object",
+        "label": "Princess Mary's Gift Book",
+        "note": "Where the figures came from.",
+        "sources": [
+          "huk"
+        ]
+      },
+      {
+        "id": "fifth",
+        "kind": "theory",
+        "label": "One was real",
+        "note": "Frances said so.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "girls",
+        "to": "beck",
+        "label": "played by",
+        "type": "fact"
+      },
+      {
+        "from": "girls",
+        "to": "photos",
+        "label": "took",
+        "type": "fact"
+      },
+      {
+        "from": "doyle",
+        "to": "strand",
+        "label": "wrote",
+        "type": "fact"
+      },
+      {
+        "from": "strand",
+        "to": "photos",
+        "label": "printed",
+        "type": "fact"
+      },
+      {
+        "from": "book",
+        "to": "photos",
+        "label": "gave the figures for",
+        "type": "fact"
+      },
+      {
+        "from": "fifth",
+        "to": "photos",
+        "label": "is about one of",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "What did Frances really think she saw?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Cottingley Fairies",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Cottingley_Fairies"
+    },
+    {
+      "id": "nsmm",
+      "title": "Image manipulation is nothing new",
+      "publisher": "National Science and Media Museum",
+      "year": "",
+      "url": "https://blog.scienceandmediamuseum.org.uk/the-story-of-the-cottingley-fairies-shows-that-image-manipulation-is-nothing-new/"
+    },
+    {
+      "id": "gac",
+      "title": "The Cottingley Fairies: a study in deception",
+      "publisher": "University of Leeds, on Google Arts and Culture",
+      "year": "",
+      "url": "https://artsandculture.google.com/story/lgVB6Ceti9WVAw"
+    },
+    {
+      "id": "psi",
+      "title": "Cottingley Fairies",
+      "publisher": "Psi Encyclopedia",
+      "year": "",
+      "url": "https://psi-encyclopedia.spr.ac.uk/articles/cottingley-fairies"
+    },
+    {
+      "id": "huk",
+      "title": "The Cottingley Fairies",
+      "publisher": "Historic UK",
+      "year": "",
+      "url": "https://www.historic-uk.com/CultureUK/The-Cottingley-Fairies/"
+    },
+    {
+      "id": "bm",
+      "title": "Cottingley Fairies",
+      "publisher": "Bradford Museums",
+      "year": "2017",
+      "url": "https://bradfordmuseums.org/?p=3426"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Cottingley Fairies, page 463, The Strand Magazine - 1920 - Vol.Jul-Dec.jpg",
+      "caption": "The first page of Conan Doyle's article in The Strand Magazine",
+      "alt": "Old magazine page with the headline Fairies Photographed by A. Conan Doyle"
+    }
+  ],
+  "related": [
+    "loch-ness",
+    "crop-circles"
+  ]
+}

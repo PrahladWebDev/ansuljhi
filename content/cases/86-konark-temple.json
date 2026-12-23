@@ -1,0 +1,373 @@
+{
+  "slug": "konark-temple",
+  "category": "ancient",
+  "title": "Konark and the magnet in the tower",
+  "titleHi": "कोणार्क का चुंबक",
+  "status": "disputed",
+  "statusNote": "There is no evidence of the giant magnet. Why the main tower fell is still argued.",
+  "tags": [
+    "odisha",
+    "temple",
+    "magnet",
+    "sun"
+  ],
+  "place": "Konark",
+  "state": "Odisha",
+  "country": "India",
+  "map": {
+    "lat": 19.8876,
+    "lng": 86.0945
+  },
+  "year": 1250,
+  "yearLabel": "About 1250",
+  "art": "ruins",
+  "question": "Why did the great tower fall, and was there ever a magnet?",
+  "summary": "The Sun Temple at Konark is a stone chariot with giant wheels. Its tower fell long ago. The story says that a 52-ton magnet at the top made the idol float and pulled ships on to the shore.",
+  "sections": [
+    {
+      "heading": "The chariot",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The temple was built around 1250 by king Narasingha Deva I of the Eastern Ganga dynasty.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It is shaped like a chariot for the sun god. Its tower was once more than 200 feet high.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "European sailors called it the Black Pagoda and used it to find their way.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Part of the tower was still standing in a drawing of 1838. It fell later.",
+          "sources": [
+            "swa"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The magnet",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "The story says that a 52-ton lodestone sat on top. The idol floated, and ships were dragged off course.",
+          "sources": [
+            "op",
+            "sav"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Sailors are said to have taken the stone away, and then the tower fell.",
+          "sources": [
+            "op2",
+            "dev"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Stories of floating idols and wrecked ships are told about other temples too.",
+          "sources": [
+            "dev"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Nothing has been found that shows the magnet existed.",
+          "sources": [
+            "sav"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why did it fall?",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "Some say that it was never finished. Many historians disagree and think that it was complete by about 1260.",
+          "sources": [
+            "nwe"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Others point to natural damage or to attacks between the 15th and 17th centuries.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The hall that still stands was filled with sand to stop it from falling.",
+          "sources": [
+            "swa"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It has been a UNESCO World Heritage Site since 1984.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "About 1250",
+      "text": "The temple is built.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1676",
+      "text": "Sailors call it the Black Pagoda.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1838",
+      "text": "A drawing shows part of the tower.",
+      "sources": [
+        "swa"
+      ]
+    },
+    {
+      "date": "1984",
+      "text": "It becomes a World Heritage Site.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "nature",
+      "name": "It wore out",
+      "summary": "Weight, weather and time brought it down.",
+      "for": [
+        "It was very tall, on ground near the sea.",
+        "It fell in parts, over a long time."
+      ],
+      "against": [
+        "No single cause has been proved."
+      ]
+    },
+    {
+      "id": "attack",
+      "name": "It was damaged on purpose",
+      "summary": "Attackers broke it, and it slowly collapsed.",
+      "for": [
+        "Armies came through the region several times."
+      ],
+      "against": [
+        "Sources don't agree on when or by whom."
+      ]
+    },
+    {
+      "id": "magnet",
+      "name": "The magnet was removed",
+      "summary": "Without it the stones came apart.",
+      "for": [
+        "The story is well known."
+      ],
+      "against": [
+        "No trace of such a stone has been found."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "kon",
+        "kind": "place",
+        "label": "The Sun Temple",
+        "note": "A chariot in stone.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Konark Sun Temple wheel.jpg"
+      },
+      {
+        "id": "king",
+        "kind": "person",
+        "label": "Narasingha Deva I",
+        "note": "The king who built it.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "tower",
+        "kind": "object",
+        "label": "The fallen tower",
+        "note": "Once over 200 feet high.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "draw",
+        "kind": "document",
+        "label": "The 1838 drawing",
+        "note": "Part of it still stood.",
+        "sources": [
+          "swa"
+        ]
+      },
+      {
+        "id": "ship",
+        "kind": "person",
+        "label": "The sailors",
+        "note": "They steered by the temple.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "mag",
+        "kind": "theory",
+        "label": "The magnet",
+        "note": "No trace has been found.",
+        "sources": []
+      },
+      {
+        "id": "wear",
+        "kind": "theory",
+        "label": "It wore out",
+        "note": "Weight, weather and time.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "king",
+        "to": "kon",
+        "label": "built",
+        "type": "fact"
+      },
+      {
+        "from": "tower",
+        "to": "kon",
+        "label": "was part of",
+        "type": "fact"
+      },
+      {
+        "from": "draw",
+        "to": "tower",
+        "label": "shows",
+        "type": "fact"
+      },
+      {
+        "from": "ship",
+        "to": "kon",
+        "label": "steered by",
+        "type": "fact"
+      },
+      {
+        "from": "mag",
+        "to": "tower",
+        "label": "is said to have held up",
+        "type": "theory"
+      },
+      {
+        "from": "ship",
+        "to": "mag",
+        "label": "are said to have taken",
+        "type": "witness"
+      },
+      {
+        "from": "wear",
+        "to": "tower",
+        "label": "may have brought down",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "When exactly did the tower fall?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Konark Sun Temple",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Konark_Sun_Temple"
+    },
+    {
+      "id": "swa",
+      "title": "The many mysteries of the Konark Sun Temple",
+      "publisher": "Swarajya",
+      "year": "2018",
+      "url": "https://swarajyamag.com/ideas/the-many-mysteries-of-the-konark-sun-temple"
+    },
+    {
+      "id": "op",
+      "title": "The 52-ton magnet of Konark",
+      "publisher": "Orissa Post",
+      "year": "",
+      "url": "https://www.orissapost.com/?p=355772"
+    },
+    {
+      "id": "op2",
+      "title": "The temple that could pull ships",
+      "publisher": "Orissa Post",
+      "year": "",
+      "url": "https://www.orissapost.com/this-sea-side-indian-temple-could-pull-ships-towards-its-shores"
+    },
+    {
+      "id": "sav",
+      "title": "Konark Sun Temple mystery",
+      "publisher": "Savaari",
+      "year": "",
+      "url": "https://www.savaari.com/blog/mystery-of-the-konark-sun-temple/"
+    },
+    {
+      "id": "dev",
+      "title": "Why stories of floating idols endure",
+      "publisher": "Devdutt Pattanaik",
+      "year": "2023",
+      "url": "https://devdutt.com/?p=45861"
+    },
+    {
+      "id": "nwe",
+      "title": "Konark Sun Temple",
+      "publisher": "New World Encyclopedia",
+      "year": "",
+      "url": "https://www.newworldencyclopedia.org/entry/Konark_Sun_Temple"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Konark Sun Temple wheel.jpg",
+      "caption": "One of the stone wheels of the sun god's chariot",
+      "alt": "Large carved stone wheel with thick spokes on the wall of a richly carved temple"
+    },
+    {
+      "commons": "File:Konark Sun Temple 6.jpg",
+      "caption": "The middle of a wheel, close up",
+      "alt": "Close view of a carved stone wheel hub with small figures in round frames"
+    }
+  ],
+  "related": [
+    "kailasa-temple",
+    "dwarka"
+  ]
+}

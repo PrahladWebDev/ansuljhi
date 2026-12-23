@@ -1,0 +1,305 @@
+{
+  "slug": "beale-ciphers",
+  "category": "unsolved",
+  "title": "The Beale ciphers",
+  "titleHi": "बील के गुप्त संदेश",
+  "status": "disputed",
+  "statusNote": "One of three codes is solved. Many experts think that the whole story was invented to sell a pamphlet.",
+  "tags": [
+    "cipher",
+    "treasure",
+    "virginia"
+  ],
+  "place": "Bedford County",
+  "state": "Virginia",
+  "country": "United States",
+  "map": {
+    "lat": 37.3843,
+    "lng": -79.7256
+  },
+  "year": 1885,
+  "yearLabel": "1885",
+  "art": "rings",
+  "question": "Is there gold in the Virginia hills, or only a good story?",
+  "summary": "A pamphlet of 1885 printed three pages of numbers. One had been decoded and described a treasure of gold, silver and jewels. The page that says where it is has never been read.",
+  "sections": [
+    {
+      "heading": "The story",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The pamphlet says that Thomas J. Beale buried a treasure in Bedford County, Virginia, between 1819 and 1821.",
+          "sources": [
+            "wiki",
+            "amuse"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He is said to have left a box with an innkeeper, Robert Morriss, and never come back.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "There is no solid record that Beale existed.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The numbers",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The second page was solved with the Declaration of Independence. Each number stands for a word, and the first letter of that word is used.",
+          "sources": [
+            "gvsu",
+            "nsa"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It lists gold, silver and jewels, about four miles from Buford's.",
+          "sources": [
+            "gvsu"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The first page should give the exact place. The third should name the owners. Neither has been solved.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The doubts",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 1980 the code expert Jim Gillogly put the first page through the same key. He found letters in alphabetical order, which should not happen in a real message.",
+          "sources": [
+            "nsa",
+            "amuse"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Some words in the pamphlet, such as stampeding, seem too modern for the 1820s.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "The writer Joe Nickell argues that the man who published the pamphlet, James B. Ward, wrote all of it.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1819 to 1821",
+      "text": "The treasure is said to be buried.",
+      "sources": [
+        "amuse"
+      ]
+    },
+    {
+      "date": "1885",
+      "text": "The pamphlet goes on sale.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1980",
+      "text": "Gillogly's article.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "real",
+      "name": "The treasure is real",
+      "summary": "The other pages use a key that nobody has found.",
+      "for": [
+        "One page does decode into a clear message."
+      ],
+      "against": [
+        "No record of Beale has been found."
+      ]
+    },
+    {
+      "id": "hoax",
+      "name": "It is a hoax",
+      "summary": "Someone wrote it to sell copies.",
+      "for": [
+        "Alphabetical letters turn up in the first page.",
+        "Some words are too late for the story."
+      ],
+      "against": [
+        "Nobody ever confessed."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "pam",
+        "kind": "document",
+        "label": "The Beale Papers",
+        "note": "A pamphlet for fifty cents.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Beale Papers (1885) - Cover.jpg"
+      },
+      {
+        "id": "beale",
+        "kind": "person",
+        "label": "Thomas J. Beale",
+        "note": "Known only from the pamphlet.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "two",
+        "kind": "document",
+        "label": "Page two",
+        "note": "Solved.",
+        "sources": [
+          "gvsu"
+        ]
+      },
+      {
+        "id": "one",
+        "kind": "document",
+        "label": "Page one",
+        "note": "The place. Unsolved.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "dec",
+        "kind": "document",
+        "label": "Declaration of Independence",
+        "note": "The key to page two.",
+        "sources": [
+          "gvsu"
+        ]
+      },
+      {
+        "id": "gold",
+        "kind": "object",
+        "label": "The treasure",
+        "note": "Never found.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "hoax",
+        "kind": "theory",
+        "label": "A hoax",
+        "note": "Many experts think so.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "pam",
+        "to": "beale",
+        "label": "tells the story of",
+        "type": "fact"
+      },
+      {
+        "from": "pam",
+        "to": "one",
+        "label": "printed",
+        "type": "fact"
+      },
+      {
+        "from": "dec",
+        "to": "two",
+        "label": "solves",
+        "type": "fact"
+      },
+      {
+        "from": "two",
+        "to": "gold",
+        "label": "describes",
+        "type": "fact"
+      },
+      {
+        "from": "one",
+        "to": "gold",
+        "label": "should lead to",
+        "type": "fact"
+      },
+      {
+        "from": "hoax",
+        "to": "pam",
+        "label": "would explain",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "What is the key to the other two pages?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Beale ciphers",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Beale_ciphers"
+    },
+    {
+      "id": "nsa",
+      "title": "What are the Beale Ciphers, and are they a hoax?",
+      "publisher": "US National Security Agency release",
+      "year": "",
+      "url": "https://media.defense.gov/2021/Jul/15/2002763580/-1/-1/0/DOC2453995.PDF"
+    },
+    {
+      "id": "gvsu",
+      "title": "The Beale Treasure",
+      "publisher": "Grand Valley State University",
+      "year": "",
+      "url": "https://faculty.gvsu.edu/aboufade/web/enigma/Beale/Welcome.htm"
+    },
+    {
+      "id": "amuse",
+      "title": "The Beale Ciphers",
+      "publisher": "Amusing Planet",
+      "year": "2026",
+      "url": "https://www.amusingplanet.com/2026/07/the-beale-ciphers.html"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Beale Papers (1885) - Cover.jpg",
+      "caption": "The cover of the pamphlet from 1885",
+      "alt": "Old printed cover with the title The Beale Papers and the price fifty cents"
+    }
+  ],
+  "related": [
+    "oak-island",
+    "zodiac-killer",
+    "voynich-manuscript"
+  ]
+}

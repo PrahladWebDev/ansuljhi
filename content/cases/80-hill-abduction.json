@@ -1,0 +1,335 @@
+{
+  "slug": "hill-abduction",
+  "category": "sky",
+  "title": "The lost hours of Betty and Barney Hill",
+  "titleHi": "बेटी और बार्नी हिल",
+  "status": "disputed",
+  "statusNote": "Their own doctor thought that the story came from dreams. The Hills believed that it was real.",
+  "tags": [
+    "abduction",
+    "new hampshire",
+    "hypnosis"
+  ],
+  "place": "White Mountains",
+  "state": "New Hampshire",
+  "country": "United States",
+  "map": {
+    "lat": 43.9086,
+    "lng": -71.6639
+  },
+  "year": 1961,
+  "yearLabel": "19 September 1961",
+  "art": "rings",
+  "question": "What happened in the two hours that they couldn't remember?",
+  "summary": "A couple driving home at night saw a light that seemed to follow their car. They got home two hours late. Under hypnosis they described being taken aboard a craft. Almost every abduction story since then sounds like theirs.",
+  "sections": [
+    {
+      "heading": "The drive",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Betty and Barney Hill were driving home to Portsmouth, New Hampshire, on the night of 19 September 1961.",
+          "sources": [
+            "skep",
+            "bpl"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "They saw a bright light that moved oddly and came closer.",
+          "sources": [
+            "mf",
+            "hist"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Later they realised that they couldn't account for about two hours.",
+          "sources": [
+            "hist",
+            "mf"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Under hypnosis",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Soon after the drive Betty wrote down a set of dreams about being taken by strange men.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In December 1963 they went to Dr Benjamin Simon, a psychiatrist in Boston, because of anxiety and bad sleep.",
+          "sources": [
+            "bpl"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Under hypnosis both described being taken aboard a craft and examined. Betty drew a map of stars.",
+          "sources": [
+            "hist",
+            "bt"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the doctor thought",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Dr Simon believed that something had upset them badly. He thought that the story itself came from Betty's dreams, which Barney had heard about.",
+          "sources": [
+            "bt",
+            "bpl"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "The light that they first saw may have been the planet Jupiter.",
+          "sources": [
+            "bt"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Some people matched the map to the stars of Zeta Reticuli. Critics say that so simple a map can be matched to many patterns.",
+          "sources": [
+            "wiki",
+            "disc"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "19 September 1961",
+      "text": "The drive home.",
+      "sources": [
+        "skep"
+      ]
+    },
+    {
+      "date": "November 1961",
+      "text": "Betty writes down her dreams.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "14 December 1963",
+      "text": "The first visit to Dr Simon.",
+      "sources": [
+        "bpl"
+      ]
+    },
+    {
+      "date": "1966",
+      "text": "A book makes the story famous.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "dream",
+      "name": "Dreams and worry",
+      "summary": "A real fright turned into dreams, and hypnosis turned the dreams into memories.",
+      "for": [
+        "The hypnosis stories follow Betty's dreams.",
+        "Their own doctor thought so."
+      ],
+      "against": [
+        "Both of them were truly distressed."
+      ]
+    },
+    {
+      "id": "real",
+      "name": "It happened",
+      "summary": "They were taken by visitors.",
+      "for": [
+        "They told similar stories in separate sessions."
+      ],
+      "against": [
+        "The stories were not the same in every detail.",
+        "No physical proof has held up."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "hills",
+        "kind": "person",
+        "label": "Betty and Barney Hill",
+        "note": "A couple from Portsmouth.",
+        "sources": [
+          "bpl"
+        ]
+      },
+      {
+        "id": "road",
+        "kind": "place",
+        "label": "The mountain road",
+        "note": "New Hampshire, at night.",
+        "sources": [
+          "skep"
+        ]
+      },
+      {
+        "id": "light",
+        "kind": "event",
+        "label": "The light",
+        "note": "It seemed to follow them.",
+        "sources": [
+          "mf"
+        ]
+      },
+      {
+        "id": "dreams",
+        "kind": "document",
+        "label": "Betty's dreams",
+        "note": "Written down in 1961.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "simon",
+        "kind": "person",
+        "label": "Dr Benjamin Simon",
+        "note": "A Boston psychiatrist.",
+        "sources": [
+          "bpl"
+        ]
+      },
+      {
+        "id": "map",
+        "kind": "document",
+        "label": "The star map",
+        "note": "Drawn after hypnosis.",
+        "sources": [
+          "bt"
+        ]
+      },
+      {
+        "id": "dream",
+        "kind": "theory",
+        "label": "It came from dreams",
+        "note": "The doctor's view.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "hills",
+        "to": "road",
+        "label": "drove along",
+        "type": "fact"
+      },
+      {
+        "from": "hills",
+        "to": "light",
+        "label": "saw",
+        "type": "witness"
+      },
+      {
+        "from": "hills",
+        "to": "dreams",
+        "label": "kept notes of",
+        "type": "fact"
+      },
+      {
+        "from": "simon",
+        "to": "hills",
+        "label": "treated",
+        "type": "fact"
+      },
+      {
+        "from": "hills",
+        "to": "map",
+        "label": "drew",
+        "type": "fact"
+      },
+      {
+        "from": "simon",
+        "to": "dream",
+        "label": "believed",
+        "type": "fact"
+      },
+      {
+        "from": "dreams",
+        "to": "dream",
+        "label": "support",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "What did they see at the start of the drive?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Barney and Betty Hill incident",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Barney_and_Betty_Hill_incident"
+    },
+    {
+      "id": "bpl",
+      "title": "The abduction of Betty and Barney Hill",
+      "publisher": "Boston Public Library",
+      "year": "",
+      "url": "https://www.bpl.org/blogs/post/the-abduction-of-betty-and-barney-hill/"
+    },
+    {
+      "id": "hist",
+      "title": "How the Hills' story defined the genre",
+      "publisher": "History.com",
+      "year": "",
+      "url": "https://www.history.com/articles/first-alien-abduction-account-barney-betty-hill"
+    },
+    {
+      "id": "bt",
+      "title": "A model for explaining alien abduction stories",
+      "publisher": "Big Think",
+      "year": "",
+      "url": "https://bigthink.com/the-past/a-two-stage-psychological-model-for-explaining-alien-abduction-stories/"
+    },
+    {
+      "id": "mf",
+      "title": "Betty and Barney Hill",
+      "publisher": "Mental Floss",
+      "year": "",
+      "url": "https://www.mentalfloss.com/culture/weird/betty-and-barney-hill-alien-abduction"
+    },
+    {
+      "id": "skep",
+      "title": "Betty and Barney Hill",
+      "publisher": "Skeptoid",
+      "year": "",
+      "url": "https://skeptoid.com/episodes/124"
+    },
+    {
+      "id": "disc",
+      "title": "Star-struck and spooked",
+      "publisher": "Discovery UK",
+      "year": "",
+      "url": "https://www.discoveryuk.com/mysteries/star-struck-and-spooked-the-betty-and-barney-hill-abduction/"
+    }
+  ],
+  "images": [],
+  "related": [
+    "roswell",
+    "belgian-ufo-wave"
+  ]
+}

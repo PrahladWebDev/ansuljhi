@@ -1,0 +1,291 @@
+{
+  "slug": "kaspar-hauser",
+  "category": "unsolved",
+  "title": "Kaspar Hauser, the boy from nowhere",
+  "titleHi": "कास्पर हाउज़र",
+  "status": "open",
+  "statusNote": "DNA has ruled out the most famous theory, that he was a stolen prince. Who he was is still unknown.",
+  "tags": [
+    "germany",
+    "identity",
+    "dna"
+  ],
+  "place": "Nuremberg",
+  "state": "Bavaria",
+  "country": "Germany",
+  "map": {
+    "lat": 49.4521,
+    "lng": 11.0767
+  },
+  "year": 1828,
+  "yearLabel": "26 May 1828",
+  "art": "threads",
+  "question": "Who was the boy who said that he had grown up in the dark?",
+  "summary": "A teenage boy walked into Nuremberg in 1828. He said that he had lived alone in a dark cell for as long as he could remember. Five years later he died of a stab wound. All of Europe wondered who he was.",
+  "sections": [
+    {
+      "heading": "The stranger",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "He was found walking in the streets of Nuremberg on 26 May 1828. At first he was treated as a vagrant.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "He said that he had grown up in a dungeon, looked after by a man he never saw.",
+          "sources": [
+            "bath",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The town adopted him, and people gave money for his schooling.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "His death",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "He died on 17 December 1833 from a stab wound.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "How he got it is disputed. Even then some people said that he was an impostor.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The prince theory",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "People said that he was a prince of Baden, swapped as a baby for a dying child so that another branch of the family could rule.",
+          "sources": [
+            "le",
+            "bath"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2024 scientists compared DNA from several samples of his with the Baden family. It did not match.",
+          "sources": [
+            "bathp",
+            "le"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The study says that this rules out the prince theory.",
+          "sources": [
+            "bathp"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "26 May 1828",
+      "text": "He appears in Nuremberg.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "17 December 1833",
+      "text": "He dies.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "July 2024",
+      "text": "The DNA study is published.",
+      "sources": [
+        "bathp"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "true",
+      "name": "He told the truth",
+      "summary": "Someone did keep him locked away.",
+      "for": [
+        "The town believed him and took him in."
+      ],
+      "against": [
+        "Nobody has found the cell or the man."
+      ]
+    },
+    {
+      "id": "fake",
+      "name": "He made it up",
+      "summary": "He was a wanderer who told a good story and couldn't stop.",
+      "for": [
+        "People doubted him in his own time."
+      ],
+      "against": [
+        "It doesn't explain where he came from."
+      ]
+    },
+    {
+      "id": "prince",
+      "name": "He was a stolen prince",
+      "summary": "The house of Baden hid him.",
+      "for": [
+        "The story was widely believed."
+      ],
+      "against": [
+        "The DNA study of 2024 rules it out."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "kas",
+        "kind": "person",
+        "label": "Kaspar Hauser",
+        "note": "Found in 1828.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Kaspar hauser.jpg"
+      },
+      {
+        "id": "nur",
+        "kind": "place",
+        "label": "Nuremberg",
+        "note": "The town that adopted him.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "cell",
+        "kind": "place",
+        "label": "The dark cell",
+        "note": "Known only from his words.",
+        "sources": [
+          "bath"
+        ]
+      },
+      {
+        "id": "dna",
+        "kind": "document",
+        "label": "The DNA study",
+        "note": "Published in 2024.",
+        "sources": [
+          "bathp"
+        ]
+      },
+      {
+        "id": "prince",
+        "kind": "theory",
+        "label": "A stolen prince",
+        "note": "Ruled out.",
+        "sources": []
+      },
+      {
+        "id": "fake",
+        "kind": "theory",
+        "label": "He made it up",
+        "note": "Said even in his time.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "kas",
+        "to": "nur",
+        "label": "walked into",
+        "type": "fact"
+      },
+      {
+        "from": "kas",
+        "to": "cell",
+        "label": "said he came from",
+        "type": "witness"
+      },
+      {
+        "from": "dna",
+        "to": "kas",
+        "label": "tested samples from",
+        "type": "fact"
+      },
+      {
+        "from": "dna",
+        "to": "prince",
+        "label": "rules out",
+        "type": "fact"
+      },
+      {
+        "from": "fake",
+        "to": "cell",
+        "label": "would explain away",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Where did he come from?",
+    "Who stabbed him, or did he do it himself?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Kaspar Hauser",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Kaspar_Hauser"
+    },
+    {
+      "id": "bathp",
+      "title": "Kaspar Hauser's alleged noble origin",
+      "publisher": "iScience, on the University of Bath portal",
+      "year": "2024",
+      "url": "https://researchportal.bath.ac.uk/en/publications/kaspar-hausers-alleged-noble-origin-new-molecular-genetic-analyse/"
+    },
+    {
+      "id": "bath",
+      "title": "New DNA analysis helps bust a 200-year-old royal conspiracy theory",
+      "publisher": "University of Bath",
+      "year": "2024",
+      "url": "https://www.bath.ac.uk/announcements/new-dna-analysis-helps-bust-200-year-old-royal-conspiracy-theory/"
+    },
+    {
+      "id": "le",
+      "title": "New DNA analysis helps bust a 200-year-old royal conspiracy theory",
+      "publisher": "University of Leicester",
+      "year": "2024",
+      "url": "https://le.ac.uk/news/2024/july/kaspar-hauser"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Kaspar hauser.jpg",
+      "caption": "Kaspar Hauser with his hat and a letter, in an old drawing",
+      "alt": "Coloured drawing of a boy in a grey jacket and boots, holding a hat and a letter"
+    }
+  ],
+  "related": [
+    "princes-in-the-tower",
+    "somerton-man"
+  ]
+}

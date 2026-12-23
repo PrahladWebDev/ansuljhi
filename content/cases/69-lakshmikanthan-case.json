@@ -1,0 +1,332 @@
+{
+  "slug": "lakshmikanthan-case",
+  "category": "crime",
+  "title": "The case that broke a superstar: Lakshmikanthan",
+  "titleHi": "लक्ष्मीकांतन हत्याकांड",
+  "status": "open",
+  "statusNote": "Two film stars were convicted and later found innocent. The real killers were never found.",
+  "tags": [
+    "chennai",
+    "cinema",
+    "trial",
+    "journalist"
+  ],
+  "place": "Vepery, Chennai",
+  "state": "Tamil Nadu",
+  "country": "India",
+  "map": {
+    "lat": 13.0843,
+    "lng": 80.2625
+  },
+  "year": 1944,
+  "yearLabel": "7 November 1944",
+  "art": "threads",
+  "question": "Who killed the most feared gossip writer in Madras?",
+  "summary": "C. N. Lakshmikanthan printed the secrets of film stars. In 1944 he was attacked in the street and died. The police arrested the biggest star of Tamil cinema and its most loved comedian. They were innocent.",
+  "sections": [
+    {
+      "heading": "The writer",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Lakshmikanthan wrote about the private lives of film people. A lawyer in court called him the prince of yellow journalism.",
+          "sources": [
+            "dt"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Some said that he blackmailed people as well.",
+          "sources": [
+            "dt",
+            "play"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The attack",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "He was attacked in Vepery, Madras, on 7 November 1944 and died in hospital the next morning.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Police arrested several people, among them the star M. K. Thyagaraja Bhagavathar, the comedian N. S. Krishnan and the director S. M. Sriramulu Naidu.",
+          "sources": [
+            "wiki",
+            "mm"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Guilty, then innocent",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Naidu was acquitted. Bhagavathar and Krishnan were convicted, and the Madras High Court turned down their appeals.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They appealed to the Privy Council in London, which sent the case back. They were acquitted in April 1947.",
+          "sources": [
+            "wiki",
+            "mm"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "By then they had been in prison for nearly two and a half years.",
+          "sources": [
+            "mm"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Bhagavathar lost his money and never got his old place back. He died in 1959.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "His film Haridas opened in 1944 and ran through three Deepavalis.",
+          "sources": [
+            "dt2"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "7 November 1944",
+      "text": "Lakshmikanthan is attacked.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "November 1944",
+      "text": "The film stars are arrested.",
+      "sources": [
+        "sriram"
+      ]
+    },
+    {
+      "date": "April 1947",
+      "text": "Bhagavathar and Krishnan are acquitted.",
+      "sources": [
+        "mm"
+      ]
+    },
+    {
+      "date": "1959",
+      "text": "Bhagavathar dies.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "enemy",
+      "name": "Another person he had written about",
+      "summary": "He had many enemies, and one of them acted.",
+      "for": [
+        "He had printed secrets about many people."
+      ],
+      "against": [
+        "No such person has ever been proved."
+      ]
+    },
+    {
+      "id": "other",
+      "name": "A quarrel nobody looked into",
+      "summary": "The police settled on famous names and missed the real reason.",
+      "for": [
+        "The convictions did not stand.",
+        "The real killers were never identified."
+      ],
+      "against": [
+        "It is only a guess about what was missed."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "lak",
+        "kind": "person",
+        "label": "C. N. Lakshmikanthan",
+        "note": "A feared film journalist.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "vep",
+        "kind": "place",
+        "label": "Vepery",
+        "note": "Where he was attacked.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "mkt",
+        "kind": "person",
+        "label": "M. K. Thyagaraja Bhagavathar",
+        "note": "The star, later cleared.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:M.K.Thyagaraja Bhagavathar.jpg"
+      },
+      {
+        "id": "nsk",
+        "kind": "person",
+        "label": "N. S. Krishnan",
+        "note": "The comedian, later cleared.",
+        "sources": [
+          "mm"
+        ]
+      },
+      {
+        "id": "pc",
+        "kind": "document",
+        "label": "The Privy Council appeal",
+        "note": "It sent the case back.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "har",
+        "kind": "object",
+        "label": "Haridas",
+        "note": "A film that ran for three Deepavalis.",
+        "sources": [
+          "dt2"
+        ]
+      },
+      {
+        "id": "enemy",
+        "kind": "theory",
+        "label": "Another enemy",
+        "note": "Never proved.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "lak",
+        "to": "vep",
+        "label": "was attacked in",
+        "type": "fact"
+      },
+      {
+        "from": "lak",
+        "to": "mkt",
+        "label": "wrote about",
+        "type": "fact"
+      },
+      {
+        "from": "lak",
+        "to": "nsk",
+        "label": "wrote about",
+        "type": "fact"
+      },
+      {
+        "from": "pc",
+        "to": "mkt",
+        "label": "helped to free",
+        "type": "fact"
+      },
+      {
+        "from": "pc",
+        "to": "nsk",
+        "label": "helped to free",
+        "type": "fact"
+      },
+      {
+        "from": "mkt",
+        "to": "har",
+        "label": "starred in",
+        "type": "fact"
+      },
+      {
+        "from": "enemy",
+        "to": "lak",
+        "label": "may have killed",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Who attacked Lakshmikanthan, and why?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Lakshmikanthan murder case",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Lakshmikanthan_murder_case"
+    },
+    {
+      "id": "mm",
+      "title": "N. S. Krishnan",
+      "publisher": "Madras Musings",
+      "year": "2021",
+      "url": "https://www.madrasmusings.com/?p=10554"
+    },
+    {
+      "id": "dt",
+      "title": "Lakshmikanthan, a blackmailer on the prowl",
+      "publisher": "DT Next",
+      "year": "",
+      "url": "https://www.dtnext.in/news/chennai/lakshmikanthan-a-blackmailer-on-the-prowl-733811"
+    },
+    {
+      "id": "dt2",
+      "title": "The Tamil talkie that ran for three Deepavalis",
+      "publisher": "DT Next",
+      "year": "",
+      "url": "https://www.dtnext.in/amp/story/news/chennai/mkt--numero-uno-of-tamil-talkie-that-ran-uninterrupted-for-three-deepavalis"
+    },
+    {
+      "id": "sriram",
+      "title": "The site of Lakshmikantham's murder",
+      "publisher": "Sriram V.",
+      "year": "2012",
+      "url": "https://sriramv.com/2012/06/12/the-site-of-lakshmikanthams-murder/"
+    },
+    {
+      "id": "play",
+      "title": "Lakshmikanthan, a play preview",
+      "publisher": "Mumbai Theatre Guide",
+      "year": "",
+      "url": "https://mumbaitheatreguide.com/dramas/english/lakshmikanthan-english-play-preview.asp"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:M.K.Thyagaraja Bhagavathar.jpg",
+      "caption": "M. K. Thyagaraja Bhagavathar, the star who was wrongly convicted",
+      "alt": "Black and white portrait of a seated man with long hair and a patterned shawl"
+    }
+  ],
+  "related": [
+    "nanavati-case",
+    "nagarwala-case"
+  ]
+}

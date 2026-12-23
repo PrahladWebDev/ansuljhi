@@ -1,0 +1,326 @@
+{
+  "slug": "longyou-caves",
+  "category": "ancient",
+  "title": "The Longyou caves",
+  "titleHi": "लोंगयू की गुफाएँ",
+  "status": "open",
+  "statusNote": "People made them, more than 2,000 years ago by most estimates. Who and why is not known.",
+  "tags": [
+    "china",
+    "caves",
+    "chisel"
+  ],
+  "place": "Shiyan Beicun, Longyou",
+  "state": "Zhejiang",
+  "country": "China",
+  "map": {
+    "lat": 29.0616,
+    "lng": 119.184
+  },
+  "year": -200,
+  "yearLabel": "Around 200 BCE",
+  "art": "ruins",
+  "question": "Who dug these giant halls, and why did nobody write it down?",
+  "summary": "The village ponds were said to have no bottom. In 1992 some farmers bought a pump to find out. When the water was gone, they were standing in a huge hall cut by hand.",
+  "sections": [
+    {
+      "heading": "The pump",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In June 1992 villagers in Longyou, in eastern China, began to pump out a pond. It took 17 days.",
+          "sources": [
+            "wiki",
+            "amuse"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Under the water was a cave that people had made. A man named Wu Anai had started it.",
+          "sources": [
+            "ao",
+            "amuse"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In the end 24 caves were found.",
+          "sources": [
+            "wiki",
+            "disc"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The halls",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The caves cover about 30,000 square metres in all. Some are up to 30 metres high.",
+          "sources": [
+            "amuse"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Thick pillars were left to hold up the roof.",
+          "sources": [
+            "anc"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The walls, roofs and pillars are covered in even, parallel chisel lines.",
+          "sources": [
+            "wiki",
+            "anc"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The silence",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Pieces of pots found in the mud date from between 206 BCE and 23 CE.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "No old record of the digging is known. The caves are named in a poem from the 17th century.",
+          "sources": [
+            "ao",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "No tools or lamps have been reported from inside.",
+          "sources": [
+            "ao",
+            "anc"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "206 BCE to 23 CE",
+      "text": "The date of the pots in the mud.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "17th century",
+      "text": "A poem mentions the caves.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "June 1992",
+      "text": "Farmers pump out the ponds.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "quarry",
+      "name": "A stone quarry",
+      "summary": "People cut the stone for building and left the halls behind.",
+      "for": [
+        "A huge amount of stone was taken out."
+      ],
+      "against": [
+        "A quarry has no need for such neat walls."
+      ]
+    },
+    {
+      "id": "store",
+      "name": "Stores or shelters",
+      "summary": "They were for grain, soldiers or people in danger.",
+      "for": [
+        "They are large, hidden and strong."
+      ],
+      "against": [
+        "Nothing was left behind that shows it."
+      ]
+    },
+    {
+      "id": "rite",
+      "name": "A place for ceremonies",
+      "summary": "The patterned walls had a meaning.",
+      "for": [
+        "The chisel lines are very regular."
+      ],
+      "against": [
+        "No writing explains them."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "cave",
+        "kind": "place",
+        "label": "The caves",
+        "note": "24 halls cut by hand.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Longyou Xiaonanhai Shishi 2016.12.11 16-07-21.jpg"
+      },
+      {
+        "id": "wu",
+        "kind": "person",
+        "label": "Wu Anai",
+        "note": "He wanted to see the bottom.",
+        "sources": [
+          "ao"
+        ]
+      },
+      {
+        "id": "pump",
+        "kind": "object",
+        "label": "The pump",
+        "note": "It ran for 17 days.",
+        "sources": [
+          "amuse"
+        ]
+      },
+      {
+        "id": "marks",
+        "kind": "object",
+        "label": "The chisel lines",
+        "note": "Even and parallel.",
+        "sources": [
+          "anc"
+        ]
+      },
+      {
+        "id": "pots",
+        "kind": "object",
+        "label": "Pieces of pots",
+        "note": "From the Han period.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "poem",
+        "kind": "document",
+        "label": "A 17th-century poem",
+        "note": "The oldest mention.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "quarry",
+        "kind": "theory",
+        "label": "A stone quarry",
+        "note": "The simplest idea.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "wu",
+        "to": "pump",
+        "label": "helped to buy",
+        "type": "fact"
+      },
+      {
+        "from": "pump",
+        "to": "cave",
+        "label": "emptied",
+        "type": "fact"
+      },
+      {
+        "from": "marks",
+        "to": "cave",
+        "label": "cover",
+        "type": "fact"
+      },
+      {
+        "from": "pots",
+        "to": "cave",
+        "label": "were found in",
+        "type": "fact"
+      },
+      {
+        "from": "poem",
+        "to": "cave",
+        "label": "mentions",
+        "type": "fact"
+      },
+      {
+        "from": "quarry",
+        "to": "cave",
+        "label": "may explain",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "What were they for?",
+    "Where did the stone go?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Longyou Caves",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Longyou_Caves"
+    },
+    {
+      "id": "ao",
+      "title": "Longyou Caves",
+      "publisher": "Atlas Obscura",
+      "year": "",
+      "url": "https://www.atlasobscura.com/places/longyou-caves"
+    },
+    {
+      "id": "amuse",
+      "title": "The mystery of the Longyou Caves",
+      "publisher": "Amusing Planet",
+      "year": "2017",
+      "url": "https://www.amusingplanet.com/2017/07/the-mystery-of-longyou-caves.html"
+    },
+    {
+      "id": "disc",
+      "title": "The unsolved Longyou Caves mystery",
+      "publisher": "Discovery UK",
+      "year": "",
+      "url": "https://www.discoveryuk.com/mysteries/archaeological-wonders-the-unsolved-longyou-caves-mystery/"
+    },
+    {
+      "id": "anc",
+      "title": "Mysteries of the Longyou Caves",
+      "publisher": "Ancient Origins",
+      "year": "",
+      "url": "https://www.ancient-origins.net/ancient-places-asia/longyou-caves-001248"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Longyou Xiaonanhai Shishi 2016.12.11 16-07-21.jpg",
+      "caption": "Inside one of the caves, with its pillars and chisel lines",
+      "alt": "Huge cave hall lit in orange with thick slanting pillars and daylight coming in from above"
+    }
+  ],
+  "related": [
+    "kailasa-temple",
+    "gobekli-tepe",
+    "yonaguni-monument"
+  ]
+}

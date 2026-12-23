@@ -1,0 +1,291 @@
+{
+  "slug": "blood-falls",
+  "category": "unsolved",
+  "title": "Blood Falls",
+  "titleHi": "ख़ून का झरना",
+  "status": "explained",
+  "statusNote": "The red comes from iron in very old, very salty water. Scientists are still learning why it flows when it does.",
+  "tags": [
+    "antarctica",
+    "glacier",
+    "science"
+  ],
+  "place": "Taylor Glacier",
+  "state": "Victoria Land",
+  "country": "Antarctica",
+  "year": 1911,
+  "yearLabel": "Found in 1911",
+  "art": "peak",
+  "question": "Why does a glacier in Antarctica bleed?",
+  "summary": "A dark red stream runs out of a white glacier in one of the coldest places on Earth. The first explorers blamed algae. The real answer took more than a hundred years.",
+  "sections": [
+    {
+      "heading": "The find",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The geologist Thomas Griffith Taylor found it in 1911, in the valley that now has his name.",
+          "sources": [
+            "wiki",
+            "jhu"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The first explorers thought that red algae gave it the colour.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Under the ice",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The water comes from salty pools and channels under the glacier. Radar has shown them.",
+          "sources": [
+            "ng"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Salt water freezes at a lower temperature, so it stays liquid in the cold.",
+          "sources": [
+            "ng"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The water comes out clear and turns red when its iron meets the air.",
+          "sources": [
+            "jhu2"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2023 a team reported that the iron is in tiny balls, about a hundredth of the size of a red blood cell. Older tests had missed them.",
+          "sources": [
+            "jhu",
+            "jhu2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Life in the dark",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Microbes live in that water. They may have been cut off for a very long time.",
+          "sources": [
+            "jhu3"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2018 instruments caught a flow as it happened. The glacier sank and slowed down as the water escaped.",
+          "sources": [
+            "yahoo"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1911",
+      "text": "Taylor finds the falls.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "Instruments record a flow.",
+      "sources": [
+        "yahoo"
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "The tiny iron balls are reported.",
+      "sources": [
+        "jhu"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "iron",
+      "name": "Iron in ancient salt water",
+      "summary": "The iron rusts when it reaches the air.",
+      "for": [
+        "Lab tests found the iron.",
+        "Radar found the salt water."
+      ],
+      "against": [
+        "It doesn't say when the next flow will come."
+      ]
+    },
+    {
+      "id": "algae",
+      "name": "Red algae",
+      "summary": "Tiny plants colour the water.",
+      "for": [
+        "Algae turn snow red in other places."
+      ],
+      "against": [
+        "Tests showed iron oxide instead."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "falls",
+        "kind": "place",
+        "label": "Blood Falls",
+        "note": "A red stain on white ice.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Blood Falls by Peter Rejcek.jpg"
+      },
+      {
+        "id": "tay",
+        "kind": "person",
+        "label": "T. Griffith Taylor",
+        "note": "He found it in 1911.",
+        "sources": [
+          "jhu"
+        ]
+      },
+      {
+        "id": "brine",
+        "kind": "object",
+        "label": "The salt water",
+        "note": "Trapped under the glacier.",
+        "sources": [
+          "ng"
+        ]
+      },
+      {
+        "id": "balls",
+        "kind": "object",
+        "label": "Tiny iron balls",
+        "note": "Seen under a strong microscope.",
+        "sources": [
+          "jhu"
+        ]
+      },
+      {
+        "id": "mic",
+        "kind": "object",
+        "label": "Microbes",
+        "note": "Living without light.",
+        "sources": [
+          "jhu3"
+        ]
+      },
+      {
+        "id": "algae",
+        "kind": "theory",
+        "label": "Red algae",
+        "note": "The first idea.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "tay",
+        "to": "falls",
+        "label": "found",
+        "type": "fact"
+      },
+      {
+        "from": "brine",
+        "to": "falls",
+        "label": "feeds",
+        "type": "fact"
+      },
+      {
+        "from": "balls",
+        "to": "brine",
+        "label": "are in",
+        "type": "fact"
+      },
+      {
+        "from": "mic",
+        "to": "brine",
+        "label": "live in",
+        "type": "fact"
+      },
+      {
+        "from": "algae",
+        "to": "falls",
+        "label": "was wrongly blamed for",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "How long have the microbes been cut off?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Blood Falls",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Blood_Falls"
+    },
+    {
+      "id": "jhu",
+      "title": "Researchers uncover the mystery of Blood Falls",
+      "publisher": "Johns Hopkins University",
+      "year": "2023",
+      "url": "https://hub.jhu.edu/2023/06/26/blood-falls-mystery/"
+    },
+    {
+      "id": "jhu2",
+      "title": "Blood Falls, solved",
+      "publisher": "Johns Hopkins Engineering",
+      "year": "2023",
+      "url": "https://engineering.jhu.edu/MCP/2023/09/12/blood-falls-solved/"
+    },
+    {
+      "id": "jhu3",
+      "title": "Blood Falls, solved",
+      "publisher": "Johns Hopkins Magazine",
+      "year": "2023",
+      "url": "https://hub.jhu.edu/magazine/2023/fall/blood-falls-solved"
+    },
+    {
+      "id": "ng",
+      "title": "What's really in Antarctica's blood falls",
+      "publisher": "National Geographic",
+      "year": "2018",
+      "url": "https://www.nationalgeographic.com/science/article/blood-falls-antarctica-explained"
+    },
+    {
+      "id": "yahoo",
+      "title": "Blood red water burst through Antarctic ice",
+      "publisher": "Yahoo News",
+      "year": "2026",
+      "url": "https://www.yahoo.com/news/articles/blood-red-water-burst-antarctic-194500639.html"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Blood Falls by Peter Rejcek.jpg",
+      "caption": "Blood Falls. The tent on the left shows how big it is",
+      "alt": "White glacier edge with a dark red stream running down to a frozen lake, and a tiny tent"
+    }
+  ],
+  "related": [
+    "kerala-red-rain",
+    "sailing-stones"
+  ]
+}

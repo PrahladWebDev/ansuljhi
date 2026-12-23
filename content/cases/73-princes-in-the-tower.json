@@ -1,0 +1,338 @@
+{
+  "slug": "princes-in-the-tower",
+  "category": "unsolved",
+  "title": "The princes in the Tower",
+  "titleHi": "टावर के राजकुमार",
+  "status": "open",
+  "statusNote": "Most historians think that they were killed. Nobody has proved it, or who did it.",
+  "tags": [
+    "london",
+    "kings",
+    "history",
+    "children"
+  ],
+  "place": "Tower of London",
+  "state": "England",
+  "country": "United Kingdom",
+  "map": {
+    "lat": 51.5081,
+    "lng": -0.0759
+  },
+  "year": 1483,
+  "yearLabel": "Summer 1483",
+  "art": "ruins",
+  "question": "What happened to the boy king and his brother?",
+  "summary": "A king of England aged 12 and his brother aged 9 were sent to live in the Tower of London. Their uncle took the crown. They were seen less and less, and then not at all.",
+  "sections": [
+    {
+      "heading": "Two boys",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Edward V became king in April 1483 when his father died. His uncle, Richard of Gloucester, lodged both boys in the Tower.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Parliament declared the boys illegitimate, and the uncle became King Richard III.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "After that summer there is no certain sighting of them.",
+          "sources": [
+            "wiki",
+            "ng"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The bones",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 1674 workmen at the Tower found a box with two small skeletons under a staircase. King Charles II had the bones placed in Westminster Abbey.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They were examined in 1933. No DNA test has been done, and earlier deans of the Abbey have said no.",
+          "sources": [
+            "spec",
+            "wgbh"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Did they escape?",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In the 1490s Perkin Warbeck said that he was the younger prince. The boy's aunt Margaret supported him.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2023 the writer Philippa Langley presented papers from Europe that, she says, show that both boys lived.",
+          "sources": [
+            "aol",
+            "arab"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A historian who studied those papers calls them propaganda and says that her case isn't proved.",
+          "sources": [
+            "ebsco"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "April 1483",
+      "text": "Edward V becomes king.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "Summer 1483",
+      "text": "The boys disappear from view.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1674",
+      "text": "Bones are found in the Tower.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "New papers are published.",
+      "sources": [
+        "aol"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "richard",
+      "name": "Richard III had them killed",
+      "summary": "They were a danger to his crown.",
+      "for": [
+        "He had them in his care.",
+        "They vanished soon after he became king."
+      ],
+      "against": [
+        "The evidence is only circumstantial."
+      ]
+    },
+    {
+      "id": "other",
+      "name": "Someone else had them killed",
+      "summary": "Another person near the throne gave the order.",
+      "for": [
+        "The Duke of Buckingham and Henry VII have both been suggested."
+      ],
+      "against": [
+        "There is even less evidence against them."
+      ]
+    },
+    {
+      "id": "lived",
+      "name": "At least one of them escaped",
+      "summary": "He grew up abroad and came back to claim the crown.",
+      "for": [
+        "Two young men later said that they were heirs.",
+        "Some papers from the time call one a son of Edward IV."
+      ],
+      "against": [
+        "Those who backed them had their own reasons."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "boys",
+        "kind": "person",
+        "label": "Edward and Richard",
+        "note": "Aged 12 and 9.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:DelarocheKingEdward.jpg"
+      },
+      {
+        "id": "tower",
+        "kind": "place",
+        "label": "The Tower of London",
+        "note": "Their last known home.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "r3",
+        "kind": "person",
+        "label": "Richard III",
+        "note": "Their uncle.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "bones",
+        "kind": "object",
+        "label": "The bones of 1674",
+        "note": "Never tested for DNA.",
+        "sources": [
+          "wgbh"
+        ]
+      },
+      {
+        "id": "war",
+        "kind": "person",
+        "label": "Perkin Warbeck",
+        "note": "He said he was a prince.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "pap",
+        "kind": "document",
+        "label": "The papers from Europe",
+        "note": "Presented in 2023.",
+        "sources": [
+          "aol"
+        ]
+      },
+      {
+        "id": "lived",
+        "kind": "theory",
+        "label": "They escaped",
+        "note": "Not proved.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "boys",
+        "to": "tower",
+        "label": "lived in",
+        "type": "fact"
+      },
+      {
+        "from": "r3",
+        "to": "boys",
+        "label": "was the uncle of",
+        "type": "fact"
+      },
+      {
+        "from": "bones",
+        "to": "tower",
+        "label": "were found in",
+        "type": "fact"
+      },
+      {
+        "from": "bones",
+        "to": "boys",
+        "label": "may belong to",
+        "type": "theory"
+      },
+      {
+        "from": "war",
+        "to": "boys",
+        "label": "said he was one of",
+        "type": "witness"
+      },
+      {
+        "from": "pap",
+        "to": "lived",
+        "label": "are used to support",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Whose bones are in the Abbey?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Princes in the Tower",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Princes_in_the_Tower"
+    },
+    {
+      "id": "ng",
+      "title": "King Richard III and the cold case evidence",
+      "publisher": "National Geographic",
+      "year": "2025",
+      "url": "https://www.nationalgeographic.com/history/article/king-richard-iii-murder-cold-case-evidence"
+    },
+    {
+      "id": "spec",
+      "title": "Case of the murderous monarch",
+      "publisher": "The Hamilton Spectator",
+      "year": "2024",
+      "url": "https://www.pressreader.com/canada/the-hamilton-spectator/20240511/282110641701515"
+    },
+    {
+      "id": "wgbh",
+      "title": "The Princes in the Tower",
+      "publisher": "PBS, GBH",
+      "year": "",
+      "url": "https://video.wgbh.org/video/the-princes-in-the-tower-dsy19v/"
+    },
+    {
+      "id": "aol",
+      "title": "Has a historian solved the 500-year-old mystery?",
+      "publisher": "The Independent, on AOL",
+      "year": "2023",
+      "url": "https://www.aol.com/news/princes-tower-richard-iii-historian-155335440.html"
+    },
+    {
+      "id": "arab",
+      "title": "Princes in the Tower probe",
+      "publisher": "Arab News",
+      "year": "2024",
+      "url": "https://www.arabnews.pk/offbeat/uk-princes-in-the-tower-murder-probe-clears-richard-iii-2608506"
+    },
+    {
+      "id": "ebsco",
+      "title": "Historic doubts about the survival of the princes",
+      "publisher": "Journal article, on EBSCO",
+      "year": "",
+      "url": "https://www.ebsco.com/articles/history/fae6b235-47e5-5c02-91e4-1481fd71d7f4/historic-doubts-about-the-survival-of-the-princes-in-the-tower-after-1485/"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:DelarocheKingEdward.jpg",
+      "caption": "The princes, as the painter Paul Delaroche imagined them",
+      "alt": "Painting of two frightened boys sitting close together on a bed with a book, and a small dog by the door"
+    }
+  ],
+  "related": [
+    "kaspar-hauser",
+    "bhawal-sannyasi"
+  ]
+}

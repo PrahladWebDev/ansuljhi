@@ -1,0 +1,316 @@
+{
+  "slug": "belgian-ufo-wave",
+  "category": "sky",
+  "title": "The Belgian UFO wave",
+  "titleHi": "बेल्जियम के उड़ते त्रिकोण",
+  "status": "disputed",
+  "statusNote": "The most famous photo was a fake. The other reports have never had one agreed explanation.",
+  "tags": [
+    "belgium",
+    "triangle",
+    "f-16",
+    "hoax"
+  ],
+  "place": "Petit-Rechain and eastern Belgium",
+  "state": "Liege Province",
+  "country": "Belgium",
+  "map": {
+    "lat": 50.6167,
+    "lng": 5.8333
+  },
+  "year": 1989,
+  "yearLabel": "November 1989 to April 1990",
+  "art": "rings",
+  "question": "What did so many people see in the sky over Belgium?",
+  "summary": "For five months people in Belgium reported large, silent triangles with lights. One night the Air Force sent up two F-16s. The best photo made the case world famous. Twenty years later its maker said how he had faked it.",
+  "sections": [
+    {
+      "heading": "The triangles",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The reports began on 29 November 1989 and went on until April 1990.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Many people described a large, flat triangle that flew low, with lights underneath.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The chase",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "On the night of 30 March 1990 two F-16s went up to look for something that had been seen on radar.",
+          "sources": [
+            "wiki",
+            "week"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They got a radar lock a few times, for seconds only. The pilots never saw anything.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "A sceptical review says that the two jets had locked on to each other.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The photograph",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "A picture from Petit-Rechain, dated April 1990, showed a dark triangle with lights.",
+          "sources": [
+            "vrt",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In July 2011 the photographer said on television that it was a painted piece of polystyrene hung in the air.",
+          "sources": [
+            "phys",
+            "week"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The fake photo does not explain the reports that came before it.",
+          "sources": [
+            "fox"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "29 November 1989",
+      "text": "The first reports.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "30 March 1990",
+      "text": "The F-16s take off.",
+      "sources": [
+        "week"
+      ]
+    },
+    {
+      "date": "April 1990",
+      "text": "The famous photo is taken.",
+      "sources": [
+        "vrt"
+      ]
+    },
+    {
+      "date": "26 July 2011",
+      "text": "The photographer says that it was a fake.",
+      "sources": [
+        "phys"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "aircraft",
+      "name": "Ordinary aircraft",
+      "summary": "People saw helicopters or planes and read too much into the lights.",
+      "for": [
+        "Lights at night are hard to judge."
+      ],
+      "against": [
+        "Many people said that there was no sound."
+      ]
+    },
+    {
+      "id": "mood",
+      "name": "A wave of stories",
+      "summary": "The first reports taught people what to look for.",
+      "for": [
+        "The reports grew with the news coverage."
+      ],
+      "against": [
+        "The first people had nothing to copy."
+      ]
+    },
+    {
+      "id": "craft",
+      "name": "An unknown craft",
+      "summary": "Something real was flying there.",
+      "for": [
+        "There were many reports, and something was on radar."
+      ],
+      "against": [
+        "The best photo was a fake.",
+        "The pilots saw nothing."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "tri",
+        "kind": "event",
+        "label": "The triangles",
+        "note": "Low, flat and lit.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "bel",
+        "kind": "place",
+        "label": "Eastern Belgium",
+        "note": "Where it began.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "f16",
+        "kind": "object",
+        "label": "Two F-16s",
+        "note": "In the air on 30 March 1990.",
+        "sources": [
+          "week"
+        ]
+      },
+      {
+        "id": "rad",
+        "kind": "document",
+        "label": "The radar record",
+        "note": "Locks for a few seconds.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "photo",
+        "kind": "document",
+        "label": "The Petit-Rechain photo",
+        "note": "World famous, and fake.",
+        "sources": [
+          "vrt"
+        ]
+      },
+      {
+        "id": "foam",
+        "kind": "object",
+        "label": "A piece of polystyrene",
+        "note": "Painted and hung up.",
+        "sources": [
+          "phys"
+        ]
+      },
+      {
+        "id": "mood",
+        "kind": "theory",
+        "label": "A wave of stories",
+        "note": "The news fed the reports.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "tri",
+        "to": "bel",
+        "label": "were seen over",
+        "type": "witness"
+      },
+      {
+        "from": "f16",
+        "to": "tri",
+        "label": "went to look for",
+        "type": "fact"
+      },
+      {
+        "from": "f16",
+        "to": "rad",
+        "label": "recorded",
+        "type": "fact"
+      },
+      {
+        "from": "photo",
+        "to": "tri",
+        "label": "seemed to show",
+        "type": "fact"
+      },
+      {
+        "from": "foam",
+        "to": "photo",
+        "label": "was used to fake",
+        "type": "fact"
+      },
+      {
+        "from": "mood",
+        "to": "tri",
+        "label": "may explain",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "What did people see in November, before the story was in the news?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Belgian UFO wave",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Belgian_UFO_wave"
+    },
+    {
+      "id": "week",
+      "title": "We still don't know what really happened during the Belgian UFO wave",
+      "publisher": "The Week",
+      "year": "2020",
+      "url": "https://theweek.com/articles/905215/30-years-later-still-dont-know-what-really-happened-during-belgian-ufo-wave"
+    },
+    {
+      "id": "vrt",
+      "title": "Belgian UFO picture was really a forgery",
+      "publisher": "VRT News",
+      "year": "2011",
+      "url": "https://www.vrt.be/vrtnws/en/2011/07/27/belgian_ufo_picturewasreallyaforgery-1-1075881/"
+    },
+    {
+      "id": "phys",
+      "title": "Belgium UFO that puzzled NASA was a polystyrene fake",
+      "publisher": "AFP, on Phys.org",
+      "year": "2011",
+      "url": "https://phys.org/news/2011-07-belgium-ufo-puzzled-nasa-polystyrene.html"
+    },
+    {
+      "id": "fox",
+      "title": "The faked photo and the Belgian wave",
+      "publisher": "Fox News",
+      "year": "",
+      "url": "https://www.foxnews.com/tech/bestselling-ufo-book-reveals-new-evidence-encounters-and-insider-accounts"
+    }
+  ],
+  "images": [],
+  "related": [
+    "phoenix-lights",
+    "tehran-ufo"
+  ]
+}

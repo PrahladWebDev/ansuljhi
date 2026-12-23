@@ -1,0 +1,293 @@
+{
+  "slug": "aleya-lights",
+  "category": "paranormal",
+  "title": "The Aleya lights of Bengal",
+  "titleHi": "आलेया की रोशनी",
+  "status": "explained",
+  "statusNote": "Gases from rotting plants are the usual explanation. It hasn't been shown for each sighting.",
+  "tags": [
+    "bengal",
+    "sundarbans",
+    "ghost light"
+  ],
+  "place": "Sundarbans",
+  "state": "West Bengal",
+  "country": "India",
+  "map": {
+    "lat": 21.95,
+    "lng": 88.9
+  },
+  "year": 1800,
+  "yearLabel": "Told for centuries",
+  "art": "lake",
+  "question": "What burns over the marshes at night?",
+  "summary": "Fishermen in the marshes of Bengal speak of coloured lights that float over the water. They say that whoever follows one gets lost, or worse. The same story is told beside marshes across the world.",
+  "sections": [
+    {
+      "heading": "The lights",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "People describe small glowing balls, sometimes red and sometimes blue, that drift over the marsh at night.",
+          "sources": [
+            "ng"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "They are reported in the Sundarbans, on both the Indian and the Bangladeshi side.",
+          "sources": [
+            "dt"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Fishermen say that they are the souls of people who drowned there.",
+          "sources": [
+            "dt",
+            "ct"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "The advice is always the same: don't follow the light.",
+          "sources": [
+            "dt"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The same light everywhere",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Marsh lights are known in many countries. In English they are called will-o'-the-wisp.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In the 18th century the scientist Alessandro Volta linked such lights to gas from rotting plants.",
+          "sources": [
+            "dt"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The science",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "Rotting plants give off methane and phosphine. Together they may glow or burn in the air.",
+          "sources": [
+            "wiki",
+            "dt"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Moving air could explain why a light seems to follow a person and then stop. A walker pushes the gas ahead.",
+          "sources": [
+            "dt"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The lights are still blamed for people getting lost. The marsh at night is dangerous with or without them.",
+          "sources": [
+            "ng",
+            "dt"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "Late 18th century",
+      "text": "Volta links marsh lights to gas.",
+      "sources": [
+        "dt"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "gas",
+      "name": "Marsh gas",
+      "summary": "Gas from rotting plants glows for a moment.",
+      "for": [
+        "The marshes make a lot of this gas.",
+        "It is seen in marshes all over the world."
+      ],
+      "against": [
+        "The colours and movements people describe are hard to repeat in a lab."
+      ]
+    },
+    {
+      "id": "boats",
+      "name": "Lamps and tired eyes",
+      "summary": "People saw lamps on far-off boats or glowing sea life.",
+      "for": [
+        "It is dark, and distance is hard to judge."
+      ],
+      "against": [
+        "It doesn't fit lights seen close by."
+      ]
+    },
+    {
+      "id": "souls",
+      "name": "The souls of the drowned",
+      "summary": "The dead are calling, or warning.",
+      "for": [
+        "The belief is old and widely shared."
+      ],
+      "against": [
+        "It can't be tested."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "sun",
+        "kind": "place",
+        "label": "The Sundarbans",
+        "note": "Creeks, mud and mangroves.",
+        "sources": [
+          "dt"
+        ]
+      },
+      {
+        "id": "light",
+        "kind": "event",
+        "label": "The Aleya",
+        "note": "Red or blue, and drifting.",
+        "sources": [
+          "ng"
+        ]
+      },
+      {
+        "id": "fish",
+        "kind": "person",
+        "label": "The fishermen",
+        "note": "They tell each other to stay away.",
+        "sources": [
+          "dt"
+        ]
+      },
+      {
+        "id": "volta",
+        "kind": "person",
+        "label": "Alessandro Volta",
+        "note": "He thought of marsh gas.",
+        "sources": [
+          "dt"
+        ]
+      },
+      {
+        "id": "wisp",
+        "kind": "document",
+        "label": "Will-o'-the-wisp",
+        "note": "The same story elsewhere.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "gas",
+        "kind": "theory",
+        "label": "Marsh gas",
+        "note": "The usual answer.",
+        "sources": []
+      },
+      {
+        "id": "soul",
+        "kind": "theory",
+        "label": "Drowned souls",
+        "note": "The oldest answer.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "light",
+        "to": "sun",
+        "label": "is seen in",
+        "type": "witness"
+      },
+      {
+        "from": "fish",
+        "to": "light",
+        "label": "describe",
+        "type": "witness"
+      },
+      {
+        "from": "volta",
+        "to": "gas",
+        "label": "suggested",
+        "type": "fact"
+      },
+      {
+        "from": "wisp",
+        "to": "light",
+        "label": "is like",
+        "type": "fact"
+      },
+      {
+        "from": "gas",
+        "to": "light",
+        "label": "may explain",
+        "type": "theory"
+      },
+      {
+        "from": "fish",
+        "to": "soul",
+        "label": "believe in",
+        "type": "witness"
+      }
+    ]
+  },
+  "unanswered": [
+    "Why has nobody recorded one clearly?"
+  ],
+  "sources": [
+    {
+      "id": "dt",
+      "title": "Light, myth, death: tale of Aleya",
+      "publisher": "Dhaka Tribune",
+      "year": "",
+      "url": "https://www.dhakatribune.com/tribune-z/410042/light-myth-death-tale-of-aleya"
+    },
+    {
+      "id": "ng",
+      "title": "The Aleya lights of West Bengal",
+      "publisher": "NewsGram",
+      "year": "2026",
+      "url": "https://www.newsgram.com/west-bengal/2026/04/12/aleya-lights-of-west-bengal"
+    },
+    {
+      "id": "ct",
+      "title": "Are Aleya lights the work of spirits?",
+      "publisher": "Curly Tales",
+      "year": "",
+      "url": "https://curlytales.com/people-believe-aleya-lights-in-the-sunderbans-are-work-of-spirits-but-are-they/"
+    },
+    {
+      "id": "wiki",
+      "title": "Will-o'-the-wisp",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Will-o%27-the-wisp"
+    }
+  ],
+  "images": [],
+  "related": [
+    "chir-batti",
+    "hessdalen-lights",
+    "naga-fireballs"
+  ]
+}

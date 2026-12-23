@@ -1,0 +1,341 @@
+{
+  "slug": "winchester-house",
+  "category": "paranormal",
+  "title": "The house that never stopped growing",
+  "titleHi": "विंचेस्टर मिस्ट्री हाउस",
+  "status": "explained",
+  "statusNote": "Historians trace most of the ghost story to newspapers and tour guides, and the odd stairs to an earthquake.",
+  "tags": [
+    "california",
+    "house",
+    "ghosts",
+    "earthquake"
+  ],
+  "place": "San Jose",
+  "state": "California",
+  "country": "United States",
+  "map": {
+    "lat": 37.3184,
+    "lng": -121.9508
+  },
+  "year": 1884,
+  "yearLabel": "1884 to 1922",
+  "art": "ruins",
+  "question": "Was she hiding from ghosts, or was she just building a house?",
+  "summary": "The heir to a rifle fortune built a mansion with stairs that end at the ceiling and doors that open on to nothing. They say that she was hiding from the ghosts of everyone the rifles had killed.",
+  "sections": [
+    {
+      "heading": "The legend",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "The story says that a Boston medium told Sarah Winchester that spirits were after her. She would live for as long as she kept building.",
+          "sources": [
+            "sep",
+            "mf"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The house has a staircase that ends at the ceiling and a door that opens on to a drop.",
+          "sources": [
+            "hsw",
+            "99"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It became a tourist attraction nine months after her death in 1922.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The records",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "No record has been found of her meeting a medium.",
+          "sources": [
+            "syfy"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The buyers opened it for tours in 1923. One of them designed amusement parks.",
+          "sources": [
+            "sf"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The earthquake of 1906 badly damaged the upper floors. She closed off many parts and did not repair them.",
+          "sources": [
+            "sep",
+            "patch"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Her biographer Mary Jo Ignoffo says that this, not fear, left the stairs and doors that lead nowhere.",
+          "sources": [
+            "patch"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The person",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Sarah Winchester also paid for a hospital for tuberculosis, the illness that had killed her husband.",
+          "sources": [
+            "sf"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The historian of the house says that we may never know why she built the way she did.",
+          "sources": [
+            "usa"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1906",
+      "text": "The earthquake.",
+      "sources": [
+        "sep"
+      ]
+    },
+    {
+      "date": "1922",
+      "text": "Sarah Winchester dies.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1923",
+      "text": "The house opens for tours.",
+      "sources": [
+        "sf"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "quake",
+      "name": "An earthquake and a hobby",
+      "summary": "She liked to build, and the damage was never put right.",
+      "for": [
+        "Her letters are practical.",
+        "The damage of 1906 is on record."
+      ],
+      "against": [
+        "It doesn't explain every odd corner."
+      ]
+    },
+    {
+      "id": "ghosts",
+      "name": "She feared the spirits",
+      "summary": "The house was a maze to confuse them.",
+      "for": [
+        "Workers and neighbours told such stories."
+      ],
+      "against": [
+        "No record of the medium exists.",
+        "The people who sold tickets gained from it."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "sarah",
+        "kind": "person",
+        "label": "Sarah Winchester",
+        "note": "A widow with a fortune.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "house",
+        "kind": "place",
+        "label": "The house",
+        "note": "In San Jose.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Winchester Mystery House 2023-07-17 02.jpg"
+      },
+      {
+        "id": "stairs",
+        "kind": "object",
+        "label": "Stairs to the ceiling",
+        "note": "They just stop.",
+        "sources": [
+          "hsw"
+        ]
+      },
+      {
+        "id": "quake",
+        "kind": "event",
+        "label": "The 1906 earthquake",
+        "note": "It wrecked the upper floors.",
+        "sources": [
+          "sep"
+        ]
+      },
+      {
+        "id": "tours",
+        "kind": "event",
+        "label": "The tours",
+        "note": "From 1923.",
+        "sources": [
+          "sf"
+        ]
+      },
+      {
+        "id": "med",
+        "kind": "person",
+        "label": "The medium",
+        "note": "No record of a meeting.",
+        "sources": [
+          "syfy"
+        ]
+      },
+      {
+        "id": "ghost",
+        "kind": "theory",
+        "label": "Fear of spirits",
+        "note": "The famous version.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "sarah",
+        "to": "house",
+        "label": "built",
+        "type": "fact"
+      },
+      {
+        "from": "stairs",
+        "to": "house",
+        "label": "are in",
+        "type": "fact"
+      },
+      {
+        "from": "quake",
+        "to": "house",
+        "label": "damaged",
+        "type": "fact"
+      },
+      {
+        "from": "quake",
+        "to": "stairs",
+        "label": "may explain",
+        "type": "theory"
+      },
+      {
+        "from": "tours",
+        "to": "ghost",
+        "label": "spread",
+        "type": "fact"
+      },
+      {
+        "from": "med",
+        "to": "ghost",
+        "label": "is the source of",
+        "type": "witness"
+      }
+    ]
+  },
+  "unanswered": [
+    "Why did she build for so long?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Winchester Mystery House",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Winchester_Mystery_House"
+    },
+    {
+      "id": "sep",
+      "title": "Sarah Winchester and her mystery house",
+      "publisher": "The Saturday Evening Post",
+      "year": "2026",
+      "url": "https://www.saturdayeveningpost.com/2026/07/sarah-winchester-and-her-mystery-house/"
+    },
+    {
+      "id": "patch",
+      "title": "The history behind it is suspect",
+      "publisher": "Patch",
+      "year": "",
+      "url": "https://patch.com/california/losgatos/winchester-mystery-house-spooky-history-behind-it-suspect"
+    },
+    {
+      "id": "syfy",
+      "title": "The real story behind the Winchester house",
+      "publisher": "Syfy",
+      "year": "",
+      "url": "https://www.syfy.com/syfy-wire/real-story-behind-the-winchester-house"
+    },
+    {
+      "id": "sf",
+      "title": "Ghosts, legends and hoaxes, an episode summary",
+      "publisher": "Shortform",
+      "year": "2026",
+      "url": "https://www.shortform.com/podcast/episode/conspiracy-theories-2026-10-21-episode-summary-winchester-mystery-house-ghosts-legends-and-hoaxes"
+    },
+    {
+      "id": "usa",
+      "title": "The weird and wonderful truths of Winchester",
+      "publisher": "USA Today",
+      "year": "2018",
+      "url": "https://www.pressreader.com/usa/usa-today-us-edition/20180131/282342565280244"
+    },
+    {
+      "id": "hsw",
+      "title": "What's so scary about the Winchester house story?",
+      "publisher": "HowStuffWorks",
+      "year": "",
+      "url": "https://science.howstuffworks.com/science-vs-myth/afterlife/winchester-mystery-house.htm"
+    },
+    {
+      "id": "99",
+      "title": "Mystery House",
+      "publisher": "99% Invisible",
+      "year": "",
+      "url": "https://99percentinvisible.org/episode/mystery-house/"
+    },
+    {
+      "id": "mf",
+      "title": "14 facts about the Winchester Mystery House",
+      "publisher": "Mental Floss",
+      "year": "",
+      "url": "https://www.mentalfloss.com/culture/architecture/14-haunting-facts-about-winchester-mystery-house"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Winchester Mystery House 2023-07-17 02.jpg",
+      "caption": "The Winchester Mystery House today",
+      "alt": "Large wooden mansion with red roofs and pointed gables behind two palm trees and a lawn"
+    }
+  ],
+  "related": [
+    "bhangarh-fort",
+    "shaniwar-wada"
+  ]
+}

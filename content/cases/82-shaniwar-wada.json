@@ -1,0 +1,353 @@
+{
+  "slug": "shaniwar-wada",
+  "category": "paranormal",
+  "title": "The voice in Shaniwar Wada",
+  "titleHi": "शनिवार वाड़ा",
+  "status": "disputed",
+  "statusNote": "The murder is history. The changed letter and the ghost are legend.",
+  "tags": [
+    "pune",
+    "peshwa",
+    "fort",
+    "ghost"
+  ],
+  "place": "Shaniwar Wada, Pune",
+  "state": "Maharashtra",
+  "country": "India",
+  "map": {
+    "lat": 18.5191,
+    "lng": 73.8554
+  },
+  "year": 1773,
+  "yearLabel": "30 August 1773",
+  "art": "ruins",
+  "question": "Did one changed letter turn an arrest into a murder?",
+  "summary": "An 18-year-old ruler was killed inside his own palace in Pune. People say that his cry for help can still be heard on some nights. They also say that his aunt changed a single letter in an order.",
+  "sections": [
+    {
+      "heading": "The murder",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Shaniwar Wada was built in 1732 and was the seat of the Peshwas until 1818.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Narayanrao became Peshwa in 1772. He was killed in the palace on 30 August 1773, aged 18.",
+          "sources": [
+            "nar",
+            "ass"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Guards called Gardis did it, in a plot tied to his uncle Raghunathrao.",
+          "sources": [
+            "ass",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The first plan was only to capture him. Later it became a plan to kill.",
+          "sources": [
+            "ass"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The letter",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "The story says that the uncle wrote dhara, which means hold him. His wife Anandibai changed it to mara, which means kill him.",
+          "sources": [
+            "ct",
+            "ic"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The government's own culture site says only that he was killed on the orders of his family.",
+          "sources": [
+            "gov"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The voice",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "People say that on some nights a voice calls: uncle, save me. Some say at the full moon and others at the new moon.",
+          "sources": [
+            "wiki",
+            "ic"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A fire in February 1828 burned for about seven days and left little but the stone walls and gates. Its cause isn't known.",
+          "sources": [
+            "shan",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "One gate is still called Narayan Darwaja, after him.",
+          "sources": [
+            "ao"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1732",
+      "text": "The palace is built.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "30 August 1773",
+      "text": "Narayanrao is killed.",
+      "sources": [
+        "ass"
+      ]
+    },
+    {
+      "date": "1818",
+      "text": "The rule of the Peshwas ends.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "27 February 1828",
+      "text": "The great fire.",
+      "sources": [
+        "shan"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "letter",
+      "name": "The changed letter",
+      "summary": "One word turned an arrest into a murder.",
+      "for": [
+        "The story is very old and widely told."
+      ],
+      "against": [
+        "It is told as a legend. No surviving letter is cited."
+      ]
+    },
+    {
+      "id": "plan",
+      "name": "The plotters knew it could end in death",
+      "summary": "The guards had been told that they would not be blamed.",
+      "for": [
+        "Accounts say that they raised this before they acted."
+      ],
+      "against": [
+        "It rests on later accounts."
+      ]
+    },
+    {
+      "id": "ghost",
+      "name": "The voice is real",
+      "summary": "His spirit is still in the palace.",
+      "for": [
+        "People living near it say that they have heard it."
+      ],
+      "against": [
+        "Nobody agrees on which night."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "nar",
+        "kind": "person",
+        "label": "Narayanrao",
+        "note": "Peshwa at 17, dead at 18.",
+        "sources": [
+          "nar"
+        ]
+      },
+      {
+        "id": "wada",
+        "kind": "place",
+        "label": "Shaniwar Wada",
+        "note": "The palace in Pune.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Main gate, Shaniwar Wada, Pune.jpg"
+      },
+      {
+        "id": "rag",
+        "kind": "person",
+        "label": "Raghunathrao",
+        "note": "His uncle.",
+        "sources": [
+          "ass"
+        ]
+      },
+      {
+        "id": "ana",
+        "kind": "person",
+        "label": "Anandibai",
+        "note": "The wife of his uncle.",
+        "sources": [
+          "ct"
+        ]
+      },
+      {
+        "id": "let",
+        "kind": "document",
+        "label": "The letter",
+        "note": "Dhara or mara.",
+        "sources": [
+          "ct"
+        ]
+      },
+      {
+        "id": "fire",
+        "kind": "event",
+        "label": "The fire of 1828",
+        "note": "It burned for a week.",
+        "sources": [
+          "shan"
+        ]
+      },
+      {
+        "id": "ghost",
+        "kind": "theory",
+        "label": "The voice",
+        "note": "Uncle, save me.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "nar",
+        "to": "wada",
+        "label": "was killed in",
+        "type": "fact"
+      },
+      {
+        "from": "rag",
+        "to": "nar",
+        "label": "plotted against",
+        "type": "fact"
+      },
+      {
+        "from": "ana",
+        "to": "let",
+        "label": "is said to have changed",
+        "type": "witness"
+      },
+      {
+        "from": "let",
+        "to": "nar",
+        "label": "is said to have doomed",
+        "type": "witness"
+      },
+      {
+        "from": "fire",
+        "to": "wada",
+        "label": "destroyed most of",
+        "type": "fact"
+      },
+      {
+        "from": "ghost",
+        "to": "wada",
+        "label": "is said to be heard in",
+        "type": "witness"
+      }
+    ]
+  },
+  "unanswered": [
+    "Was there ever a letter?",
+    "What started the fire?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Shaniwar Wada",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Shaniwar_Wada"
+    },
+    {
+      "id": "ass",
+      "title": "Assassination of Narayan Rao",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Assassination_of_Narayan_Rao"
+    },
+    {
+      "id": "nar",
+      "title": "Narayan Rao",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Narayan_Rao"
+    },
+    {
+      "id": "shan",
+      "title": "Shaniwar Wada",
+      "publisher": "Wikipedia, older version",
+      "year": "",
+      "url": "https://www.wikipedia.org/wiki/Shanivarwada"
+    },
+    {
+      "id": "gov",
+      "title": "Shaniwarwada",
+      "publisher": "Indian Culture, Government of India",
+      "year": "",
+      "url": "https://www.indianculture.gov.in/snippets/shaniwarwada"
+    },
+    {
+      "id": "ct",
+      "title": "The palace of the Peshwa",
+      "publisher": "Culture Trip",
+      "year": "",
+      "url": "https://theculturetrip.com/asia/india/articles/shaniwar-wada-the-palace-of-the-peshwa"
+    },
+    {
+      "id": "ic",
+      "title": "Shaniwar Wada",
+      "publisher": "India Currents",
+      "year": "",
+      "url": "https://indiacurrents.com/?p=1475"
+    },
+    {
+      "id": "ao",
+      "title": "Narayan Darwaja",
+      "publisher": "Atlas Obscura",
+      "year": "",
+      "url": "https://www.atlasobscura.com/places/narayan-darwaja"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Main gate, Shaniwar Wada, Pune.jpg",
+      "caption": "The main gate of Shaniwar Wada",
+      "alt": "Tall stone gate with a huge spiked wooden door, a balcony above and visitors in front"
+    }
+  ],
+  "related": [
+    "bhangarh-fort",
+    "kuldhara"
+  ]
+}

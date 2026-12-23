@@ -1,0 +1,345 @@
+{
+  "slug": "pakur-murder",
+  "category": "crime",
+  "title": "A pinprick at Howrah station: the Pakur murder",
+  "titleHi": "पाकुड़ हत्याकांड",
+  "status": "court",
+  "statusNote": "Two men were convicted of planning the murder. The man who carried it out was never found.",
+  "tags": [
+    "kolkata",
+    "trial",
+    "murder",
+    "1930s"
+  ],
+  "place": "Howrah station, Kolkata",
+  "state": "West Bengal",
+  "country": "India",
+  "map": {
+    "lat": 22.5839,
+    "lng": 88.3426
+  },
+  "year": 1933,
+  "yearLabel": "26 November 1933",
+  "art": "threads",
+  "question": "Who was the stranger in the crowd at Howrah station?",
+  "summary": "A young landowner felt a prick on his arm as he walked to his train. Eight days later he was dead. Doctors found plague in his blood, in a city where that made no sense.",
+  "sections": [
+    {
+      "heading": "The platform",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Amarendra Chandra Pandey, 20, was heir to the Pakur estate, in what is now Jharkhand.",
+          "sources": [
+            "lhi"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "On 26 November 1933 he was at Howrah station with his family when he felt a prick on his arm.",
+          "sources": [
+            "trib",
+            "hc"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "His elder half-brother Benoyendra was also at the station. The family was surprised to see him.",
+          "sources": [
+            "scroll",
+            "lhi"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Amarendra fell ill and died in Calcutta on 4 December 1933.",
+          "sources": [
+            "trib",
+            "hc"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The blood test",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The School of Tropical Medicine in Calcutta found plague germs in his blood.",
+          "sources": [
+            "lhi"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The brothers had quarrelled over the estate. Benoyendra had managed both shares while Amarendra was a minor.",
+          "sources": [
+            "trib",
+            "hc"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The police took up the case after a complaint against Benoyendra and three doctors.",
+          "sources": [
+            "scroll"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The courts",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In February 1935 Benoyendra and Dr Taranath Bhattacharya were convicted of planning the murder and sentenced to death. Two other doctors were acquitted.",
+          "sources": [
+            "papers"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In January 1936 the Calcutta High Court changed both sentences. They got life instead, and were to be sent away from the country.",
+          "sources": [
+            "papers2",
+            "hc"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The High Court called the case probably unique in the history of crime. It said that the person at the station had still not been found.",
+          "sources": [
+            "hc"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "26 November 1933",
+      "text": "The prick on the platform.",
+      "sources": [
+        "trib"
+      ]
+    },
+    {
+      "date": "4 December 1933",
+      "text": "Amarendra dies.",
+      "sources": [
+        "hc"
+      ]
+    },
+    {
+      "date": "February 1935",
+      "text": "Two men are sentenced to death.",
+      "sources": [
+        "papers"
+      ]
+    },
+    {
+      "date": "January 1936",
+      "text": "The High Court changes the sentences.",
+      "sources": [
+        "hc"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "plot",
+      "name": "What the courts found",
+      "summary": "The half-brother and a doctor planned it, and an unknown man carried it out.",
+      "for": [
+        "The brothers were fighting over property.",
+        "The family saw Benoyendra at the station.",
+        "Germs of a rare disease were in the blood."
+      ],
+      "against": [
+        "The man at the station was never found."
+      ]
+    },
+    {
+      "id": "chance",
+      "name": "An infection by chance",
+      "summary": "Amarendra caught plague in the ordinary way.",
+      "for": [
+        "Nobody was caught in the act."
+      ],
+      "against": [
+        "He remembered the prick and showed the mark.",
+        "The trial court and the High Court both rejected this."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "ama",
+        "kind": "person",
+        "label": "Amarendra Pandey",
+        "note": "Heir to the Pakur estate.",
+        "sources": [
+          "lhi"
+        ]
+      },
+      {
+        "id": "how",
+        "kind": "place",
+        "label": "Howrah station",
+        "note": "Where he felt the prick.",
+        "sources": [
+          "trib"
+        ],
+        "image": "File:Howrah station building, a view from the Hooghly river 03.jpg"
+      },
+      {
+        "id": "man",
+        "kind": "person",
+        "label": "The stranger",
+        "note": "Never found.",
+        "sources": [
+          "hc"
+        ]
+      },
+      {
+        "id": "ben",
+        "kind": "person",
+        "label": "Benoyendra Pandey",
+        "note": "The half-brother, convicted.",
+        "sources": [
+          "papers"
+        ]
+      },
+      {
+        "id": "est",
+        "kind": "object",
+        "label": "The Pakur estate",
+        "note": "What they quarrelled over.",
+        "sources": [
+          "trib"
+        ]
+      },
+      {
+        "id": "lab",
+        "kind": "document",
+        "label": "The blood test",
+        "note": "It found plague.",
+        "sources": [
+          "lhi"
+        ]
+      },
+      {
+        "id": "court",
+        "kind": "document",
+        "label": "The High Court ruling",
+        "note": "January 1936.",
+        "sources": [
+          "hc"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "ama",
+        "to": "how",
+        "label": "was attacked at",
+        "type": "fact"
+      },
+      {
+        "from": "man",
+        "to": "ama",
+        "label": "pricked",
+        "type": "fact"
+      },
+      {
+        "from": "ben",
+        "to": "how",
+        "label": "was seen at",
+        "type": "witness"
+      },
+      {
+        "from": "ben",
+        "to": "est",
+        "label": "managed",
+        "type": "fact"
+      },
+      {
+        "from": "est",
+        "to": "ama",
+        "label": "half belonged to",
+        "type": "fact"
+      },
+      {
+        "from": "lab",
+        "to": "ama",
+        "label": "was done on",
+        "type": "fact"
+      },
+      {
+        "from": "court",
+        "to": "ben",
+        "label": "sent away for life",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "Who was the man on the platform?"
+  ],
+  "sources": [
+    {
+      "id": "hc",
+      "title": "Benoyendra Chandra Pandey v. Emperor",
+      "publisher": "Calcutta High Court, on Indian Kanoon",
+      "year": "1936",
+      "url": "https://indiankanoon.org/doc/1586771/"
+    },
+    {
+      "id": "trib",
+      "title": "What a devious way to kill!",
+      "publisher": "The Tribune",
+      "year": "2000",
+      "url": "https://www.tribuneindia.com/2000/20000312/spectrum/main4.htm"
+    },
+    {
+      "id": "lhi",
+      "title": "The Pakur murder",
+      "publisher": "Live History India",
+      "year": "",
+      "url": "https://livehistoryindia.com/story/eras/pakur-murder"
+    },
+    {
+      "id": "scroll",
+      "title": "The Pakur murder case",
+      "publisher": "Scroll",
+      "year": "",
+      "url": "https://scroll.in/article/868697/scroll_in"
+    },
+    {
+      "id": "papers",
+      "title": "Sensational trial",
+      "publisher": "Wairarapa Daily Times, on Papers Past",
+      "year": "1935",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/WDT19350218.2.25"
+    },
+    {
+      "id": "papers2",
+      "title": "Murder by germs",
+      "publisher": "Ashburton Guardian, on Papers Past",
+      "year": "1936",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/AG19360111.2.36"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Howrah station building, a view from the Hooghly river 03.jpg",
+      "caption": "Howrah station today, seen from the Hooghly river",
+      "alt": "Long red station building with small towers across a wide grey river"
+    }
+  ],
+  "related": [
+    "stoneman",
+    "billa-ranga"
+  ]
+}
