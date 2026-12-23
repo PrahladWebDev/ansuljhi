@@ -24,7 +24,7 @@ try {
     catch (e) { bad++; console.log(`✗ ${f}: not valid JSON (${e.message})`); continue; }
     const r = await importCase(raw, { publish, keep });
     if (!r.ok) { bad++; console.log(`✗ ${f}\n   ${r.errors.join("\n   ")}`); continue; }
-    console.log(`✓ ${r.slug}: ${r.action}${r.action === "skipped" ? " (already there)" : r.published ? ", published" : ", saved as draft"}`);
+    console.log(`✓ ${r.slug}: ${r.action}${r.action === "skipped" ? " (already there)" : r.action.startsWith("left out") ? "" : r.published ? ", published" : ", saved as draft"}`);
     r.notes.forEach((n) => console.log("   " + n));
     if (path.basename(dir) === "inbox") await fs.rename(path.join(dir, f), path.join("content/done", `${Date.now()}-${f}`));
   }

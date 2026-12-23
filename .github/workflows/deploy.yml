@@ -54,7 +54,7 @@ jobs:
           username: ${{ secrets.VPS_USER }}
           key: ${{ secrets.VPS_SSH_KEY }}
           port: ${{ secrets.VPS_PORT || 22 }}
-          command_timeout: 20m
+          command_timeout: 40m
           script: |
             set -e
             # Non-interactive SSH does not load ~/.bashrc, so Node/PM2 from nvm are not on PATH.
@@ -75,3 +75,7 @@ jobs:
             pm2 save
             sleep 4
             curl -fsS -o /dev/null http://127.0.0.1:3060/ && echo "Ansuljhi is up"
+            # Publish new case files. Files already in the database, and ones deleted in /admin, are left alone.
+            npm run seed
+            # Try again for any picture that is still missing. A slow Wikimedia must not fail the deploy.
+            timeout 600 npm run images || echo "Some pictures are still missing. The next deploy tries again."

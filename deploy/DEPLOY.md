@@ -125,6 +125,8 @@ npm run admin       # asks for your admin name and password
 
 `seed` never overwrites a file that is already in the database, so running it again is safe.
 
+After this first setup you don't need to run it by hand. Every push to `main` runs `seed` and `images` on the VPS after the new build is up. A file you delete in `/admin` stays deleted.
+
 ## 6. Start with PM2 (VPS)
 
 ```bash

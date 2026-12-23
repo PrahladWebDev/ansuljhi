@@ -1,6 +1,6 @@
 import { currentAdmin, deny } from "@/lib/auth";
 import { db } from "@/lib/db";
-import { CaseFile, Vote } from "@/lib/models";
+import { CaseFile, Removed, Vote } from "@/lib/models";
 import { fetchImage } from "@/lib/commons";
 
 export async function PATCH(req, { params }) {
@@ -27,6 +27,7 @@ export async function DELETE(_, { params }) {
   if (!(await currentAdmin())) return deny();
   const { slug } = await params;
   await db();
+  await Removed.updateOne({ slug }, { $set: { slug } }, { upsert: true });
   await Promise.all([CaseFile.deleteOne({ slug }), Vote.deleteMany({ slug })]);
   return Response.json({ ok: true });
 }
