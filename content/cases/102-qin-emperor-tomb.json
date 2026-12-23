@@ -1,0 +1,352 @@
+{
+  "slug": "qin-emperor-tomb",
+  "category": "ancient",
+  "title": "The sealed tomb of the First Emperor",
+  "titleHi": "चीन के पहले सम्राट की बंद समाधि",
+  "status": "open",
+  "statusNote": "The mound has been scanned and tested, but the tomb has never been opened.",
+  "tags": [
+    "china",
+    "tomb",
+    "mercury",
+    "emperor"
+  ],
+  "place": "Lintong, near Xi'an",
+  "state": "Shaanxi",
+  "country": "China",
+  "map": {
+    "lat": 34.3817,
+    "lng": 109.2539
+  },
+  "year": -210,
+  "yearLabel": "246 to 208 BCE",
+  "art": "peak",
+  "question": "Are there really rivers of mercury under the hill?",
+  "summary": "Everyone knows the clay army. The emperor it guards lies nearby under a green hill, and nobody has opened his tomb. An old book says that rivers of mercury run inside. Tests nearby found more mercury than there should be.",
+  "sections": [
+    {
+      "heading": "The emperor",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Qin Shi Huang joined the warring states into the first Chinese empire. He died in 210 BCE.",
+          "sources": [
+            "nbc"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "His tomb complex took 38 years to build, from 246 to 208 BCE. A 76-metre mound was raised over it.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 1974 farmers found pieces of clay in the ground. They led to an army of about 8,000 clay soldiers.",
+          "sources": [
+            "vne"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The old book",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "About a hundred years after his death the historian Sima Qian described the tomb. He wrote of crossbows set to shoot at thieves, and of mercury made to flow like the rivers of China.",
+          "sources": [
+            "yahoo",
+            "vne"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A study in 2020 found unusually high mercury around the tomb.",
+          "sources": [
+            "vne",
+            "sa"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why it stays shut",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "When the clay soldiers were dug up, their paint dried and flaked off within minutes.",
+          "sources": [
+            "fut"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Chinese policy is to wait until fragile things can be kept safe once air gets in.",
+          "sources": [
+            "fut2",
+            "fut"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "An archaeologist who worked on an exhibition of the soldiers said that no one yet has the technology to dig there properly.",
+          "sources": [
+            "fox"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "246 BCE",
+      "text": "Work on the tomb begins.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "210 BCE",
+      "text": "The emperor dies.",
+      "sources": [
+        "nbc"
+      ]
+    },
+    {
+      "date": "1974",
+      "text": "Farmers find the clay army.",
+      "sources": [
+        "vne"
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "A study measures the mercury in the area.",
+      "sources": [
+        "vne"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "true",
+      "name": "Sima Qian was right",
+      "summary": "There is a model of China below, with rivers of mercury.",
+      "for": [
+        "There is far more mercury there than there should be."
+      ],
+      "against": [
+        "He wrote about a hundred years later and never saw it."
+      ]
+    },
+    {
+      "id": "part",
+      "name": "Partly true",
+      "summary": "There is mercury, but the traps grew in the telling.",
+      "for": [
+        "Only the mercury has been measured.",
+        "The crossbows are known only from his book."
+      ],
+      "against": [
+        "Nobody can check without opening it."
+      ]
+    },
+    {
+      "id": "robbed",
+      "name": "It was robbed long ago",
+      "summary": "Little is left inside.",
+      "for": [
+        "Many old tombs were robbed."
+      ],
+      "against": [
+        "The tomb has never been dug, so nobody can show it."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "emp",
+        "kind": "person",
+        "label": "Qin Shi Huang",
+        "note": "First emperor of China.",
+        "sources": [
+          "nbc"
+        ]
+      },
+      {
+        "id": "hill",
+        "kind": "place",
+        "label": "The mound",
+        "note": "76 metres high.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Tomb of Emperor Qin Shi Huang.jpg"
+      },
+      {
+        "id": "army",
+        "kind": "object",
+        "label": "The clay army",
+        "note": "About 8,000 soldiers.",
+        "sources": [
+          "vne"
+        ]
+      },
+      {
+        "id": "sima",
+        "kind": "person",
+        "label": "Sima Qian",
+        "note": "He described the tomb.",
+        "sources": [
+          "yahoo"
+        ]
+      },
+      {
+        "id": "merc",
+        "kind": "object",
+        "label": "Mercury",
+        "note": "Too much of it in the area.",
+        "sources": [
+          "sa"
+        ]
+      },
+      {
+        "id": "bows",
+        "kind": "object",
+        "label": "Crossbows",
+        "note": "Said to guard the door.",
+        "sources": [
+          "yahoo"
+        ]
+      },
+      {
+        "id": "river",
+        "kind": "theory",
+        "label": "Rivers of mercury",
+        "note": "Never seen.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "emp",
+        "to": "hill",
+        "label": "lies under",
+        "type": "fact"
+      },
+      {
+        "from": "army",
+        "to": "emp",
+        "label": "guards",
+        "type": "fact"
+      },
+      {
+        "from": "sima",
+        "to": "river",
+        "label": "wrote about",
+        "type": "fact"
+      },
+      {
+        "from": "sima",
+        "to": "bows",
+        "label": "warned of",
+        "type": "fact"
+      },
+      {
+        "from": "merc",
+        "to": "hill",
+        "label": "was found around",
+        "type": "fact"
+      },
+      {
+        "from": "merc",
+        "to": "river",
+        "label": "may prove",
+        "type": "theory"
+      },
+      {
+        "from": "bows",
+        "to": "hill",
+        "label": "are said to guard",
+        "type": "witness"
+      }
+    ]
+  },
+  "unanswered": [
+    "What is in the main chamber?",
+    "When will it be safe to open?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Mausoleum of Qin Shi Huang",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Mausoleum_of_Qin_Shi_Huang"
+    },
+    {
+      "id": "vne",
+      "title": "Why the tomb of China's first emperor remains unopened",
+      "publisher": "VnExpress",
+      "year": "2026",
+      "url": "https://e.vnexpress.net/news/tech/why-the-tomb-of-china-s-first-emperor-qin-shi-huang-remains-unopened-after-2-200-years-5001152.html"
+    },
+    {
+      "id": "nbc",
+      "title": "Opening the secret tomb of China's first emperor",
+      "publisher": "NBC News",
+      "year": "2012",
+      "url": "https://www.nbcnews.com/news/amp/wbna48702868"
+    },
+    {
+      "id": "yahoo",
+      "title": "Archaeologists and the tomb of China's first emperor",
+      "publisher": "Business Insider, on Yahoo News",
+      "year": "",
+      "url": "https://news.yahoo.com/archeologists-too-scared-open-tomb-122512929.html"
+    },
+    {
+      "id": "sa",
+      "title": "The tomb of China's first emperor",
+      "publisher": "ScienceAlert",
+      "year": "",
+      "url": "https://www.sciencealert.com/?p=102372"
+    },
+    {
+      "id": "fut",
+      "title": "Why experts refuse to open this 2,000-year-old tomb",
+      "publisher": "Futura",
+      "year": "",
+      "url": "https://www.futura-sciences.com/en/why-experts-refuse-to-open-this-2000-year-old-tomb-the-shocking-reason_38800/"
+    },
+    {
+      "id": "fut2",
+      "title": "The policy of leaving the tomb shut",
+      "publisher": "Futura",
+      "year": "",
+      "url": "https://www.futura-sciences.com/en/?p=38800"
+    },
+    {
+      "id": "fox",
+      "title": "The secret tomb of China's first emperor: will we ever see inside?",
+      "publisher": "Fox News",
+      "year": "2012",
+      "url": "https://foxnews.com/science/the-secret-tomb-of-chinas-1st-emperor-will-we-ever-see-inside.print"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Tomb of Emperor Qin Shi Huang.jpg",
+      "caption": "The mound over the emperor's tomb",
+      "alt": "Broad green hill covered with trees, with steps going up the middle and orange banners in a garden in front"
+    }
+  ],
+  "related": [
+    "padmanabhaswamy-vault",
+    "longyou-caves",
+    "gobekli-tepe"
+  ]
+}

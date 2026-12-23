@@ -1,0 +1,353 @@
+{
+  "slug": "darvaza-crater",
+  "category": "unsolved",
+  "title": "The Door to Hell that nobody can date",
+  "titleHi": "नर्क का दरवाज़ा",
+  "status": "open",
+  "statusNote": "Everyone can see the fire. Nobody can prove when it began, or how.",
+  "tags": [
+    "desert",
+    "fire",
+    "gas",
+    "soviet"
+  ],
+  "place": "Darvaza, Karakum Desert",
+  "state": "Ahal",
+  "country": "Turkmenistan",
+  "map": {
+    "lat": 40.2525,
+    "lng": 58.4396
+  },
+  "year": 1971,
+  "yearLabel": "1971, or later",
+  "art": "rings",
+  "question": "When did the crater catch fire, and who lit it?",
+  "summary": "A burning pit as wide as a football field has glowed in the desert for decades. Everyone tells the same story about Soviet drillers in 1971. New satellite work says that the fire is much younger.",
+  "sections": [
+    {
+      "heading": "The pit",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The crater is 60 to 70 metres wide and about 30 metres deep. Hundreds of gas flames burn on its floor and sides.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It lies in the Karakum Desert, about 260 kilometres north of Ashgabat.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The story everyone tells",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "In 1971 geologists found a hollow full of gas in the desert. They set it on fire to keep the gas from poisoning people and animals, and thought that it would soon burn out.",
+          "sources": [
+            "gov"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Records from that time are missing, secret or out of reach.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Other dates",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "Two older geologists told the explorer George Kourounis that the pit fell in during the 1960s and bubbled with mud and gas for years.",
+          "sources": [
+            "aol"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "The geologist Anatoly Bushmakin put it nearer to the early 1980s.",
+          "sources": [
+            "sci"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2026 a study of old Landsat satellite pictures found that the fire began between late 1987 and early 1988.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Into the fire",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In November 2013 Kourounis became the first person known to reach the bottom. He stayed for 17 minutes.",
+          "sources": [
+            "natgeo",
+            "gov"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "His soil samples held bacteria that were not in the ground outside.",
+          "sources": [
+            "natgeo2"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The fire has been getting smaller.",
+          "sources": [
+            "yahoo"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1960s",
+      "text": "The pit falls in, by one account.",
+      "sources": [
+        "aol"
+      ]
+    },
+    {
+      "date": "1971",
+      "text": "The date in the best-known story.",
+      "sources": [
+        "gov"
+      ]
+    },
+    {
+      "date": "1987 to 1988",
+      "text": "The fire first shows in satellite pictures, a study says.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "November 2013",
+      "text": "Kourounis climbs down into the crater.",
+      "sources": [
+        "gov"
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "The satellite study is published.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "s71",
+      "name": "Lit in 1971",
+      "summary": "Drillers broke into a gas hollow and burned it off at once.",
+      "for": [
+        "It is the story told by the state oil and gas website."
+      ],
+      "against": [
+        "There are no papers to prove it.",
+        "The satellite study disagrees."
+      ]
+    },
+    {
+      "id": "late",
+      "name": "Lit in the 1980s",
+      "summary": "The pit was there for years before anyone set fire to it.",
+      "for": [
+        "The satellite study dates the fire to 1987 or 1988.",
+        "Local geologists also spoke of a gap."
+      ],
+      "against": [
+        "It doesn't tell us who lit it."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "pit",
+        "kind": "place",
+        "label": "The crater",
+        "note": "Burning in the desert.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Darvasa gas crater panorama.jpg"
+      },
+      {
+        "id": "drill",
+        "kind": "person",
+        "label": "Soviet drillers",
+        "note": "The people in the usual story.",
+        "sources": [
+          "gov"
+        ]
+      },
+      {
+        "id": "rec",
+        "kind": "document",
+        "label": "Missing records",
+        "note": "Absent, secret or out of reach.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "sat",
+        "kind": "document",
+        "label": "Satellite pictures",
+        "note": "They date the fire to 1987 or 1988.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "kou",
+        "kind": "person",
+        "label": "George Kourounis",
+        "note": "The first to reach the bottom.",
+        "sources": [
+          "natgeo"
+        ]
+      },
+      {
+        "id": "bac",
+        "kind": "object",
+        "label": "Bacteria",
+        "note": "Found only inside the crater.",
+        "sources": [
+          "natgeo2"
+        ]
+      },
+      {
+        "id": "s71",
+        "kind": "theory",
+        "label": "The 1971 story",
+        "note": "Told everywhere, never proved.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "drill",
+        "to": "pit",
+        "label": "are said to have opened",
+        "type": "witness"
+      },
+      {
+        "from": "s71",
+        "to": "pit",
+        "label": "tries to date",
+        "type": "theory"
+      },
+      {
+        "from": "sat",
+        "to": "s71",
+        "label": "argue against",
+        "type": "fact"
+      },
+      {
+        "from": "rec",
+        "to": "drill",
+        "label": "could have named",
+        "type": "fact"
+      },
+      {
+        "from": "kou",
+        "to": "pit",
+        "label": "climbed down into",
+        "type": "fact"
+      },
+      {
+        "from": "kou",
+        "to": "bac",
+        "label": "brought back",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "Who lit the fire?",
+    "When did the ground fall in?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Darvaza gas crater",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Darvaza_gas_crater"
+    },
+    {
+      "id": "gov",
+      "title": "The mysterious gas crater has its own real story",
+      "publisher": "Oil and Gas Complex of Turkmenistan",
+      "year": "",
+      "url": "https://oilgas.gov.tm/index.php/en/posts/news/3873/the-mysterious-gas-crater-has-its-own-real-story"
+    },
+    {
+      "id": "aol",
+      "title": "Turkmenistan's mysterious, flaming Gates of Hell",
+      "publisher": "AOL",
+      "year": "",
+      "url": "https://www.aol.com/turkmenistan-mysterious-flaming-gates-hell-084723893.html"
+    },
+    {
+      "id": "sci",
+      "title": "The Door to Hell",
+      "publisher": "ScienceBlog",
+      "year": "",
+      "url": "https://scienceblog.com/?p=603654"
+    },
+    {
+      "id": "natgeo",
+      "title": "The Gate to Hell",
+      "publisher": "National Geographic",
+      "year": "2023",
+      "url": "https://www.nationalgeographic.com/premium/article/gate-hell-darvaza-gas-crater-turkmenistan-extinguish"
+    },
+    {
+      "id": "natgeo2",
+      "title": "Into the Door to Hell with George Kourounis",
+      "publisher": "National Geographic",
+      "year": "2014",
+      "url": "https://www.nationalgeographic.com/news/energy/2014/07/140716-door-to-hell-darvaza-crater-george-kourounis-expedition/"
+    },
+    {
+      "id": "yahoo",
+      "title": "Earth's fiery Door to Hell is starting to close",
+      "publisher": "Yahoo News",
+      "year": "",
+      "url": "https://www.yahoo.com/news/earth-fiery-door-hell-starting-183506880.html"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Darvasa gas crater panorama.jpg",
+      "caption": "The Darvaza crater at dusk",
+      "alt": "Wide round pit full of orange flames in a flat desert at dusk, with a person standing at the left edge"
+    }
+  ],
+  "related": [
+    "lonar-lake",
+    "tunguska",
+    "blood-falls"
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "slug": "crooked-forest",
+  "category": "unsolved",
+  "title": "The forest where the trees bow",
+  "titleHi": "पोलैंड का टेढ़ा जंगल",
+  "status": "open",
+  "statusNote": "People probably bent the trees. No record says how or why.",
+  "tags": [
+    "poland",
+    "trees",
+    "nature"
+  ],
+  "place": "Nowe Czarnowo, near Gryfino",
+  "state": "West Pomerania",
+  "country": "Poland",
+  "map": {
+    "lat": 53.2139,
+    "lng": 14.475
+  },
+  "year": 1930,
+  "yearLabel": "Planted about 1930",
+  "art": "threads",
+  "question": "Who bent the pines, and what for?",
+  "summary": "In one small patch of a Polish forest, every pine leaves the ground sideways, curves and then grows straight up. The trees around them are normal. The people who might have known why were gone after the war.",
+  "sections": [
+    {
+      "heading": "The bend",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The pines were planted around 1930, when the area was part of Germany.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Each trunk bends sharply just above the ground, most of them to the north, and then turns up again.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A forest of straight pines stands all round them.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Most articles say that there are 400 bent trees. The local forest managers say about 80.",
+          "sources": [
+            "exp",
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "When it happened",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "The trees are thought to have been 7 to 10 years old when something bent them.",
+          "sources": [
+            "atlas"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Gryfino was badly damaged in the Second World War, and no record about the trees has been found.",
+          "sources": [
+            "new"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why not something else",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "A plant scientist quoted in a 2017 article said that the smooth curves point to something outside the tree, not to its genes.",
+          "sources": [
+            "star"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Heavy snow could bend young trees, but it doesn't explain why the pines next to them are straight.",
+          "sources": [
+            "star"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Tanks are often blamed. The curves are too smooth for that, and tanks would have crushed the whole forest.",
+          "sources": [
+            "exp"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "About 1930",
+      "text": "The pines are planted.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1939",
+      "text": "War begins, and any plan for the trees is dropped.",
+      "sources": [
+        "out"
+      ]
+    },
+    {
+      "date": "Today",
+      "text": "The grove is protected as a natural monument.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "farm",
+      "name": "Bent for their timber",
+      "summary": "Local people shaped the young trees to get curved wood for boats or furniture.",
+      "for": [
+        "The bends are neat and all alike.",
+        "Curved wood was useful, and war would explain why nobody came back to cut it."
+      ],
+      "against": [
+        "No tool, order or letter about it has been found."
+      ]
+    },
+    {
+      "id": "snow",
+      "name": "A heavy snowfall",
+      "summary": "Snow pressed the young trees down for a long time.",
+      "for": [
+        "Snow can bend young trees."
+      ],
+      "against": [
+        "The pines beside them are straight."
+      ]
+    },
+    {
+      "id": "tank",
+      "name": "Tanks in the war",
+      "summary": "Army vehicles ran over the young trees.",
+      "for": [
+        "There was fighting in the region."
+      ],
+      "against": [
+        "The curves are too smooth and too regular."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "grove",
+        "kind": "place",
+        "label": "The Crooked Forest",
+        "note": "A small grove of bent pines.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Krzywy Las - Nowe Czarnowo 1.JPG"
+      },
+      {
+        "id": "str",
+        "kind": "object",
+        "label": "The straight pines",
+        "note": "They grow all round the grove.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "gry",
+        "kind": "place",
+        "label": "Gryfino",
+        "note": "The town nearby, wrecked in the war.",
+        "sources": [
+          "new"
+        ]
+      },
+      {
+        "id": "rec",
+        "kind": "document",
+        "label": "Missing records",
+        "note": "Nothing about the trees has been found.",
+        "sources": [
+          "new"
+        ]
+      },
+      {
+        "id": "sci",
+        "kind": "person",
+        "label": "A plant scientist",
+        "note": "Said the cause came from outside the tree.",
+        "sources": [
+          "star"
+        ]
+      },
+      {
+        "id": "farm",
+        "kind": "theory",
+        "label": "Bent by hand",
+        "note": "For boats or furniture.",
+        "sources": []
+      },
+      {
+        "id": "snow",
+        "kind": "theory",
+        "label": "Heavy snow",
+        "note": "A weaker idea.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "str",
+        "to": "grove",
+        "label": "grow around",
+        "type": "fact"
+      },
+      {
+        "from": "gry",
+        "to": "rec",
+        "label": "may have lost",
+        "type": "fact"
+      },
+      {
+        "from": "rec",
+        "to": "grove",
+        "label": "could have explained",
+        "type": "fact"
+      },
+      {
+        "from": "farm",
+        "to": "grove",
+        "label": "most likely shaped",
+        "type": "theory"
+      },
+      {
+        "from": "sci",
+        "to": "grove",
+        "label": "was asked about",
+        "type": "fact"
+      },
+      {
+        "from": "str",
+        "to": "snow",
+        "label": "argue against",
+        "type": "fact"
+      },
+      {
+        "from": "snow",
+        "to": "grove",
+        "label": "may have bent",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Who did it, and with what tool?",
+    "What was the wood meant for?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Crooked Forest",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Crooked_Forest"
+    },
+    {
+      "id": "star",
+      "title": "Poland's Crooked Forest, a mystery with no straight answers",
+      "publisher": "The Philippine Star",
+      "year": "2017",
+      "url": "https://www.pressreader.com/philippines/the-philippine-star/20170406/282132111294933"
+    },
+    {
+      "id": "exp",
+      "title": "Natural wonders: Poland's Crooked Forest",
+      "publisher": "Explorersweb",
+      "year": "",
+      "url": "https://explorersweb.com/natural-wonders-polands-crooked-forest/"
+    },
+    {
+      "id": "atlas",
+      "title": "The Crooked Forest",
+      "publisher": "WorldAtlas",
+      "year": "",
+      "url": "https://worldatlas.com/articles/the-crooked-forest-unique-places-of-poland.html"
+    },
+    {
+      "id": "new",
+      "title": "Mystery of the crooked forest puzzles decades later",
+      "publisher": "Newser",
+      "year": "2017",
+      "url": "https://amp.newser.com/story/240618/mystery-of-the-crooked-forest-puzzles-decades-later.html"
+    },
+    {
+      "id": "out",
+      "title": "They all bend the same way",
+      "publisher": "Outlook Traveller",
+      "year": "",
+      "url": "https://www.outlooktraveller.com/amp/story/experiences/places-of-interest/they-all-bend-the-same-way-the-unsolved-mystery-of-polands-crooked-forest"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Krzywy Las - Nowe Czarnowo 1.JPG",
+      "caption": "Bent pines in the Crooked Forest",
+      "alt": "Pine trees whose trunks leave the ground sideways and curve up like hooks, in a sunny green forest"
+    }
+  ],
+  "related": [
+    "fairy-circles",
+    "sailing-stones",
+    "dancing-plague"
+  ]
+}

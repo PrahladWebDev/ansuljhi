@@ -1,0 +1,302 @@
+{
+  "slug": "lepakshi-pillar",
+  "category": "ancient",
+  "title": "The hanging pillar of Lepakshi",
+  "titleHi": "लेपाक्षी का लटकता खंभा",
+  "status": "disputed",
+  "statusNote": "The gap is real, but one corner touches the floor. Nobody knows if it was planned.",
+  "tags": [
+    "andhra",
+    "temple",
+    "vijayanagara",
+    "stone"
+  ],
+  "place": "Veerabhadra Temple, Lepakshi",
+  "state": "Andhra Pradesh",
+  "country": "India",
+  "map": {
+    "lat": 13.8018,
+    "lng": 77.6095
+  },
+  "year": 1530,
+  "yearLabel": "16th century",
+  "art": "ruins",
+  "question": "Did the builders mean this pillar to hang?",
+  "summary": "In a hall of about 70 stone pillars, one doesn't seem to stand on the floor. Visitors pull a cloth under it from one side to the other. Look closely and one corner does touch.",
+  "sections": [
+    {
+      "heading": "The temple",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The Veerabhadra Temple was built in the 16th century, in the time of the Vijayanagara kings.",
+          "sources": [
+            "wiki",
+            "inc"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Two brothers, Viranna and Virupanna, who governed under the empire, had it built.",
+          "sources": [
+            "amuse"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It is a protected national monument. Its painted ceilings and its huge stone Nandi are as well known as the pillar.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The gap",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The hall has about 70 pillars. People can pass paper or thin cloth under one of them, a corner pillar.",
+          "sources": [
+            "ifl",
+            "trib"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The pillar isn't fully in the air. It touches the floor at one corner.",
+          "sources": [
+            "ifl",
+            "dh"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "The story goes that a British engineer pushed it with an iron rod to learn its secret, and moved it out of place. One report gives the year as 1902.",
+          "sources": [
+            "dh",
+            "amuse"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What could hold it",
+      "claims": [
+        {
+          "type": "speculation",
+          "text": "A pillar can hang if the stones above it hold it. The roof here rests on many other pillars, so one could lose touch with the floor.",
+          "sources": []
+        },
+        {
+          "type": "speculation",
+          "text": "The floor may also have settled under it over 500 years.",
+          "sources": []
+        },
+        {
+          "type": "speculation",
+          "text": "We found no published engineering study of the pillar, so these are only ideas.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "16th century",
+      "text": "The temple is built.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1902",
+      "text": "A British engineer is said to have tried to move the pillar.",
+      "sources": [
+        "dh"
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "The temple goes on India's UNESCO Tentative List.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "plan",
+      "name": "Made on purpose",
+      "summary": "The builders wanted to show their skill.",
+      "for": [
+        "They were expert stone workers.",
+        "Guides have told it this way for a long time."
+      ],
+      "against": [
+        "No old text says so."
+      ]
+    },
+    {
+      "id": "move",
+      "name": "Moved or settled later",
+      "summary": "It once stood on the floor. Time, or the engineer, lifted it.",
+      "for": [
+        "One corner still touches.",
+        "The story of the engineer says that it was moved."
+      ],
+      "against": [
+        "That story is told without a clear source."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "pil",
+        "kind": "object",
+        "label": "The hanging pillar",
+        "note": "Cloth passes under it.",
+        "sources": [
+          "ifl"
+        ],
+        "image": "File:Hanging Pillar, Veerabhadra Temple, Lepakshi, Andhra Pradesh, India (2006).jpg"
+      },
+      {
+        "id": "temp",
+        "kind": "place",
+        "label": "Veerabhadra Temple",
+        "note": "16th century.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "bro",
+        "kind": "person",
+        "label": "Viranna and Virupanna",
+        "note": "The brothers who built it.",
+        "sources": [
+          "amuse"
+        ]
+      },
+      {
+        "id": "corn",
+        "kind": "object",
+        "label": "The corner that touches",
+        "note": "So it is not fully in the air.",
+        "sources": [
+          "dh"
+        ]
+      },
+      {
+        "id": "eng",
+        "kind": "person",
+        "label": "The British engineer",
+        "note": "The stories give no clear record of him.",
+        "sources": [
+          "dh"
+        ]
+      },
+      {
+        "id": "plan",
+        "kind": "theory",
+        "label": "A planned wonder",
+        "note": "No old text says so.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "bro",
+        "to": "temp",
+        "label": "built",
+        "type": "fact"
+      },
+      {
+        "from": "pil",
+        "to": "temp",
+        "label": "stands in",
+        "type": "fact"
+      },
+      {
+        "from": "corn",
+        "to": "pil",
+        "label": "still supports a little of",
+        "type": "fact"
+      },
+      {
+        "from": "eng",
+        "to": "pil",
+        "label": "is said to have moved",
+        "type": "witness"
+      },
+      {
+        "from": "plan",
+        "to": "pil",
+        "label": "may explain",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Did the pillar ever stand flat on the floor?",
+    "Is there any record of the engineer?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Veerabhadra Temple, Lepakshi",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Veerabhadra_Temple,_Lepakshi"
+    },
+    {
+      "id": "ifl",
+      "title": "The mystery of the hanging pillar of Veerabhadra Temple",
+      "publisher": "IFLScience",
+      "year": "2024",
+      "url": "https://www.iflscience.com/the-mystery-of-the-hanging-pillar-of-veerabhadra-temple-74209"
+    },
+    {
+      "id": "dh",
+      "title": "Built on stones, big on stories",
+      "publisher": "Deccan Herald",
+      "year": "",
+      "url": "https://www.deccanherald.com/archives/built-stones-big-stories-2023506"
+    },
+    {
+      "id": "amuse",
+      "title": "The hanging pillar of Lepakshi Temple",
+      "publisher": "Amusing Planet",
+      "year": "2015",
+      "url": "https://www.amusingplanet.com/2015/08/the-hanging-pillar-of-lepakshi-temple.html"
+    },
+    {
+      "id": "trib",
+      "title": "The hanging pillar of Veerabhadra Temple",
+      "publisher": "The Tribune",
+      "year": "",
+      "url": "https://m.tribuneindia.com/news/schools/the-hanging-pillar-of-veerabhadra-temple-114744"
+    },
+    {
+      "id": "inc",
+      "title": "Lepakshi Temple",
+      "publisher": "Incredible India",
+      "year": "",
+      "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Hanging Pillar, Veerabhadra Temple, Lepakshi, Andhra Pradesh, India (2006).jpg",
+      "caption": "The foot of the pillar, with light showing under it, 2006",
+      "alt": "Close view of a carved square stone base with a thin bright gap between it and the stone floor"
+    }
+  ],
+  "related": [
+    "iron-pillar-delhi",
+    "kailasa-temple",
+    "konark-temple"
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "slug": "dumas-beach",
+  "category": "paranormal",
+  "title": "The black sand of Dumas Beach",
+  "titleHi": "डुमस बीच का रहस्य",
+  "status": "disputed",
+  "statusNote": "The black sand has an ordinary cause. The ghost stories have no evidence behind them.",
+  "tags": [
+    "gujarat",
+    "beach",
+    "ghost",
+    "surat"
+  ],
+  "place": "Dumas, near Surat",
+  "state": "Gujarat",
+  "country": "India",
+  "map": {
+    "lat": 21.0792,
+    "lng": 72.7153
+  },
+  "year": 2000,
+  "yearLabel": "Present day",
+  "art": "waves",
+  "question": "Is Dumas Beach haunted, or only dark?",
+  "summary": "By day families come here for tomato bhajiya and the sea. By night, the story goes, voices tell you to turn back. The sand is black, and people say that the ashes of the dead made it so.",
+  "sections": [
+    {
+      "heading": "The place",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Dumas Beach is on the Arabian Sea, about 21 kilometres from Surat.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It is a popular outing. There are food stalls, and a Ganesh temple stands next to the beach.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The stories",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "The beach is said to have been a burial or cremation ground for Hindus.",
+          "sources": [
+            "media",
+            "uda"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "People say that they hear whispers there after dark, and some speak of white figures.",
+          "sources": [
+            "media",
+            "uda"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Travel sites say that people have vanished from the beach.",
+          "sources": [
+            "trip"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "We found no name, date or police record for any such case.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "heading": "The sand",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "In the legend, the sand is black because of the ashes of the dead.",
+          "sources": [
+            "slide"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Travel guides and reporters put the colour down to minerals. One guide says that the sand is rich in iron.",
+          "sources": [
+            "media",
+            "traw"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "Long ago",
+      "text": "The shore is used as a burial or cremation ground, by local belief.",
+      "sources": [
+        "media"
+      ]
+    },
+    {
+      "date": "Today",
+      "text": "Visitors come by day, and many leave before dark.",
+      "sources": [
+        "akb"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "place",
+      "name": "A place that feels strange",
+      "summary": "Black sand, wind and an old story make people hear things.",
+      "for": [
+        "The beach is dark and poorly lit at night.",
+        "Whispers are easy to imagine beside wind and waves."
+      ],
+      "against": [
+        "It doesn't prove that every visitor imagined it."
+      ]
+    },
+    {
+      "id": "ghost",
+      "name": "Restless spirits",
+      "summary": "The dead have never left the shore.",
+      "for": [
+        "Local people have told such stories for years."
+      ],
+      "against": [
+        "No recording or record supports it."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "beach",
+        "kind": "place",
+        "label": "Dumas Beach",
+        "note": "21 kilometres from Surat.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Dumas beach Surat.jpg"
+      },
+      {
+        "id": "sand",
+        "kind": "object",
+        "label": "The black sand",
+        "note": "Dark because of its minerals.",
+        "sources": [
+          "media"
+        ]
+      },
+      {
+        "id": "pyre",
+        "kind": "place",
+        "label": "The old cremation ground",
+        "note": "Part of local belief.",
+        "sources": [
+          "media"
+        ]
+      },
+      {
+        "id": "voice",
+        "kind": "person",
+        "label": "People who heard whispers",
+        "note": "Their stories are on many travel sites.",
+        "sources": [
+          "uda"
+        ]
+      },
+      {
+        "id": "van",
+        "kind": "theory",
+        "label": "People who vanished",
+        "note": "No case could be traced.",
+        "sources": []
+      },
+      {
+        "id": "wind",
+        "kind": "theory",
+        "label": "Wind and waves",
+        "note": "They may be the whispers.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "sand",
+        "to": "beach",
+        "label": "covers",
+        "type": "fact"
+      },
+      {
+        "from": "pyre",
+        "to": "beach",
+        "label": "is said to have been at",
+        "type": "witness"
+      },
+      {
+        "from": "pyre",
+        "to": "sand",
+        "label": "is blamed for",
+        "type": "theory"
+      },
+      {
+        "from": "voice",
+        "to": "beach",
+        "label": "tell stories about",
+        "type": "witness"
+      },
+      {
+        "from": "van",
+        "to": "beach",
+        "label": "are said to be lost at",
+        "type": "theory"
+      },
+      {
+        "from": "wind",
+        "to": "voice",
+        "label": "may have fooled",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Was there really a cremation ground here?",
+    "Where did the story of the missing people begin?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Dumas Beach",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Dumas_Beach"
+    },
+    {
+      "id": "media",
+      "title": "Dumas, the haunted beach of Gujarat",
+      "publisher": "Media India Group",
+      "year": "2026",
+      "url": "https://mediaindia.eu/?p=152769"
+    },
+    {
+      "id": "uda",
+      "title": "Dumas: a haunted beach in Gujarat's Surat",
+      "publisher": "Udayavani",
+      "year": "2021",
+      "url": "https://udayavani.com/?p=1119885"
+    },
+    {
+      "id": "traw",
+      "title": "Dumas Beach, Surat",
+      "publisher": "Trawell",
+      "year": "",
+      "url": "https://www.trawell.in/gujarat/surat/dumas-beach"
+    },
+    {
+      "id": "trip",
+      "title": "Dumas Beach, a haunted beach",
+      "publisher": "Tripoto",
+      "year": "",
+      "url": "https://www.tripoto.com/trip/dumas-beach-a-haunted-beach-where-ghosts-roam-seamlessly"
+    },
+    {
+      "id": "slide",
+      "title": "Dumas Beach",
+      "publisher": "The Unheard Stories, on SlideShare",
+      "year": "",
+      "url": "https://www.slideshare.net/theunheardstories/dumas-beach-pdfpdf"
+    },
+    {
+      "id": "akb",
+      "title": "The salty secrets of a haunted beach",
+      "publisher": "Akbar Travels",
+      "year": "",
+      "url": "https://www.akbartravels.com/in/blogs/the-salty-secrets-of-haunted-beach-in-india/"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Dumas beach Surat.jpg",
+      "caption": "Dumas Beach in the evening",
+      "alt": "Low waves on dark wet sand under a pale evening sky with a bright sun"
+    }
+  ],
+  "related": [
+    "bhangarh-fort",
+    "kuldhara",
+    "shaniwar-wada"
+  ]
+}

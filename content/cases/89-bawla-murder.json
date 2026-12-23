@@ -1,0 +1,391 @@
+{
+  "slug": "bawla-murder",
+  "category": "crime",
+  "title": "The Malabar Hill murder that cost a throne",
+  "titleHi": "बावला हत्याकांड",
+  "status": "court",
+  "statusNote": "Seven men were convicted. The Maharaja was never tried, but he gave up his throne.",
+  "tags": [
+    "mumbai",
+    "trial",
+    "indore",
+    "1920s"
+  ],
+  "place": "Malabar Hill, Mumbai",
+  "state": "Maharashtra",
+  "country": "India",
+  "map": {
+    "lat": 18.9583,
+    "lng": 72.8055
+  },
+  "year": 1925,
+  "yearLabel": "12 January 1925",
+  "art": "threads",
+  "question": "Who gave the order?",
+  "summary": "A rich young trader was shot on a dark road in Bombay. The men in the other car had come for the woman beside him. She had left the palace of the Maharaja of Indore. The trail led back to his court.",
+  "sections": [
+    {
+      "heading": "The woman who left",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Mumtaz Begum was a dancer in the household of Tukoji Rao Holkar III, the ruler of Indore. She got away and later came to Bombay.",
+          "sources": [
+            "leaf",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In Bombay she was with Abdul Kadir Bawla, a rich trader of 25 and a member of the city corporation.",
+          "sources": [
+            "mag"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Bawla was threatened and told to send her back. He refused.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Gibbs Road",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "On the evening of 12 January 1925 they were driving up Gibbs Road when a red Maxwell car stopped them.",
+          "sources": [
+            "leaf2"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Bawla was shot and died. Mumtaz was cut on the face.",
+          "sources": [
+            "wiki",
+            "camb"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Four British officers came upon the attack and stopped the men from taking her.",
+          "sources": [
+            "hawke"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The trial",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Nine men from Indore State were tried in the Bombay High Court.",
+          "sources": [
+            "hawke",
+            "leaf3"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A news report of May 1925 said that three were sentenced to death, four were to be sent away for life, and two were acquitted.",
+          "sources": [
+            "eve"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In October the Privy Council in London refused to hear an appeal.",
+          "sources": [
+            "odt"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The court did not hold the Maharaja himself responsible. The British told him to give up the throne or face a public inquiry. He gave it to his son on 26 February 1926.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A silent film based on the case, Kulin Kanta, came out in 1925.",
+          "sources": [
+            "film"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "12 January 1925",
+      "text": "Bawla is killed on Malabar Hill.",
+      "sources": [
+        "leaf2"
+      ]
+    },
+    {
+      "date": "27 April 1925",
+      "text": "Reports say the trial has begun.",
+      "sources": [
+        "star"
+      ]
+    },
+    {
+      "date": "May 1925",
+      "text": "Three men are sentenced to death.",
+      "sources": [
+        "eve"
+      ]
+    },
+    {
+      "date": "October 1925",
+      "text": "The Privy Council refuses an appeal.",
+      "sources": [
+        "odt"
+      ]
+    },
+    {
+      "date": "26 February 1926",
+      "text": "The Maharaja gives up his throne.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "order",
+      "name": "The order came from the palace",
+      "summary": "Someone high in Indore sent the men to bring her back.",
+      "for": [
+        "The accused were from Indore State, and some belonged to the royal household.",
+        "The Maharaja gave up his throne rather than face an inquiry."
+      ],
+      "against": [
+        "The court never held him responsible."
+      ]
+    },
+    {
+      "id": "zeal",
+      "name": "Men acting to please their ruler",
+      "summary": "His people planned it without being told to.",
+      "for": [
+        "No order from him was proved."
+      ],
+      "against": [
+        "It was a planned attack far from Indore, and it needed men and money."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "mum",
+        "kind": "person",
+        "label": "Mumtaz Begum",
+        "note": "She left the Indore court.",
+        "sources": [
+          "leaf"
+        ]
+      },
+      {
+        "id": "baw",
+        "kind": "person",
+        "label": "Abdul Kadir Bawla",
+        "note": "The trader who was killed.",
+        "sources": [
+          "mag"
+        ]
+      },
+      {
+        "id": "hol",
+        "kind": "person",
+        "label": "Tukoji Rao Holkar III",
+        "note": "Maharaja of Indore.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Tukojirao III Maharaja Holkar of Indore.jpg"
+      },
+      {
+        "id": "car",
+        "kind": "object",
+        "label": "The red Maxwell",
+        "note": "The car that stopped them.",
+        "sources": [
+          "leaf2"
+        ]
+      },
+      {
+        "id": "off",
+        "kind": "person",
+        "label": "Four officers",
+        "note": "They came upon the attack.",
+        "sources": [
+          "hawke"
+        ]
+      },
+      {
+        "id": "trial",
+        "kind": "document",
+        "label": "The trial",
+        "note": "Nine men in the dock.",
+        "sources": [
+          "eve"
+        ]
+      },
+      {
+        "id": "thr",
+        "kind": "object",
+        "label": "The throne",
+        "note": "Given up in 1926.",
+        "sources": [
+          "wiki"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "mum",
+        "to": "hol",
+        "label": "left the court of",
+        "type": "fact"
+      },
+      {
+        "from": "mum",
+        "to": "baw",
+        "label": "was in the car with",
+        "type": "fact"
+      },
+      {
+        "from": "car",
+        "to": "baw",
+        "label": "blocked the road for",
+        "type": "fact"
+      },
+      {
+        "from": "off",
+        "to": "mum",
+        "label": "saved",
+        "type": "fact"
+      },
+      {
+        "from": "trial",
+        "to": "car",
+        "label": "dealt with the men in",
+        "type": "fact"
+      },
+      {
+        "from": "hol",
+        "to": "thr",
+        "label": "gave up",
+        "type": "fact"
+      },
+      {
+        "from": "trial",
+        "to": "thr",
+        "label": "led to the loss of",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "Did the Maharaja know about the plan?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Tukojirao Holkar III",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Tukojirao_Holkar_III"
+    },
+    {
+      "id": "leaf",
+      "title": "The Malabar Hill murder trial of 1925",
+      "publisher": "The Leaflet",
+      "year": "",
+      "url": "https://theleaflet.in/history-2/historical-series-the-malabar-hill-murder-trial-of-1925"
+    },
+    {
+      "id": "leaf2",
+      "title": "The Malabar Hill murder trial: the evening",
+      "publisher": "The Leaflet",
+      "year": "",
+      "url": "https://theleaflet.in/historical-series-the-malabar-hill-murder-trial-of-1925"
+    },
+    {
+      "id": "leaf3",
+      "title": "The Malabar Hill murder trial: the charges",
+      "publisher": "The Leaflet",
+      "year": "",
+      "url": "https://theleaflet.in/?p=22130"
+    },
+    {
+      "id": "camb",
+      "title": "Troubles in Indore, from Courtly Indian Women in Late Imperial India",
+      "publisher": "Cambridge University Press",
+      "year": "",
+      "url": "https://cambridge.org/core/books/courtly-indian-women-in-late-imperial-india/troubles-in-indore-the-maharajas-women-loving-dangerously/F7C3A370390C1115CEB053046920BF6F"
+    },
+    {
+      "id": "mag",
+      "title": "The Bawla murder case, by Dhaval Kulkarni",
+      "publisher": "Storizen",
+      "year": "2021",
+      "url": "https://magzter.com/ja/stories/Entertainment/Storizen/The-Bawla-Murder-Case"
+    },
+    {
+      "id": "eve",
+      "title": "Mumtaz Begum case",
+      "publisher": "Evening Post, on Papers Past",
+      "year": "1925",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/EP19250525.2.57"
+    },
+    {
+      "id": "hawke",
+      "title": "Report on the Mumtaz Begum trial",
+      "publisher": "Hawera Star, on Papers Past",
+      "year": "1925",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/HAWST19250518.2.63"
+    },
+    {
+      "id": "star",
+      "title": "The Mumtaz Begum case",
+      "publisher": "Evening Star, on Papers Past",
+      "year": "1925",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/ESD19250428.2.26"
+    },
+    {
+      "id": "odt",
+      "title": "Leave to appeal refused",
+      "publisher": "Otago Daily Times, on Papers Past",
+      "year": "1925",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/ODT19251028.2.42"
+    },
+    {
+      "id": "film",
+      "title": "Kulin Kanta",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Kulin_Kanta"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Tukojirao III Maharaja Holkar of Indore.jpg",
+      "caption": "Tukoji Rao Holkar III, Maharaja of Indore, by the Lafayette studio",
+      "alt": "Black and white studio portrait of a young man in military dress uniform with a sword and a turban on a stone stand"
+    }
+  ],
+  "related": [
+    "nanavati-case",
+    "pakur-murder",
+    "bhawal-sannyasi"
+  ]
+}

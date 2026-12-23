@@ -9,7 +9,7 @@ import { importCase } from "../lib/importer.js";
 const a = process.argv.slice(2);
 const dir = a[a.indexOf("--dir") + 1] || "content/inbox";
 const publish = a.includes("--publish"), keep = a.includes("--keep");
-const files = (await fs.readdir(dir)).filter((f) => f.endsWith(".json")).sort();
+const files = (await fs.readdir(dir)).filter((f) => f.endsWith(".json")).sort((x, y) => x.localeCompare(y, "en", { numeric: true })); // 99 before 100
 if (!files.length) console.log(`No .json files in ${dir}`);
 let bad = 0;
 try {

@@ -1,0 +1,360 @@
+{
+  "slug": "phaistos-disc",
+  "category": "ancient",
+  "title": "The disc nobody can read: Phaistos",
+  "titleHi": "फ़ाइस्टोस डिस्क",
+  "status": "open",
+  "statusNote": "Most experts accept it as real. No reading of it has been accepted.",
+  "tags": [
+    "crete",
+    "writing",
+    "minoan",
+    "code"
+  ],
+  "place": "Palace of Phaistos, Crete",
+  "state": "Crete",
+  "country": "Greece",
+  "map": {
+    "lat": 35.0514,
+    "lng": 24.8139
+  },
+  "year": -1700,
+  "yearLabel": "Second millennium BCE",
+  "art": "rings",
+  "question": "What does it say?",
+  "summary": "A small clay disc has 242 signs, stamped in a spiral from the edge to the middle. Nothing else like it has been found. After more than a century, no one can read it.",
+  "sections": [
+    {
+      "heading": "The find",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Luigi Pernier's team found the disc on 3 July 1908 in a small basement room of the Minoan palace at Phaistos.",
+          "sources": [
+            "nat",
+            "natgeo"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It is about 16 centimetres wide and made of fired clay.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A tablet in Linear A, another script that no one can read, lay near it.",
+          "sources": [
+            "exp"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The signs",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The two sides carry 242 signs, made with 45 different stamps. Each stamp was pressed into the wet clay.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "For that reason some call it the first printed document.",
+          "sources": [
+            "nat"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "No other text in the same signs has turned up.",
+          "sources": [
+            "nat"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Is it a fake?",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "In 2008 the art dealer Jerome Eisenberg said that Pernier had forged it. He thought that Pernier wanted a great find to raise money.",
+          "sources": [
+            "eis",
+            "pern"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He asked for a test to date the clay. The Greek museum did not allow it.",
+          "sources": [
+            "pern"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 1934 an axe with similar signs was found in a cave at Arkalochori in Crete. That was long after the disc was found.",
+          "sources": [
+            "exp2",
+            "exp"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Archaeologists now generally accept the disc as real.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "Second millennium BCE",
+      "text": "The disc is made.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "3 July 1908",
+      "text": "It is found at Phaistos.",
+      "sources": [
+        "nat"
+      ]
+    },
+    {
+      "date": "1934",
+      "text": "The Arkalochori axe is found.",
+      "sources": [
+        "exp2"
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "Eisenberg calls the disc a hoax.",
+      "sources": [
+        "eis"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "prayer",
+      "name": "A prayer or hymn",
+      "summary": "The text belongs to a religion.",
+      "for": [
+        "It came from a palace, and the spiral could suit something that was sung or recited."
+      ],
+      "against": [
+        "No one can read it to check."
+      ]
+    },
+    {
+      "id": "cal",
+      "name": "A calendar or a game",
+      "summary": "The spiral counts days or moves, not words.",
+      "for": [
+        "Some have read it as a chart of the sky."
+      ],
+      "against": [
+        "The groups of signs look more like words."
+      ]
+    },
+    {
+      "id": "fake",
+      "name": "A modern fake",
+      "summary": "It was made in 1908.",
+      "for": [
+        "It is the only one of its kind.",
+        "The museum did not allow a test of the clay."
+      ],
+      "against": [
+        "Similar signs were found later, on the axe.",
+        "Most experts reject the idea."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "disc",
+        "kind": "object",
+        "label": "The disc",
+        "note": "Clay, 16 centimetres wide.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Phaistos Disc - Side A - 6380 - crop1.jpg"
+      },
+      {
+        "id": "per",
+        "kind": "person",
+        "label": "Luigi Pernier",
+        "note": "His team found it.",
+        "sources": [
+          "nat"
+        ]
+      },
+      {
+        "id": "pal",
+        "kind": "place",
+        "label": "The palace",
+        "note": "Phaistos, in southern Crete.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "lin",
+        "kind": "document",
+        "label": "A Linear A tablet",
+        "note": "It lay near the disc.",
+        "sources": [
+          "exp"
+        ]
+      },
+      {
+        "id": "axe",
+        "kind": "object",
+        "label": "The Arkalochori axe",
+        "note": "It has similar signs.",
+        "sources": [
+          "exp2"
+        ]
+      },
+      {
+        "id": "eis",
+        "kind": "person",
+        "label": "Jerome Eisenberg",
+        "note": "He called it a fake.",
+        "sources": [
+          "eis"
+        ]
+      },
+      {
+        "id": "text",
+        "kind": "theory",
+        "label": "A prayer",
+        "note": "One popular guess.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "per",
+        "to": "disc",
+        "label": "found",
+        "type": "fact"
+      },
+      {
+        "from": "disc",
+        "to": "pal",
+        "label": "came from",
+        "type": "fact"
+      },
+      {
+        "from": "lin",
+        "to": "disc",
+        "label": "lay near",
+        "type": "fact"
+      },
+      {
+        "from": "axe",
+        "to": "disc",
+        "label": "supports",
+        "type": "fact"
+      },
+      {
+        "from": "eis",
+        "to": "per",
+        "label": "accused",
+        "type": "fact"
+      },
+      {
+        "from": "eis",
+        "to": "disc",
+        "label": "doubted",
+        "type": "fact"
+      },
+      {
+        "from": "text",
+        "to": "disc",
+        "label": "may be written on",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "What language is it in?",
+    "Where are the 45 stamps?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Phaistos Disc",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Phaistos_Disc"
+    },
+    {
+      "id": "nat",
+      "title": "A century of puzzling, by Andrew Robinson",
+      "publisher": "Nature",
+      "year": "2008",
+      "url": "https://www.nature.com/articles/453990a"
+    },
+    {
+      "id": "natgeo",
+      "title": "This ancient script has remained unsolved for over a century",
+      "publisher": "National Geographic",
+      "year": "",
+      "url": "https://www.nationalgeographic.com/history/article/phaistos-clay-disk-minoans-mystery"
+    },
+    {
+      "id": "exp",
+      "title": "Fraud or find? What we know about the Phaistos Disk",
+      "publisher": "Explorersweb",
+      "year": "",
+      "url": "https://explorersweb.com/?p=109837"
+    },
+    {
+      "id": "exp2",
+      "title": "Fraud or find? The Arkalochori axe",
+      "publisher": "Explorersweb",
+      "year": "",
+      "url": "https://explorersweb.com/fraud-or-find-what-we-know-about-cretes-mysterious-phaistos-disk/"
+    },
+    {
+      "id": "eis",
+      "title": "The Phaistos Disk: a 100-year-old hoax? By Jerome Eisenberg",
+      "publisher": "Minerva, via the University of Texas",
+      "year": "2008",
+      "url": "https://sites.utexas.edu/scripts/files/2016/07/eisenberg_2008a.pdf"
+    },
+    {
+      "id": "pern",
+      "title": "Luigi Pernier",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Luigi_Pernier"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Phaistos Disc - Side A - 6380 - crop1.jpg",
+      "caption": "Side A of the disc in the Heraklion museum",
+      "alt": "Round brown clay disc covered with small stamped signs in a spiral"
+    }
+  ],
+  "related": [
+    "indus-script",
+    "voynich-manuscript",
+    "antikythera-mechanism"
+  ]
+}

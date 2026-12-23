@@ -1,0 +1,387 @@
+{
+  "slug": "victor-lustig",
+  "category": "crime",
+  "title": "The man who sold the Eiffel Tower",
+  "titleHi": "एफिल टावर बेचने वाला ठग",
+  "status": "disputed",
+  "statusNote": "His fake money is on record. The tower story is harder to check, and so is his real name.",
+  "tags": [
+    "paris",
+    "fraud",
+    "fake money",
+    "1920s"
+  ],
+  "place": "The Eiffel Tower, Paris",
+  "state": "Paris",
+  "country": "France",
+  "map": {
+    "lat": 48.8584,
+    "lng": 2.2945
+  },
+  "year": 1925,
+  "yearLabel": "1925",
+  "art": "threads",
+  "question": "Who was Victor Lustig, and did he really sell the tower twice?",
+  "summary": "He called himself a count. The story says that he sold the Eiffel Tower for scrap, and that the buyer was too ashamed to tell the police. He ended up in Alcatraz, under a name that may not have been his.",
+  "sections": [
+    {
+      "heading": "The sale",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "In 1925 he read that the Eiffel Tower cost too much to keep up. He met scrap dealers in a smart hotel and said that he was a government official.",
+          "sources": [
+            "wiki",
+            "mf"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "A dealer named André Poisson paid him a bribe as well as money for the tower. Lustig left for Austria.",
+          "sources": [
+            "wiki",
+            "smith2"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Poisson is said to have been too embarrassed to go to the police.",
+          "sources": [
+            "rip"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Lustig is said to have come back and tried it again. This time the police heard about it, and he left for the United States.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The accounts don't agree. Some say that he sold it twice, and one calls the whole thing his most famous alleged swindle.",
+          "sources": [
+            "fut",
+            "smith"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The money box",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "He also sold a wooden box that he said could copy banknotes. It took six hours for each note, which gave him time to leave.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "From 1930 he ran a large fake-money business with two partners. He was arrested in New York in May 1935.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A key he was carrying opened a locker with 51,000 dollars in fake notes and the printing plates.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He got out of a New York jail on a home-made rope the day before his trial. He was caught 27 days later.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He was sentenced to 20 years and sent to Alcatraz. He died in 1947.",
+          "sources": [
+            "smith",
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Who was he?",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Prison staff at Alcatraz listed him as Robert V. Miller, another of his false names.",
+          "sources": [
+            "smith"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A police card of 1931 gives his birthplace as Vienna.",
+          "sources": [
+            "card"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Wikipedia gives the town of Hostinné, in today's Czech Republic. A historian who searched for a Robert Miller found no record of his birth.",
+          "sources": [
+            "wiki",
+            "gru"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1925",
+      "text": "The Eiffel Tower story is set in this year.",
+      "sources": [
+        "tour"
+      ]
+    },
+    {
+      "date": "1930",
+      "text": "The fake-money business begins.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "10 May 1935",
+      "text": "Lustig is arrested in New York.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "December 1935",
+      "text": "He is sentenced.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "11 March 1947",
+      "text": "He dies in a prison hospital in Missouri.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "true",
+      "name": "It happened much as told",
+      "summary": "He sold the tower once and nearly sold it again.",
+      "for": [
+        "The tower's own website tells the story.",
+        "He was certainly a skilled cheat."
+      ],
+      "against": [
+        "The first buyer is said to have never complained, so there is little to check."
+      ]
+    },
+    {
+      "id": "grown",
+      "name": "A true trick that grew",
+      "summary": "Something like it happened, and later tellings added to it.",
+      "for": [
+        "Accounts differ on whether the second sale worked.",
+        "He lied about almost everything else."
+      ],
+      "against": [
+        "No one has shown what really took place."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "lus",
+        "kind": "person",
+        "label": "Victor Lustig",
+        "note": "He used many names.",
+        "sources": [
+          "smith"
+        ],
+        "image": "File:Victor Lustig DOJ BOI (FBI) identification, 1931.jpg"
+      },
+      {
+        "id": "tow",
+        "kind": "place",
+        "label": "The Eiffel Tower",
+        "note": "Sold for scrap, the story says.",
+        "sources": [
+          "tour"
+        ]
+      },
+      {
+        "id": "poi",
+        "kind": "person",
+        "label": "André Poisson",
+        "note": "The dealer who is said to have paid.",
+        "sources": [
+          "tour"
+        ]
+      },
+      {
+        "id": "box",
+        "kind": "object",
+        "label": "The money box",
+        "note": "It pretended to copy notes.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "key",
+        "kind": "object",
+        "label": "The locker key",
+        "note": "It led to 51,000 dollars in fake notes.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "alc",
+        "kind": "place",
+        "label": "Alcatraz",
+        "note": "Where he was sent.",
+        "sources": [
+          "smith"
+        ]
+      },
+      {
+        "id": "name",
+        "kind": "theory",
+        "label": "A false name",
+        "note": "His real one may be lost.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "lus",
+        "to": "tow",
+        "label": "claimed to sell",
+        "type": "witness"
+      },
+      {
+        "from": "poi",
+        "to": "tow",
+        "label": "thought he had bought",
+        "type": "witness"
+      },
+      {
+        "from": "lus",
+        "to": "box",
+        "label": "sold",
+        "type": "fact"
+      },
+      {
+        "from": "key",
+        "to": "lus",
+        "label": "gave away",
+        "type": "fact"
+      },
+      {
+        "from": "lus",
+        "to": "alc",
+        "label": "was locked up in",
+        "type": "fact"
+      },
+      {
+        "from": "name",
+        "to": "lus",
+        "label": "may hide the real",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "What was his real name?",
+    "Is there any record of the sale from 1925?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Victor Lustig",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Victor_Lustig"
+    },
+    {
+      "id": "smith",
+      "title": "The man who sold the Eiffel Tower. Twice.",
+      "publisher": "Smithsonian Magazine",
+      "year": "2016",
+      "url": "https://www.smithsonianmag.com/history/man-who-sold-eiffel-tower-twice-180958370/"
+    },
+    {
+      "id": "smith2",
+      "title": "The smoothest con man that ever lived",
+      "publisher": "Smithsonian Magazine",
+      "year": "",
+      "url": "https://www.smithsonianmag.com/legacy_blog/the-smoothest-con-man-that-ever-lived/"
+    },
+    {
+      "id": "tour",
+      "title": "Who sold the Eiffel Tower?",
+      "publisher": "The Eiffel Tower",
+      "year": "",
+      "url": "https://www.toureiffel.paris/en/news/history-and-culture/who-sold-eiffel-tower"
+    },
+    {
+      "id": "mf",
+      "title": "How Victor Lustig sold the Eiffel Tower",
+      "publisher": "Mental Floss",
+      "year": "",
+      "url": "https://www.mentalfloss.com/article/12809/smooth-operator-how-victor-lustig-sold-eiffel-tower"
+    },
+    {
+      "id": "rip",
+      "title": "The charlatan count who sold the Eiffel Tower",
+      "publisher": "Ripley's",
+      "year": "",
+      "url": "https://www.ripleys.com/stories/sold-eiffel-tower"
+    },
+    {
+      "id": "fut",
+      "title": "A mysterious con man who lived behind dozens of identities",
+      "publisher": "Futura",
+      "year": "",
+      "url": "https://www.futura-sciences.com/en/in-1935-secret-service-agents-in-new-york-arrested-a-con-man-for-printing-fake-100-bills-victor-lustig-the-man-said-to-have-sold-the-eiffel-tower-died-a-federal-prisoner-12-years-later_903283/"
+    },
+    {
+      "id": "gru",
+      "title": "The untold truth of the man who sold the Eiffel Tower",
+      "publisher": "Grunge",
+      "year": "",
+      "url": "https://www.grunge.com/770418/the-untold-truth-of-the-man-who-sold-the-eiffel-tower"
+    },
+    {
+      "id": "card",
+      "title": "Police record card of Victor Lustig, 1931",
+      "publisher": "US Department of Justice, on Wikimedia Commons",
+      "year": "1931",
+      "url": "https://commons.wikimedia.org/wiki/File:Victor_Lustig_DOJ_BOI_(FBI)_identification,_1931.jpg"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Victor Lustig DOJ BOI (FBI) identification, 1931.jpg",
+      "caption": "A 1931 record card for Lustig. It calls him an international con man.",
+      "alt": "Typed police record card with a front and side photograph of a man in a suit and tie"
+    }
+  ],
+  "related": [
+    "mona-lisa-theft",
+    "opera-house-heist",
+    "nagarwala-case"
+  ]
+}

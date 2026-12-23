@@ -1,0 +1,353 @@
+{
+  "slug": "island-of-dolls",
+  "category": "paranormal",
+  "title": "The island of hanging dolls",
+  "titleHi": "गुड़ियों का द्वीप",
+  "status": "disputed",
+  "statusNote": "The dolls and the man were real. No record shows that the drowned girl was.",
+  "tags": [
+    "mexico",
+    "dolls",
+    "canals",
+    "ghost"
+  ],
+  "place": "Canals of Xochimilco, Mexico City",
+  "state": "Mexico City",
+  "country": "Mexico",
+  "map": {
+    "lat": 19.2729,
+    "lng": -99.0881
+  },
+  "year": 1950,
+  "yearLabel": "1950s to 2001",
+  "art": "waves",
+  "question": "Was there ever a drowned girl?",
+  "summary": "A man left his family and lived alone on a small island. He said that he had found a drowned girl, and he hung up dolls to calm her spirit. When he died, he was found in the same water.",
+  "sections": [
+    {
+      "heading": "Don Julián",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In the middle of the 20th century Julián Santana Barrera left his wife and child and moved to an island in the canals.",
+          "sources": [
+            "atlas"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "He said that he had found a drowned girl, or had failed to save her. Then he saw a doll in the water and hung it on a tree for her.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He went on hanging dolls for years. The island is now full of them.",
+          "sources": [
+            "wiki",
+            "infob"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The missing girl",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "No official record of the girl is known.",
+          "sources": [
+            "fan"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Many people, his own relatives among them, said that he imagined her.",
+          "sources": [
+            "atlas",
+            "disc"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "A great-nephew who looks after the island tells it as true. He says that she was swimming with other girls when the current took her.",
+          "sources": [
+            "scr"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The end",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "He died in 2001. A nephew found him in the canal.",
+          "sources": [
+            "wiki",
+            "fan"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The accounts disagree about the cause. Some say that he drowned, and others say that his heart failed.",
+          "sources": [
+            "guin",
+            "infob"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "People say that it was the same spot where he had found the girl.",
+          "sources": [
+            "atlas"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "His family then opened the island to visitors.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2022 Guinness World Records listed it as the largest collection of haunted dolls.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1950s",
+      "text": "He moves to the island, by most accounts.",
+      "sources": [
+        "scr"
+      ]
+    },
+    {
+      "date": "2001",
+      "text": "He is found dead in the canal.",
+      "sources": [
+        "atlas"
+      ]
+    },
+    {
+      "date": "After 2001",
+      "text": "The family opens the island to visitors.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "The island gets a world record.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "mind",
+      "name": "A lonely man's belief",
+      "summary": "There was no girl, but he truly felt that there was.",
+      "for": [
+        "No record of a girl has been found.",
+        "His own relatives doubted it."
+      ],
+      "against": [
+        "Records of a drowning there in the 1950s could easily be missing."
+      ]
+    },
+    {
+      "id": "girl",
+      "name": "A real drowning",
+      "summary": "A girl did die there, and it changed him.",
+      "for": [
+        "He kept it up for about 50 years.",
+        "One relative still tells it as true."
+      ],
+      "against": [
+        "Her name is not known."
+      ]
+    },
+    {
+      "id": "fear",
+      "name": "Dolls to keep him safe",
+      "summary": "He hung them up as protection from spirits.",
+      "for": [
+        "He is said to have believed that the dolls guarded the island."
+      ],
+      "against": [
+        "He can no longer be asked."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "jul",
+        "kind": "person",
+        "label": "Julián Santana Barrera",
+        "note": "He lived alone on the island.",
+        "sources": [
+          "atlas"
+        ]
+      },
+      {
+        "id": "isl",
+        "kind": "place",
+        "label": "The island",
+        "note": "A small garden island in the canals.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "doll",
+        "kind": "object",
+        "label": "The dolls",
+        "note": "Hung on trees and wires.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Xochimilco Dolls' Island.jpg"
+      },
+      {
+        "id": "girl",
+        "kind": "theory",
+        "label": "The drowned girl",
+        "note": "No record of her is known.",
+        "sources": []
+      },
+      {
+        "id": "nep",
+        "kind": "person",
+        "label": "The nephew",
+        "note": "He found the body in 2001.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "canal",
+        "kind": "place",
+        "label": "The canal",
+        "note": "Where both stories end.",
+        "sources": [
+          "atlas"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "jul",
+        "to": "isl",
+        "label": "moved to",
+        "type": "fact"
+      },
+      {
+        "from": "jul",
+        "to": "doll",
+        "label": "hung up",
+        "type": "fact"
+      },
+      {
+        "from": "doll",
+        "to": "girl",
+        "label": "were meant for",
+        "type": "witness"
+      },
+      {
+        "from": "girl",
+        "to": "canal",
+        "label": "is said to have died in",
+        "type": "witness"
+      },
+      {
+        "from": "jul",
+        "to": "canal",
+        "label": "was found dead in",
+        "type": "fact"
+      },
+      {
+        "from": "nep",
+        "to": "jul",
+        "label": "found",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "Who was the girl, if she was real?",
+    "How did Don Julián die?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Island of the Dolls",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Island_of_the_Dolls"
+    },
+    {
+      "id": "atlas",
+      "title": "Island of the Dolls",
+      "publisher": "Atlas Obscura",
+      "year": "",
+      "url": "https://atlasobscura.com/places/la-isla-de-las-munecas"
+    },
+    {
+      "id": "disc",
+      "title": "The Island of the Dolls has a murky and terrifying history",
+      "publisher": "Discovery",
+      "year": "",
+      "url": "https://discovery.com/exploration/the-island-of-the-dolls-has-a-murky-and-terrifying-history"
+    },
+    {
+      "id": "guin",
+      "title": "The haunting story of the man who built the Island of Dolls",
+      "publisher": "Guinness World Records",
+      "year": "2022",
+      "url": "https://guinnessworldrecords.com/news/2022/10/the-haunting-story-of-the-man-who-built-the-island-of-dolls-723402"
+    },
+    {
+      "id": "infob",
+      "title": "Who owns the Island of the Dolls (in Spanish)",
+      "publisher": "Infobae",
+      "year": "2024",
+      "url": "https://www.infobae.com/mexico/2024/02/22/quien-es-el-dueno-de-la-isla-de-las-munecas-en-xochimilco/"
+    },
+    {
+      "id": "fan",
+      "title": "The legend of Don Julián",
+      "publisher": "Attack of the Fanboy",
+      "year": "",
+      "url": "https://attackofthefanboy.com/news/legend-says-don-julian-found-a-drowned-girl-and-what-he-did-next-turned-his-land-into-mexicos-island-of-the-dead-dolls/"
+    },
+    {
+      "id": "scr",
+      "title": "Article on the island, with the guardian's account",
+      "publisher": "Scribd",
+      "year": "",
+      "url": "https://www.scribd.com/document/601888199/dolls-island"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Xochimilco Dolls' Island.jpg",
+      "caption": "Old dolls hanging on the island",
+      "alt": "Two weathered dolls hanging by wires from a tree, one bald in a pink skirt and one with black hair"
+    }
+  ],
+  "related": [
+    "winchester-house",
+    "kuldhara",
+    "flannan-isles"
+  ]
+}

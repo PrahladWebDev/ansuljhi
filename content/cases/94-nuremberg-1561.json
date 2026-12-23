@@ -1,0 +1,344 @@
+{
+  "slug": "nuremberg-1561",
+  "category": "sky",
+  "title": "The battle in the sky over Nuremberg",
+  "titleHi": "न्यूरेम्बर्ग का आसमानी युद्ध",
+  "status": "disputed",
+  "statusNote": "Probably light playing around the Sun. The picture shows more than that.",
+  "tags": [
+    "germany",
+    "16th century",
+    "sun",
+    "woodcut"
+  ],
+  "place": "Nuremberg",
+  "state": "Bavaria",
+  "country": "Germany",
+  "map": {
+    "lat": 49.4539,
+    "lng": 11.0775
+  },
+  "year": 1561,
+  "yearLabel": "14 April 1561",
+  "art": "rings",
+  "question": "What did the people of Nuremberg see at sunrise?",
+  "summary": "One morning in 1561, balls, crosses and rods seemed to fight each other around the rising Sun. A local printer drew it and sold the sheet. Some people now call it an old UFO report.",
+  "sections": [
+    {
+      "heading": "The printed sheet",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Hans Glaser of Nuremberg made the sheet in April 1561. It has a coloured picture and a text below it.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "The text says that many men and women saw it at dawn on 14 April. Balls, crosses and rods fought around the Sun for a long time.",
+          "sources": [
+            "pdr",
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "In the end they grew tired and fell to the earth as if burning. Then a long black shape like a spear was seen.",
+          "sources": [
+            "sheet"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Glaser took it as a warning from God and asked people to change their ways.",
+          "sources": [
+            "pdr"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The man who sold it",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Glaser liked dramatic subjects. He also printed sheets about blood rain and bearded grapes.",
+          "sources": [
+            "amuse"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 1558 the city council had warned him about prints that broke its rules.",
+          "sources": [
+            "amuse"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A similar sheet describes strange signs over Basel in 1566.",
+          "sources": [
+            "amuse2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How it came back",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The print was mostly forgotten until the 20th century, when people began to read it as a UFO story.",
+          "sources": [
+            "pdr"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "The usual explanation is a sun dog. Ice crystals in the air make bright spots and arcs beside the Sun.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The picture also shows crosses, balls and rods. A sun dog doesn't make those shapes.",
+          "sources": [
+            "sheet"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "14 April 1561",
+      "text": "The date of the sky battle, by Glaser's text.",
+      "sources": [
+        "sheet"
+      ]
+    },
+    {
+      "date": "April 1561",
+      "text": "Glaser prints his sheet.",
+      "sources": [
+        "pdr2"
+      ]
+    },
+    {
+      "date": "1566",
+      "text": "A sheet about strange signs over Basel.",
+      "sources": [
+        "amuse2"
+      ]
+    },
+    {
+      "date": "20th century",
+      "text": "The print becomes known again as a UFO story.",
+      "sources": [
+        "pdr"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "sun",
+      "name": "Light and ice around the Sun",
+      "summary": "Sun dogs and arcs, made bigger in the telling.",
+      "for": [
+        "It happened at sunrise, around the Sun.",
+        "The text begins with two red arcs."
+      ],
+      "against": [
+        "Sun dogs don't fight or fall."
+      ]
+    },
+    {
+      "id": "sermon",
+      "name": "A religious message",
+      "summary": "Glaser used a real or half-real event to call people to God.",
+      "for": [
+        "Much of the text is a warning.",
+        "He sold other sheets about wonders."
+      ],
+      "against": [
+        "He says that many people saw it."
+      ]
+    },
+    {
+      "id": "ufo",
+      "name": "Strange craft",
+      "summary": "People saw flying objects and drew them as best they could.",
+      "for": [
+        "The rods and balls look like objects."
+      ],
+      "against": [
+        "The idea is modern.",
+        "There is only one printed sheet to go on."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "sheet",
+        "kind": "document",
+        "label": "Glaser's sheet",
+        "note": "Picture and text, 1561.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Himmelserscheinung über Nürnberg vom 14. April 1561.jpg"
+      },
+      {
+        "id": "gla",
+        "kind": "person",
+        "label": "Hans Glaser",
+        "note": "Printer in Nuremberg.",
+        "sources": [
+          "amuse"
+        ]
+      },
+      {
+        "id": "nur",
+        "kind": "place",
+        "label": "Nuremberg",
+        "note": "Where it was seen.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "spear",
+        "kind": "object",
+        "label": "The black spear",
+        "note": "Seen after the fight, the text says.",
+        "sources": [
+          "sheet"
+        ]
+      },
+      {
+        "id": "bas",
+        "kind": "document",
+        "label": "The Basel sheet",
+        "note": "A similar story from 1566.",
+        "sources": [
+          "amuse2"
+        ]
+      },
+      {
+        "id": "dog",
+        "kind": "theory",
+        "label": "A sun dog",
+        "note": "Ice crystals beside the Sun.",
+        "sources": []
+      },
+      {
+        "id": "ufo",
+        "kind": "theory",
+        "label": "A UFO battle",
+        "note": "A modern idea.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "gla",
+        "to": "sheet",
+        "label": "made",
+        "type": "fact"
+      },
+      {
+        "from": "sheet",
+        "to": "nur",
+        "label": "shows the sky over",
+        "type": "fact"
+      },
+      {
+        "from": "sheet",
+        "to": "spear",
+        "label": "describes",
+        "type": "witness"
+      },
+      {
+        "from": "bas",
+        "to": "sheet",
+        "label": "is much like",
+        "type": "fact"
+      },
+      {
+        "from": "dog",
+        "to": "sheet",
+        "label": "may explain",
+        "type": "theory"
+      },
+      {
+        "from": "ufo",
+        "to": "sheet",
+        "label": "is a modern reading of",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Did anyone else in the city write about that morning?",
+    "What was the black shape?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "1561 celestial phenomenon over Nuremberg",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/1561_celestial_phenomenon_over_Nuremberg"
+    },
+    {
+      "id": "sheet",
+      "title": "The original sheet by Hans Glaser",
+      "publisher": "Wikimedia Commons",
+      "year": "1561",
+      "url": "https://commons.wikimedia.org/wiki/File:Himmelserscheinung_%C3%BCber_N%C3%BCrnberg_vom_14._April_1561.jpg"
+    },
+    {
+      "id": "pdr",
+      "title": "Celestial phenomenon over Nuremberg",
+      "publisher": "The Public Domain Review",
+      "year": "",
+      "url": "https://publicdomainreview.org/collection/celestial-phenomenon-over-nuremberg-april-14th-1561?tag=thepubdomrev-20"
+    },
+    {
+      "id": "pdr2",
+      "title": "Celestial phenomenon over Nuremberg: the broadsheet",
+      "publisher": "The Public Domain Review",
+      "year": "",
+      "url": "https://publicdomainreview.org/collection/celestial-phenomenon-over-nuremberg-april-14th-1561"
+    },
+    {
+      "id": "amuse",
+      "title": "The mysterious sky battle over Nuremberg",
+      "publisher": "Amusing Planet",
+      "year": "2020",
+      "url": "https://www.amusingplanet.com/2020/02/the-mysterious-sky-battle-over.html?amp=1"
+    },
+    {
+      "id": "amuse2",
+      "title": "The sky battle over Nuremberg, with the Basel print",
+      "publisher": "Amusing Planet",
+      "year": "2020",
+      "url": "https://www.amusingplanet.com/2020/02/the-mysterious-sky-battle-over.html"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Himmelserscheinung über Nürnberg vom 14. April 1561.jpg",
+      "caption": "Hans Glaser's sheet of 1561",
+      "alt": "Old coloured woodcut of a Sun with a face among red and blue balls, crosses and tubes above a town, with German text below"
+    }
+  ],
+  "related": [
+    "foo-fighters",
+    "crop-circles",
+    "phoenix-lights"
+  ]
+}

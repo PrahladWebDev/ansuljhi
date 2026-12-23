@@ -1,0 +1,372 @@
+{
+  "slug": "percy-fawcett",
+  "category": "unsolved",
+  "title": "The explorer who went looking for Z",
+  "titleHi": "पर्सी फ़ॉसेट और खोया शहर ज़ेड",
+  "status": "open",
+  "statusNote": "No trace of the three men has ever been confirmed.",
+  "tags": [
+    "amazon",
+    "explorer",
+    "lost city",
+    "1920s"
+  ],
+  "place": "Upper Xingu, Mato Grosso",
+  "state": "Mato Grosso",
+  "country": "Brazil",
+  "map": {
+    "lat": -11.72,
+    "lng": -54.58
+  },
+  "year": 1925,
+  "yearLabel": "29 May 1925",
+  "art": "waves",
+  "question": "What happened to Colonel Fawcett after Dead Horse Camp?",
+  "summary": "Percy Fawcett walked into the Amazon with his son and his son's friend to find a lost city that he called Z. His last letter told his wife not to worry. None of them was seen again.",
+  "sections": [
+    {
+      "heading": "The idea of Z",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Fawcett was a British officer who had mapped parts of South America.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "By 1914 he believed that a lost city lay in the forests of Mato Grosso. He called it Z.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Two earlier trips, in 1920 and 1921, had failed.",
+          "sources": [
+            "mf"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The last journey",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "He left Cuiabá on 20 April 1925 with his son Jack and Jack's friend Raleigh Rimell. He was 57.",
+          "sources": [
+            "wiki",
+            "cor"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "On 29 May they were at Dead Horse Camp, where he had shot his tired horse on an earlier trip. They sent their guides back from there.",
+          "sources": [
+            "hist"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "His last letter came from that camp. He told his wife that they would be out of contact until the next year.",
+          "sources": [
+            "cor"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the forest people remember",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "The Kalapalo people have passed down a story about three explorers. They went east, and after five days the smoke of their campfires stopped.",
+          "sources": [
+            "wand"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "The Kalapalo told the writer David Grann that their people did not kill him.",
+          "sources": [
+            "natgeo"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Archaeologists have since found the remains of large old settlements in the same region. One of them, Kuhikugu, is often linked with Z.",
+          "sources": [
+            "hist2",
+            "cor",
+            "every"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "20 April 1925",
+      "text": "The party leaves Cuiabá.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "29 May 1925",
+      "text": "The last letter from Dead Horse Camp.",
+      "sources": [
+        "cor"
+      ]
+    },
+    {
+      "date": "2005",
+      "text": "David Grann writes about his own search in The New Yorker.",
+      "sources": [
+        "yahoo"
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "Grann's book The Lost City of Z comes out.",
+      "sources": [
+        "bu"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "killed",
+      "name": "Killed by people who lived there",
+      "summary": "They entered the land of a group that did not want them.",
+      "for": [
+        "In the Kalapalo story, the three went east and their fires stopped after five days."
+      ],
+      "against": [
+        "No remains have been confirmed.",
+        "It rests on stories told much later."
+      ]
+    },
+    {
+      "id": "forest",
+      "name": "The forest did it",
+      "summary": "Hunger, illness or an accident ended the trip.",
+      "for": [
+        "They were only three men, far from any help.",
+        "Fawcett had been forced to turn back before."
+      ],
+      "against": [
+        "Nothing of theirs was found to show how."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "faw",
+        "kind": "person",
+        "label": "Percy Fawcett",
+        "note": "The colonel, 57.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:PercyFawcett.jpg"
+      },
+      {
+        "id": "jack",
+        "kind": "person",
+        "label": "Jack Fawcett",
+        "note": "His elder son.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "ral",
+        "kind": "person",
+        "label": "Raleigh Rimell",
+        "note": "Jack's friend.",
+        "sources": [
+          "cor"
+        ]
+      },
+      {
+        "id": "camp",
+        "kind": "place",
+        "label": "Dead Horse Camp",
+        "note": "The last known place.",
+        "sources": [
+          "hist"
+        ]
+      },
+      {
+        "id": "let",
+        "kind": "document",
+        "label": "The last letter",
+        "note": "29 May 1925.",
+        "sources": [
+          "cor"
+        ]
+      },
+      {
+        "id": "kal",
+        "kind": "person",
+        "label": "The Kalapalo",
+        "note": "They remember three explorers.",
+        "sources": [
+          "wand"
+        ]
+      },
+      {
+        "id": "z",
+        "kind": "theory",
+        "label": "The city of Z",
+        "note": "He never described where it was.",
+        "sources": []
+      },
+      {
+        "id": "kuh",
+        "kind": "place",
+        "label": "Kuhikugu",
+        "note": "Real ruins in the same region.",
+        "sources": [
+          "cor"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "jack",
+        "to": "faw",
+        "label": "went with",
+        "type": "fact"
+      },
+      {
+        "from": "ral",
+        "to": "jack",
+        "label": "was a friend of",
+        "type": "fact"
+      },
+      {
+        "from": "faw",
+        "to": "let",
+        "label": "wrote",
+        "type": "fact"
+      },
+      {
+        "from": "let",
+        "to": "camp",
+        "label": "was sent from",
+        "type": "fact"
+      },
+      {
+        "from": "kal",
+        "to": "faw",
+        "label": "say they met",
+        "type": "witness"
+      },
+      {
+        "from": "faw",
+        "to": "z",
+        "label": "was looking for",
+        "type": "fact"
+      },
+      {
+        "from": "kuh",
+        "to": "z",
+        "label": "may be the truth behind",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Where did the three men die?",
+    "Did Fawcett come close to the real ruins?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Percy Fawcett",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Percy_Fawcett"
+    },
+    {
+      "id": "hist",
+      "title": "The enduring mystery behind Percy Fawcett's disappearance",
+      "publisher": "History",
+      "year": "2015",
+      "url": "https://www.history.com/.amp/news/explorer-percy-fawcett-disappears-in-the-amazon"
+    },
+    {
+      "id": "hist2",
+      "title": "Explorer Percy Fawcett disappears in the Amazon",
+      "publisher": "History",
+      "year": "2015",
+      "url": "https://www.history.com/news/explorer-percy-fawcett-disappears-in-the-amazon"
+    },
+    {
+      "id": "natgeo",
+      "title": "The man who died searching for the Lost City of Z",
+      "publisher": "National Geographic",
+      "year": "",
+      "url": "https://www.nationalgeographic.com/history/article/percy-fawcett-search-lost-city-of-z"
+    },
+    {
+      "id": "cor",
+      "title": "Percy Fawcett, the explorer who vanished in Mato Grosso (in Portuguese)",
+      "publisher": "Correio Braziliense",
+      "year": "",
+      "url": "https://www.correiobraziliense.com.br/cbradar/percy-fawcett-explorador-sumiu-mato-grosso/"
+    },
+    {
+      "id": "wand",
+      "title": "Percy Fawcett, with the Kalapalo account",
+      "publisher": "Wikiwand",
+      "year": "",
+      "url": "https://wikiwand.com/en/articles/Percy_Fawcett"
+    },
+    {
+      "id": "mf",
+      "title": "Percy Fawcett's doomed search for the Lost City of Z",
+      "publisher": "Mental Floss",
+      "year": "",
+      "url": "https://www.mentalfloss.com/history/mystery/percy-fawcetts-doomed-search-lost-city-z"
+    },
+    {
+      "id": "every",
+      "title": "Percy Fawcett and the Lost City of Z",
+      "publisher": "Everything Everywhere",
+      "year": "",
+      "url": "https://everything-everywhere.com/?p=84892"
+    },
+    {
+      "id": "yahoo",
+      "title": "Who was explorer Percy Harrison Fawcett?",
+      "publisher": "Yahoo News",
+      "year": "",
+      "url": "https://news.yahoo.com/explorer-percy-harrison-fawcett-did-233100795.html"
+    },
+    {
+      "id": "bu",
+      "title": "Preface to The Lost City of Z, by David Grann",
+      "publisher": "Bostonia, Boston University",
+      "year": "2009",
+      "url": "https://www.bu.edu/bostonia/fall09/amazon/excerpt.pdf"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:PercyFawcett.jpg",
+      "caption": "Colonel Percy Fawcett",
+      "alt": "Black and white photograph of a bearded man in a cap and long coat, smoking a pipe on a veranda"
+    }
+  ],
+  "related": [
+    "amelia-earhart",
+    "roanoke",
+    "netaji-bose"
+  ]
+}

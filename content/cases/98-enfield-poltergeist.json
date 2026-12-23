@@ -1,0 +1,352 @@
+{
+  "slug": "enfield-poltergeist",
+  "category": "paranormal",
+  "title": "The Enfield poltergeist",
+  "titleHi": "एनफील्ड का भूत",
+  "status": "disputed",
+  "statusNote": "The girls were caught playing tricks. Supporters say that this was only a small part of it.",
+  "tags": [
+    "london",
+    "ghost",
+    "1970s"
+  ],
+  "place": "Enfield, north London",
+  "state": "London",
+  "country": "United Kingdom",
+  "map": {
+    "lat": 51.6521,
+    "lng": -0.0807
+  },
+  "year": 1977,
+  "yearLabel": "1977 to 1979",
+  "art": "ruins",
+  "question": "How much of it was the children?",
+  "summary": "A mother called the police because her furniture was moving. A constable saw a chair slide. Reporters and ghost hunters kept coming. Then a camera caught one of the girls bending spoons.",
+  "sections": [
+    {
+      "heading": "The first night",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In August 1977 a single mother in north London called the police. She said that furniture had moved and that two of her four children had heard knocking in the walls.",
+          "sources": [
+            "wiki",
+            "wand"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "A constable reported that she saw a chair wobble and slide. She couldn't find out what moved it.",
+          "sources": [
+            "cfi",
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Later people spoke of flying toys, loud noises, strange voices and floating children.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The investigators",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Maurice Grosse and Guy Lyon Playfair of the Society for Psychical Research spent a long time in the house. They believed that it was real.",
+          "sources": [
+            "psi",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Playfair's book of 1980 is the main record of what happened.",
+          "sources": [
+            "psi"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Two other members, Anita Gregory and John Beloff, were not convinced. A video camera in the next room caught one of the girls bending spoons.",
+          "sources": [
+            "greg"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Gregory called the evidence greatly exaggerated.",
+          "sources": [
+            "greg"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Years later",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "One of the sisters later said that they had faked about two per cent of it.",
+          "sources": [
+            "myst"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Grosse agreed that the children played tricks. He said that this was nothing next to the real thing.",
+          "sources": [
+            "journal"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The case was turned into the horror film The Conjuring 2 in 2016.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "August 1977",
+      "text": "The family calls the police.",
+      "sources": [
+        "wand"
+      ]
+    },
+    {
+      "date": "September 1977",
+      "text": "The Society for Psychical Research is asked in.",
+      "sources": [
+        "psi"
+      ]
+    },
+    {
+      "date": "1979",
+      "text": "The events have mostly stopped.",
+      "sources": [
+        "cfi"
+      ]
+    },
+    {
+      "date": "1980",
+      "text": "Playfair's book comes out.",
+      "sources": [
+        "psi"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "trick",
+      "name": "Tricks by the children",
+      "summary": "The girls did it, and the adults wanted to believe.",
+      "for": [
+        "One was caught on camera.",
+        "They admitted to some of it.",
+        "The voices came from near one of the girls."
+      ],
+      "against": [
+        "The constable's chair has not been explained."
+      ]
+    },
+    {
+      "id": "real",
+      "name": "A real poltergeist",
+      "summary": "Something unknown was in the house.",
+      "for": [
+        "Many people said that they saw things move.",
+        "It went on for well over a year."
+      ],
+      "against": [
+        "No film or test ever proved it."
+      ]
+    },
+    {
+      "id": "both",
+      "name": "A bit of both",
+      "summary": "It began with something odd, and the girls kept it going for the visitors.",
+      "for": [
+        "It would explain both the first call and the tricks."
+      ],
+      "against": [
+        "Nobody has shown what the odd thing was."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "house",
+        "kind": "place",
+        "label": "The house",
+        "note": "A council house in Enfield.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "pc",
+        "kind": "person",
+        "label": "The constable",
+        "note": "She saw a chair move.",
+        "sources": [
+          "cfi"
+        ]
+      },
+      {
+        "id": "chair",
+        "kind": "object",
+        "label": "The chair",
+        "note": "It slid across the floor.",
+        "sources": [
+          "cfi"
+        ]
+      },
+      {
+        "id": "gro",
+        "kind": "person",
+        "label": "Maurice Grosse",
+        "note": "He believed the family.",
+        "sources": [
+          "psi"
+        ]
+      },
+      {
+        "id": "gre",
+        "kind": "person",
+        "label": "Anita Gregory",
+        "note": "She did not.",
+        "sources": [
+          "greg"
+        ]
+      },
+      {
+        "id": "cam",
+        "kind": "object",
+        "label": "The video camera",
+        "note": "It caught a trick.",
+        "sources": [
+          "greg"
+        ]
+      },
+      {
+        "id": "trick",
+        "kind": "theory",
+        "label": "Tricks",
+        "note": "The girls admitted to some.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "pc",
+        "to": "chair",
+        "label": "saw moving",
+        "type": "witness"
+      },
+      {
+        "from": "chair",
+        "to": "house",
+        "label": "was in",
+        "type": "fact"
+      },
+      {
+        "from": "gro",
+        "to": "house",
+        "label": "investigated",
+        "type": "fact"
+      },
+      {
+        "from": "gre",
+        "to": "gro",
+        "label": "disagreed with",
+        "type": "fact"
+      },
+      {
+        "from": "cam",
+        "to": "trick",
+        "label": "showed",
+        "type": "fact"
+      },
+      {
+        "from": "gre",
+        "to": "cam",
+        "label": "wrote about",
+        "type": "fact"
+      },
+      {
+        "from": "trick",
+        "to": "house",
+        "label": "may explain the events in",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "What moved the chair that the constable saw?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Enfield poltergeist",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Enfield_poltergeist"
+    },
+    {
+      "id": "wand",
+      "title": "Enfield poltergeist: the first call",
+      "publisher": "Wikiwand",
+      "year": "",
+      "url": "https://wikiwand.com/en/articles/Enfield_Poltergeist"
+    },
+    {
+      "id": "cfi",
+      "title": "Enfield poltergeist, by Joe Nickell",
+      "publisher": "Skeptical Inquirer, Center for Inquiry",
+      "year": "2012",
+      "url": "https://cdn.centerforinquiry.org/wp-content/uploads/sites/29/2012/07/22164252/p12.pdf"
+    },
+    {
+      "id": "psi",
+      "title": "The Enfield Poltergeist",
+      "publisher": "Psi Encyclopedia, Society for Psychical Research",
+      "year": "",
+      "url": "https://psi-encyclopedia.spr.ac.uk/articles/enfield-poltergeist/"
+    },
+    {
+      "id": "greg",
+      "title": "Anita Gregory",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Anita_Gregory"
+    },
+    {
+      "id": "myst",
+      "title": "Enfield Poltergeist",
+      "publisher": "Mysterious Britain",
+      "year": "",
+      "url": "https://www.mysteriousbritain.co.uk/?p=3659"
+    },
+    {
+      "id": "journal",
+      "title": "The story behind The Conjuring 2",
+      "publisher": "TheJournal.ie",
+      "year": "2016",
+      "url": "https://www.thejournal.ie/the-enfield-haunting-conjuring-2-story-2827461-Jun2016/"
+    }
+  ],
+  "images": [],
+  "related": [
+    "cottingley-fairies",
+    "shanti-devi",
+    "winchester-house"
+  ]
+}

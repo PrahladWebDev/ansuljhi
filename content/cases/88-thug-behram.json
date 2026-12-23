@@ -1,0 +1,362 @@
+{
+  "slug": "thug-behram",
+  "category": "crime",
+  "title": "931 murders: the case of Thug Behram",
+  "titleHi": "ठग बेहराम",
+  "status": "disputed",
+  "statusNote": "He confessed to many murders. Historians doubt the famous number.",
+  "tags": [
+    "awadh",
+    "thugs",
+    "1830s",
+    "world record"
+  ],
+  "place": "Lucknow and the old kingdom of Oudh",
+  "state": "Uttar Pradesh",
+  "country": "India",
+  "map": {
+    "lat": 26.8467,
+    "lng": 80.9462
+  },
+  "year": 1837,
+  "yearLabel": "1790s to 1830s",
+  "art": "threads",
+  "question": "Did one man really kill 931 people?",
+  "summary": "Guinness World Records calls him the most prolific murderer in history. But in his first statement he gave a very different number. The famous figure may be a boast that nobody checked.",
+  "sections": [
+    {
+      "heading": "The gang leader",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Behram, also written Buhram, led a gang of Thugs in Oudh. Thugs made friends with travellers on the road, then strangled and robbed them.",
+          "sources": [
+            "wiki",
+            "lhi"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The British put a reward of 100 rupees on him.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "A captured Thug named Ramzan said that he led eight soldiers to Behram's house. Behram came out to greet him and was seized beside a fire.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 1837 he was tried in Lucknow and sentenced to life in prison.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Two very different numbers",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "In 1836 he told Captain James Paton that he may have strangled about 125 men himself, and seen about 150 more killed.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "A year later Paton wrote that Behram had been present at 931 murders.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Paton never explained why the two numbers were so far apart.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Guinness World Records says that he strangled at least 931 people between 1790 and 1840.",
+          "sources": [
+            "guin"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What historians say",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "Mike Dash worked it out. Thugs mostly killed in the cold months, so 931 would mean one murder every five days of each season for 40 years. He finds that hard to believe.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Kim Wagner calls the number a brag.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A 1933 book by a grandson of the officer William Sleeman made the story famous. Its conversation with Behram was invented.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1790s",
+      "text": "Behram's years as a Thug begin, by most accounts.",
+      "sources": [
+        "guin"
+      ]
+    },
+    {
+      "date": "1836",
+      "text": "He speaks of about 275 murders.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1837",
+      "text": "He is sentenced to life in prison.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1838",
+      "text": "A map by Paton gives his gangs 931 murders.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1933",
+      "text": "James Sleeman's book makes the number famous.",
+      "sources": [
+        "vic",
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "all",
+      "name": "931 is right",
+      "summary": "His gangs really did kill that many people.",
+      "for": [
+        "Paton, who questioned him, wrote it down.",
+        "He was active for about 40 years."
+      ],
+      "against": [
+        "He had given a far smaller number a year before.",
+        "It would mean a murder every five days in season."
+      ]
+    },
+    {
+      "id": "brag",
+      "name": "A boast",
+      "summary": "He raised the number to look important to the officers.",
+      "for": [
+        "He was proud of being a Thug and looked down on common robbers.",
+        "Captured Thugs who talked were useful to the British."
+      ],
+      "against": [
+        "Nobody can now count the real victims."
+      ]
+    },
+    {
+      "id": "gang",
+      "name": "A count for the whole gang",
+      "summary": "The number belongs to his gangs, not to him alone.",
+      "for": [
+        "Paton's map gives the murders to his gangs.",
+        "He said that he was present, not that he killed each one."
+      ],
+      "against": [
+        "Even for a gang, the pace is very high."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "beh",
+        "kind": "person",
+        "label": "Behram",
+        "note": "Thug leader in Oudh.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "ram",
+        "kind": "person",
+        "label": "Ramzan",
+        "note": "The Thug who gave him up.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "pat",
+        "kind": "person",
+        "label": "Captain James Paton",
+        "note": "He questioned Behram in Lucknow.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "conf",
+        "kind": "document",
+        "label": "The 1836 statement",
+        "note": "About 125 by his own hands.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "map",
+        "kind": "document",
+        "label": "Paton's map",
+        "note": "It says 931 murders.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "guin",
+        "kind": "document",
+        "label": "The world record",
+        "note": "Guinness uses the higher number.",
+        "sources": [
+          "guin"
+        ]
+      },
+      {
+        "id": "book",
+        "kind": "document",
+        "label": "The 1933 book",
+        "note": "It made him famous.",
+        "sources": [
+          "vic"
+        ]
+      },
+      {
+        "id": "brag",
+        "kind": "theory",
+        "label": "A boast",
+        "note": "What Kim Wagner thinks.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "ram",
+        "to": "beh",
+        "label": "led soldiers to",
+        "type": "fact"
+      },
+      {
+        "from": "pat",
+        "to": "beh",
+        "label": "questioned",
+        "type": "fact"
+      },
+      {
+        "from": "pat",
+        "to": "conf",
+        "label": "wrote down",
+        "type": "fact"
+      },
+      {
+        "from": "pat",
+        "to": "map",
+        "label": "drew",
+        "type": "fact"
+      },
+      {
+        "from": "map",
+        "to": "guin",
+        "label": "has the same number as",
+        "type": "fact"
+      },
+      {
+        "from": "book",
+        "to": "beh",
+        "label": "made famous",
+        "type": "fact"
+      },
+      {
+        "from": "brag",
+        "to": "map",
+        "label": "may explain",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "How many people did he really kill?",
+    "Why did the number jump in one year?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Thug Behram",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Thug_Behram"
+    },
+    {
+      "id": "guin",
+      "title": "Most prolific murderer",
+      "publisher": "Guinness World Records",
+      "year": "",
+      "url": "https://www.guinnessworldrecords.com/world-records/65647-most-prolific-murderer"
+    },
+    {
+      "id": "lhi",
+      "title": "Of Thugs from India",
+      "publisher": "Live History India",
+      "year": "",
+      "url": "https://livehistoryindia.com/story/people/of-thugs-from-india"
+    },
+    {
+      "id": "vic",
+      "title": "Thuggee",
+      "publisher": "The Victorian Web",
+      "year": "",
+      "url": "https://www.victorianweb.org/history/empire/india/thuggee.html"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Thugs and poisoners.jpg",
+      "caption": "Prisoners described as Thugs and poisoners, from a drawing by William Carpenter. Behram isn't named in it.",
+      "alt": "Old engraving of several men in turbans standing and sitting in a row, with a guard at the right"
+    }
+  ],
+  "related": [
+    "raman-raghav",
+    "stoneman",
+    "billa-ranga"
+  ]
+}

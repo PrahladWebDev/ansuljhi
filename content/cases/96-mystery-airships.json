@@ -1,0 +1,365 @@
+{
+  "slug": "mystery-airships",
+  "category": "sky",
+  "title": "The airships of 1896 that no one built",
+  "titleHi": "1896 के रहस्यमयी हवाई जहाज़",
+  "status": "disputed",
+  "statusNote": "Planets, kites and invented news explain most of it. Some reports are still odd.",
+  "tags": [
+    "usa",
+    "airship",
+    "newspapers",
+    "19th century"
+  ],
+  "place": "Sacramento, and then across the country",
+  "state": "California",
+  "country": "United States",
+  "map": {
+    "lat": 38.5816,
+    "lng": -121.4944
+  },
+  "year": 1896,
+  "yearLabel": "November 1896 to spring 1897",
+  "art": "rings",
+  "question": "What did thousands of Americans see, years before the first airliners?",
+  "summary": "For about six months, people across the United States said that an airship with bright lights was passing over their towns. No inventor ever came forward with a real one.",
+  "sections": [
+    {
+      "heading": "Sacramento",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "On 17 November 1896 hundreds of people in Sacramento saw a light move slowly across the evening sky.",
+          "sources": [
+            "enig",
+            "dist"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Some said that they heard voices from it. One man described a cigar-shaped body with two men pedalling.",
+          "sources": [
+            "dist"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "On the same day a Sacramento paper printed a telegram from a man in New York who said that he was flying his airship to California.",
+          "sources": [
+            "wand"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The San Francisco Call printed drawings of the ship.",
+          "sources": [
+            "draw"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Across the country",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "By February 1897 lights were seen in Nebraska. By April reports came from Texas to Ohio.",
+          "sources": [
+            "hsw"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "One picture from Chicago in April 1897 turned out to be a fake.",
+          "sources": [
+            "hsw"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "A story from Aurora, Texas, said that an airship had hit a windmill and that its dead pilot was from Mars.",
+          "sources": [
+            "neb"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Could it have been real?",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Small airships had flown before. Solomon Andrews flew one in New Jersey in 1863, and Frederick Marriott showed a small one in California in 1869.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "No long flight by a powered airship in the United States is known from those years.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Papers of that time often printed made-up stories. A Nebraska tale of a crashed sky ship from 1884 was later shown to be a hoax.",
+          "sources": [
+            "neb",
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Jerome Clark, who studied the reports, thinks that many or most were of Venus, meteors and kites.",
+          "sources": [
+            "hn"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "17 November 1896",
+      "text": "The light over Sacramento.",
+      "sources": [
+        "enig"
+      ]
+    },
+    {
+      "date": "February 1897",
+      "text": "Reports from Nebraska.",
+      "sources": [
+        "hsw"
+      ]
+    },
+    {
+      "date": "April 1897",
+      "text": "Reports from many states, and the Aurora story.",
+      "sources": [
+        "hsw",
+        "neb"
+      ]
+    },
+    {
+      "date": "1960s",
+      "text": "UFO researchers find the old reports again.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "sky",
+      "name": "Venus, meteors and kites",
+      "summary": "People looked up because of the news and saw ordinary things.",
+      "for": [
+        "The writer Jerome Clark thinks that most sightings were of this kind.",
+        "Pranksters sent up lighted kites."
+      ],
+      "against": [
+        "Some witnesses said that they knew Venus and this was not it."
+      ]
+    },
+    {
+      "id": "press",
+      "name": "Newspaper stories",
+      "summary": "Papers invented or stretched the reports.",
+      "for": [
+        "Made-up stories were common then.",
+        "One photograph was shown to be fake."
+      ],
+      "against": [
+        "Many people in Sacramento did see a light."
+      ]
+    },
+    {
+      "id": "inv",
+      "name": "A secret inventor",
+      "summary": "Someone built an airship and hid it.",
+      "for": [
+        "Small airships had already flown."
+      ],
+      "against": [
+        "No machine, plan or inventor was ever found."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "sac",
+        "kind": "place",
+        "label": "Sacramento",
+        "note": "Where the first light was seen.",
+        "sources": [
+          "enig"
+        ]
+      },
+      {
+        "id": "ship",
+        "kind": "object",
+        "label": "The airship",
+        "note": "As a newspaper drew it.",
+        "sources": [
+          "draw"
+        ],
+        "image": "File:Mystery airship SFCall Nov 19 1896.jpg"
+      },
+      {
+        "id": "press",
+        "kind": "document",
+        "label": "The newspapers",
+        "note": "They printed news, jokes and inventions.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "tele",
+        "kind": "document",
+        "label": "The telegram",
+        "note": "From a man who claimed to have built it.",
+        "sources": [
+          "wand"
+        ]
+      },
+      {
+        "id": "aur",
+        "kind": "place",
+        "label": "Aurora, Texas",
+        "note": "Home of the crash story.",
+        "sources": [
+          "neb"
+        ]
+      },
+      {
+        "id": "venus",
+        "kind": "theory",
+        "label": "Venus",
+        "note": "Bright and easy to mistake.",
+        "sources": []
+      },
+      {
+        "id": "inv",
+        "kind": "theory",
+        "label": "A secret inventor",
+        "note": "Never found.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "ship",
+        "to": "sac",
+        "label": "was seen over",
+        "type": "witness"
+      },
+      {
+        "from": "press",
+        "to": "ship",
+        "label": "spread the story of",
+        "type": "fact"
+      },
+      {
+        "from": "tele",
+        "to": "press",
+        "label": "was printed in",
+        "type": "fact"
+      },
+      {
+        "from": "aur",
+        "to": "press",
+        "label": "got its story from",
+        "type": "fact"
+      },
+      {
+        "from": "venus",
+        "to": "ship",
+        "label": "may have been",
+        "type": "theory"
+      },
+      {
+        "from": "inv",
+        "to": "tele",
+        "label": "may have sent",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "What was the first light over Sacramento?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Mystery airship",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Mystery_airship"
+    },
+    {
+      "id": "wand",
+      "title": "Mystery airship: the Sacramento telegram",
+      "publisher": "Wikiwand",
+      "year": "",
+      "url": "https://wikiwand.com/en/articles/Mystery_airships"
+    },
+    {
+      "id": "enig",
+      "title": "The airship wave of 1896 to 1897",
+      "publisher": "Enigma Labs",
+      "year": "",
+      "url": "https://enigmalabs.io/library/a5a0fe8d-7a9f-4b6e-a2ae-b34a09b14e2c"
+    },
+    {
+      "id": "hsw",
+      "title": "Airships in America",
+      "publisher": "HowStuffWorks",
+      "year": "",
+      "url": "https://science.howstuffworks.com/space/aliens-ufos/ufo-history5.htm"
+    },
+    {
+      "id": "hn",
+      "title": "The great airship mystery of the 1800s",
+      "publisher": "HistoryNet",
+      "year": "2016",
+      "url": "https://historynet.com/people-and-planes/"
+    },
+    {
+      "id": "neb",
+      "title": "A celestial visitor revisited: a Nebraska newspaper hoax",
+      "publisher": "History Nebraska",
+      "year": "",
+      "url": "https://history.nebraska.gov/blog/flashback-friday-celestial-visitor-revisited-nebraska-newspaper-hoax-1884-patricia-c-gaster"
+    },
+    {
+      "id": "dist",
+      "title": "The phantom airships",
+      "publisher": "Disturbing History",
+      "year": "",
+      "url": "https://www.spreaker.com/podcast/disturbing-history--6628223"
+    },
+    {
+      "id": "draw",
+      "title": "Drawing of the airship, 19 November 1896",
+      "publisher": "San Francisco Call, on Wikimedia Commons",
+      "year": "1896",
+      "url": "https://commons.wikimedia.org/wiki/File:Mystery_airship_SFCall_Nov_19_1896.jpg"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Mystery airship SFCall Nov 19 1896.jpg",
+      "caption": "The airship over Sacramento, as drawn in the San Francisco Call on 19 November 1896",
+      "alt": "Newspaper drawing of a cigar-shaped airship with propellers shining beams of light on a city at night"
+    }
+  ],
+  "related": [
+    "kenneth-arnold",
+    "battle-of-los-angeles",
+    "belgian-ufo-wave"
+  ]
+}

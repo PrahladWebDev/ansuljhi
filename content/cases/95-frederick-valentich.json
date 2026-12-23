@@ -1,0 +1,368 @@
+{
+  "slug": "frederick-valentich",
+  "category": "sky",
+  "title": "It is not an aircraft: the lost pilot of 1978",
+  "titleHi": "पायलट वैलेंटिच का रहस्य",
+  "status": "open",
+  "statusNote": "The official inquiry couldn't find the cause. He was presumed dead.",
+  "tags": [
+    "australia",
+    "pilot",
+    "missing",
+    "1970s"
+  ],
+  "place": "Bass Strait, off Cape Otway",
+  "state": "Victoria",
+  "country": "Australia",
+  "map": {
+    "lat": -39.4,
+    "lng": 143.75
+  },
+  "year": 1978,
+  "yearLabel": "21 October 1978",
+  "art": "waves",
+  "question": "What was above him that evening?",
+  "summary": "A 20-year-old pilot told the control room that something with a green light was circling over his plane. His last words about it were that it was not an aircraft. Then came a strange noise, and silence.",
+  "sections": [
+    {
+      "heading": "The flight",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "On 21 October 1978 Frederick Valentich took off from Moorabbin, near Melbourne, in a rented Cessna 182L. He was going to King Island.",
+          "sources": [
+            "plane",
+            "asn"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He had about 150 hours of flying time.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He told some people that he was collecting friends and others that he was buying crayfish. Neither was true.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The radio call",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "At 7:06 in the evening he asked if there was another plane near him. The controller knew of none.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "He described four bright lights, a shiny metal surface and a green light. He said that it was going round above him.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "He said that his engine was running roughly. Asked what the thing was, he answered that it was not an aircraft.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The last thing on the radio was a noise like metal scraping.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The search",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Ships and planes searched for four days and found nothing.",
+          "sources": [
+            "wiki",
+            "lad"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 1983 a flap from an engine cover washed up on Flinders Island. It came from a Cessna 182 in a group of serial numbers that included his plane.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "No one could prove that it was from his plane.",
+          "sources": [
+            "hm"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The man himself",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "His father said that he believed in UFOs and was afraid of being attacked by them.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "21 October 1978, 6:19 pm",
+      "text": "He takes off.",
+      "sources": [
+        "plane",
+        "disc"
+      ]
+    },
+    {
+      "date": "7:06 pm",
+      "text": "He reports something above him.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "7:12 pm",
+      "text": "The plane is lost.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "25 October 1978",
+      "text": "The search ends.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1983",
+      "text": "A cowl flap is found on Flinders Island.",
+      "sources": [
+        "asn"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "spiral",
+      "name": "He lost his sense of level",
+      "summary": "In the fading light he turned slowly downwards without knowing it.",
+      "for": [
+        "He had little experience.",
+        "A tight turn could make the engine run roughly.",
+        "Venus, Mars and Mercury may have been the lights he saw."
+      ],
+      "against": [
+        "The wreck has not been found to show it."
+      ]
+    },
+    {
+      "id": "stage",
+      "name": "He planned to vanish",
+      "summary": "He made up the story and landed somewhere else.",
+      "for": [
+        "He gave false reasons for the trip.",
+        "He had fuel to go much further.",
+        "Police had a report of a small plane landing near Cape Otway."
+      ],
+      "against": [
+        "He was never seen again."
+      ]
+    },
+    {
+      "id": "ufo",
+      "name": "Something unknown",
+      "summary": "The thing above him took or destroyed the plane.",
+      "for": [
+        "He described it on the radio as it happened.",
+        "Some people later said that they saw a green light."
+      ],
+      "against": [
+        "Those reports came afterwards.",
+        "There is no physical sign of it."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "val",
+        "kind": "person",
+        "label": "Frederick Valentich",
+        "note": "A pilot, 20 years old.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "plane",
+        "kind": "object",
+        "label": "The Cessna 182L",
+        "note": "Registered VH-DSJ.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "bass",
+        "kind": "place",
+        "label": "Bass Strait",
+        "note": "The sea between Melbourne and Tasmania.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:The Beautiful and Blue Bass Strait (MODIS 2021-12-01).jpg"
+      },
+      {
+        "id": "tape",
+        "kind": "document",
+        "label": "The radio call",
+        "note": "It ends with a scraping noise.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "flap",
+        "kind": "object",
+        "label": "The cowl flap",
+        "note": "Found in 1983.",
+        "sources": [
+          "asn"
+        ]
+      },
+      {
+        "id": "planets",
+        "kind": "theory",
+        "label": "Bright planets",
+        "note": "They may have been the lights.",
+        "sources": []
+      },
+      {
+        "id": "spiral",
+        "kind": "theory",
+        "label": "A slow spiral",
+        "note": "What two investigators think.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "val",
+        "to": "plane",
+        "label": "rented and flew",
+        "type": "fact"
+      },
+      {
+        "from": "plane",
+        "to": "bass",
+        "label": "was lost over",
+        "type": "fact"
+      },
+      {
+        "from": "val",
+        "to": "tape",
+        "label": "spoke on",
+        "type": "fact"
+      },
+      {
+        "from": "flap",
+        "to": "plane",
+        "label": "may have come from",
+        "type": "theory"
+      },
+      {
+        "from": "planets",
+        "to": "tape",
+        "label": "may explain the lights in",
+        "type": "theory"
+      },
+      {
+        "from": "spiral",
+        "to": "plane",
+        "label": "may have brought down",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Where is the plane?",
+    "Why did he give two different reasons for the trip?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Disappearance of Frederick Valentich",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Disappearance_of_Frederick_Valentich"
+    },
+    {
+      "id": "asn",
+      "title": "Occurrence 166155",
+      "publisher": "Aviation Safety Network",
+      "year": "",
+      "url": "https://cdn.aviation-safety.net/wikibase/166155"
+    },
+    {
+      "id": "plane",
+      "title": "Strange lights before a Cessna 182 goes missing",
+      "publisher": "Plane and Pilot",
+      "year": "",
+      "url": "https://planeandpilotmag.com/?p=604007"
+    },
+    {
+      "id": "hm",
+      "title": "The Valentich disappearance",
+      "publisher": "Historic Mysteries",
+      "year": "",
+      "url": "https://www.historicmysteries.com/?p=40149"
+    },
+    {
+      "id": "lad",
+      "title": "The pilot who vanished over Bass Strait",
+      "publisher": "LADbible",
+      "year": "2024",
+      "url": "https://ladbible.com/news/frederick-valentich-aliens-ufo-bass-strait-triangle-250349-20240328"
+    },
+    {
+      "id": "disc",
+      "title": "The Frederick Valentich disappearance",
+      "publisher": "Discovery UK",
+      "year": "",
+      "url": "https://www.discoveryuk.com/mysteries/mystery-or-tragedy-the-frederick-valentich-disappearance/"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:The Beautiful and Blue Bass Strait (MODIS 2021-12-01).jpg",
+      "caption": "Bass Strait from space, 2021. King Island is the small island on the left.",
+      "alt": "Satellite picture of dark blue sea with the coast of mainland Australia above and Tasmania below, and scattered cloud"
+    }
+  ],
+  "related": [
+    "bermuda-triangle",
+    "amelia-earhart",
+    "tehran-ufo"
+  ]
+}
