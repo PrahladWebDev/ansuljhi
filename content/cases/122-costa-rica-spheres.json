@@ -1,0 +1,351 @@
+{
+  "slug": "costa-rica-spheres",
+  "category": "ancient",
+  "title": "The stone balls of Costa Rica",
+  "titleHi": "कोस्टा रिका के पत्थर के गोले",
+  "status": "disputed",
+  "statusNote": "We know roughly who made them and how. What they meant is still a guess.",
+  "tags": [
+    "costa rica",
+    "stone",
+    "spheres",
+    "diquis"
+  ],
+  "place": "Finca 6, Diquís Delta",
+  "state": "Puntarenas",
+  "country": "Costa Rica",
+  "map": {
+    "lat": 8.9114,
+    "lng": -83.4775
+  },
+  "year": 800,
+  "yearLabel": "500 to 1500 CE",
+  "art": "ruins",
+  "question": "Why did people make hundreds of nearly perfect stone balls?",
+  "summary": "Workers clearing jungle for bananas found stone balls in the ground, from the size of a fist to taller than a man. Many were moved to gardens, and with them went the best clue to what they were for.",
+  "sections": [
+    {
+      "heading": "The find",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The United Fruit Company was clearing forest in the Diquís Delta in the 1930s when workers came across them.",
+          "sources": [
+            "jstor",
+            "harv"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "There are more than 300. The smallest are a few inches wide, and the largest is over eight feet.",
+          "sources": [
+            "harv"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Many were carried off by train and now stand on lawns all over the country. That makes them much harder to study.",
+          "sources": [
+            "hist",
+            "ao"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Some were broken open by people who had heard stories of gold inside.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Who and how",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "They are the work of the Diquís people, who lived there before the Spanish came.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Most are made of gabbro, a hard, dark stone.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "The archaeologist John Hoopes thinks that the makers heated and cooled round boulders so that the stone flaked off in layers. Then they shaped and smoothed them.",
+          "sources": [
+            "harv",
+            "ao"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What for",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In the 1990s two balls were found in place, one on each side of a ramp up to a house. That suggests a sign of rank.",
+          "sources": [
+            "hist2"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Groups of balls may also show stars or tell stories about how the world began.",
+          "sources": [
+            "hist2"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The sites joined the World Heritage List in 2014.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "500 to 1500 CE",
+      "text": "The balls are made and used.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1930s",
+      "text": "Banana workers find them.",
+      "sources": [
+        "jstor"
+      ]
+    },
+    {
+      "date": "1990s",
+      "text": "Two are found beside a house ramp.",
+      "sources": [
+        "hist2"
+      ]
+    },
+    {
+      "date": "June 2014",
+      "text": "The sites join the World Heritage List.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "rank",
+      "name": "A sign of power",
+      "summary": "They stood in front of the homes of chiefs.",
+      "for": [
+        "Two were found on each side of an entrance."
+      ],
+      "against": [
+        "Most had been moved before anyone could check."
+      ]
+    },
+    {
+      "id": "sky",
+      "name": "A map of the sky",
+      "summary": "Groups of balls stood for stars, the Sun or the Moon.",
+      "for": [
+        "Some stood in lines and groups."
+      ],
+      "against": [
+        "No group has been matched to the sky for certain."
+      ]
+    },
+    {
+      "id": "lost",
+      "name": "Made by a lost civilisation",
+      "summary": "Only people from Atlantis or space could make them so round.",
+      "for": [
+        "They look perfect."
+      ],
+      "against": [
+        "Archaeologists have shown a simple way to do it with fire, water and stone tools."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "ball",
+        "kind": "object",
+        "label": "The stone balls",
+        "note": "More than 300 are known.",
+        "sources": [
+          "harv"
+        ],
+        "image": "File:Diquis Stone Spheres in situ Finca 6 CR 12 2020.jpg"
+      },
+      {
+        "id": "diq",
+        "kind": "person",
+        "label": "The Diquís people",
+        "note": "They made them.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "ban",
+        "kind": "person",
+        "label": "Banana workers",
+        "note": "They found them in the 1930s.",
+        "sources": [
+          "jstor"
+        ]
+      },
+      {
+        "id": "ramp",
+        "kind": "place",
+        "label": "The house ramp",
+        "note": "Two balls stood beside it.",
+        "sources": [
+          "hist2"
+        ]
+      },
+      {
+        "id": "lawn",
+        "kind": "place",
+        "label": "Lawns and gardens",
+        "note": "Where many are now.",
+        "sources": [
+          "ao"
+        ]
+      },
+      {
+        "id": "hoo",
+        "kind": "person",
+        "label": "John Hoopes",
+        "note": "He studied how they were made.",
+        "sources": [
+          "harv"
+        ]
+      },
+      {
+        "id": "rank",
+        "kind": "theory",
+        "label": "A sign of rank",
+        "note": "The best guess.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "diq",
+        "to": "ball",
+        "label": "made",
+        "type": "fact"
+      },
+      {
+        "from": "ban",
+        "to": "ball",
+        "label": "dug up",
+        "type": "fact"
+      },
+      {
+        "from": "ball",
+        "to": "lawn",
+        "label": "were taken to",
+        "type": "fact"
+      },
+      {
+        "from": "ball",
+        "to": "ramp",
+        "label": "stood beside",
+        "type": "fact"
+      },
+      {
+        "from": "ramp",
+        "to": "rank",
+        "label": "supports",
+        "type": "fact"
+      },
+      {
+        "from": "hoo",
+        "to": "ball",
+        "label": "studied",
+        "type": "fact"
+      },
+      {
+        "from": "rank",
+        "to": "ball",
+        "label": "may explain",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "What did the groups and lines mean?",
+    "How long did one ball take to make?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Stone spheres of Costa Rica",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Stone_spheres_of_Costa_Rica"
+    },
+    {
+      "id": "hist",
+      "title": "What are the mysterious stone spheres of Costa Rica?",
+      "publisher": "History",
+      "year": "2025",
+      "url": "https://www.history.com/news/stone-spheres-costa-rica"
+    },
+    {
+      "id": "hist2",
+      "title": "The stone spheres: what they may have been for",
+      "publisher": "History",
+      "year": "2025",
+      "url": "https://www.history.com/articles/stone-spheres-costa-rica"
+    },
+    {
+      "id": "jstor",
+      "title": "Objects of wonder: Costa Rica's stone spheres",
+      "publisher": "JSTOR Daily",
+      "year": "",
+      "url": "https://daily.jstor.org/objects-wonder-costa-ricas-stone-spheres"
+    },
+    {
+      "id": "harv",
+      "title": "Ball of mystery",
+      "publisher": "Harvard Magazine",
+      "year": "2001",
+      "url": "https://www.harvardmagazine.com/node/1497"
+    },
+    {
+      "id": "ao",
+      "title": "Diquís Spheres",
+      "publisher": "Atlas Obscura",
+      "year": "",
+      "url": "https://atlasobscura.com/places/costa-rican-stone-spheres"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Diquis Stone Spheres in situ Finca 6 CR 12 2020.jpg",
+      "caption": "Stone balls at Finca 6 in 2020",
+      "alt": "A big grey stone ball in front, with nine smaller ones on bare ground at the edge of a forest"
+    }
+  ],
+  "related": [
+    "easter-island-moai",
+    "nazca-lines",
+    "longyou-caves"
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "slug": "gef-mongoose",
+  "category": "paranormal",
+  "title": "Gef, the mongoose who could talk",
+  "titleHi": "बोलने वाला नेवला गेफ़",
+  "status": "disputed",
+  "statusNote": "His hair came from the family dog. The daughter said all her life that she had not made him up.",
+  "tags": [
+    "isle of man",
+    "animal",
+    "hoax",
+    "1930s"
+  ],
+  "place": "Cashen's Gap, near Dalby",
+  "state": "Isle of Man",
+  "country": "Isle of Man",
+  "map": {
+    "lat": 54.185,
+    "lng": -4.705
+  },
+  "year": 1931,
+  "yearLabel": "1931 to the late 1930s",
+  "art": "waves",
+  "question": "Who was speaking behind the walls?",
+  "summary": "A farming family on a lonely hill said that a small animal lived in their walls. He told them that he was a mongoose, born in India in 1852. He talked and learned nursery rhymes, but he stayed silent when investigators came.",
+  "sections": [
+    {
+      "heading": "A voice in the wall",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "In September 1931 the Irving family heard scratching behind the walls of their farmhouse. Then something began to talk.",
+          "sources": [
+            "myst",
+            "hm"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "It called itself Gef. It said that it was a mongoose born in India in 1852.",
+          "sources": [
+            "abe"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "The family said that Gef ate rabbits, learned nursery rhymes and copied other animals.",
+          "sources": [
+            "ency"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "James and Margaret Irving lived there with their daughter Voirrey, who was 13.",
+          "sources": [
+            "hyper"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The visitors",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 1935 the ghost hunter Harry Price came with Richard Lambert, the editor of a BBC magazine. Gef would not speak or show himself.",
+          "sources": [
+            "wiki2",
+            "disc"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Hair said to be Gef's was tested. It came from a dog, most likely the family's sheepdog, Mona.",
+          "sources": [
+            "wiki2",
+            "hm"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Paw prints in clay were sent for study too. None of them had been made by a mongoose.",
+          "sources": [
+            "wiki2"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Newspaper men from the island said that they caught Voirrey making odd noises.",
+          "sources": [
+            "ifl"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Afterwards",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The family later left the farm, and the house was pulled down.",
+          "sources": [
+            "myst",
+            "hyper"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Voirrey died in 2005. In an interview late in life she said that Gef was not her invention.",
+          "sources": [
+            "wiki2"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "September 1931",
+      "text": "The noises begin.",
+      "sources": [
+        "myst"
+      ]
+    },
+    {
+      "date": "July 1935",
+      "text": "Price and Lambert visit.",
+      "sources": [
+        "wiki2"
+      ]
+    },
+    {
+      "date": "1936",
+      "text": "Their book, The Haunting of Cashen's Gap, comes out.",
+      "sources": [
+        "wiki2"
+      ]
+    },
+    {
+      "date": "2005",
+      "text": "Voirrey dies.",
+      "sources": [
+        "wiki2"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "hoax",
+      "name": "A family game",
+      "summary": "Someone in the house did the voice.",
+      "for": [
+        "The hair was from the dog.",
+        "Gef stayed silent for investigators."
+      ],
+      "against": [
+        "Voirrey denied it to the end.",
+        "It is not clear what the family gained."
+      ]
+    },
+    {
+      "id": "animal",
+      "name": "A real animal and a lot of talk",
+      "summary": "Something did live in the walls, and the family gave it a voice.",
+      "for": [
+        "The noises came first."
+      ],
+      "against": [
+        "No animal was ever caught there at the time."
+      ]
+    },
+    {
+      "id": "ghost",
+      "name": "A spirit",
+      "summary": "Gef was a poltergeist who liked to chat.",
+      "for": [
+        "Some investigators thought so."
+      ],
+      "against": [
+        "Nothing he left behind was strange when tested."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "gef",
+        "kind": "theory",
+        "label": "Gef",
+        "note": "He said that he was born in India.",
+        "sources": []
+      },
+      {
+        "id": "farm",
+        "kind": "place",
+        "label": "Cashen's Gap",
+        "note": "A lonely farm on a hill.",
+        "sources": [
+          "hyper"
+        ],
+        "image": "File:Doarlish Cashen - geograph.org.uk - 105128.jpg"
+      },
+      {
+        "id": "voi",
+        "kind": "person",
+        "label": "Voirrey Irving",
+        "note": "The daughter, 13 in 1931.",
+        "sources": [
+          "hyper"
+        ]
+      },
+      {
+        "id": "jim",
+        "kind": "person",
+        "label": "James Irving",
+        "note": "The father. He kept diaries.",
+        "sources": [
+          "wiki2"
+        ]
+      },
+      {
+        "id": "pri",
+        "kind": "person",
+        "label": "Harry Price",
+        "note": "He came and heard nothing.",
+        "sources": [
+          "disc"
+        ]
+      },
+      {
+        "id": "hair",
+        "kind": "object",
+        "label": "The hair",
+        "note": "It came from a dog.",
+        "sources": [
+          "wiki2"
+        ]
+      },
+      {
+        "id": "mona",
+        "kind": "object",
+        "label": "Mona",
+        "note": "The family sheepdog.",
+        "sources": [
+          "hm"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "gef",
+        "to": "farm",
+        "label": "is said to have lived at",
+        "type": "witness"
+      },
+      {
+        "from": "voi",
+        "to": "farm",
+        "label": "grew up at",
+        "type": "fact"
+      },
+      {
+        "from": "jim",
+        "to": "gef",
+        "label": "wrote about",
+        "type": "witness"
+      },
+      {
+        "from": "pri",
+        "to": "farm",
+        "label": "visited",
+        "type": "fact"
+      },
+      {
+        "from": "hair",
+        "to": "mona",
+        "label": "probably came from",
+        "type": "fact"
+      },
+      {
+        "from": "hair",
+        "to": "gef",
+        "label": "was said to come from",
+        "type": "witness"
+      },
+      {
+        "from": "voi",
+        "to": "gef",
+        "label": "denied inventing",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "If it was a trick, who did the voice?",
+    "Why did the family keep it up for years?"
+  ],
+  "sources": [
+    {
+      "id": "wiki2",
+      "title": "Gef",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Gef"
+    },
+    {
+      "id": "myst",
+      "title": "Gef, the talking mongoose",
+      "publisher": "Mysterious Britain",
+      "year": "",
+      "url": "https://mysteriousbritain.co.uk/?p=2824"
+    },
+    {
+      "id": "hm",
+      "title": "Gef the talking mongoose",
+      "publisher": "Historic Mysteries",
+      "year": "",
+      "url": "https://www.historicmysteries.com/gef-the-talking-mongoose/"
+    },
+    {
+      "id": "hyper",
+      "title": "Uncanny images from the case of Gef",
+      "publisher": "Hyperallergic",
+      "year": "",
+      "url": "https://hyperallergic.com/uncanny-images-from-an-investigation-into-the-case-of-gef-a-talking-mongoose.md"
+    },
+    {
+      "id": "ency",
+      "title": "Cashen's Gap",
+      "publisher": "Encyclopedia.com",
+      "year": "",
+      "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/cashens-gap"
+    },
+    {
+      "id": "disc",
+      "title": "Gef the talking mongoose",
+      "publisher": "Discovery UK",
+      "year": "",
+      "url": "https://www.discoveryuk.com/?p=23397498"
+    },
+    {
+      "id": "ifl",
+      "title": "We're proud to introduce Gef",
+      "publisher": "IFLScience",
+      "year": "",
+      "url": "https://www.iflscience.com/were-proud-to-introduce-gef-the-talking-mongoose-that-mystified-a-nation-70519"
+    },
+    {
+      "id": "abe",
+      "title": "Ghostly Encounters, by Richard Estep",
+      "publisher": "Visible Ink Press, via AbeBooks",
+      "year": "",
+      "url": "https://www.abebooks.it/Ghostly-Encounters-Richard-Estep-Visible-Ink/32297119723/bd"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Doarlish Cashen - geograph.org.uk - 105128.jpg",
+      "caption": "The land at Cashen's Gap today",
+      "alt": "Stony path through rough grass on a hill, with green fields and a grey sea beyond"
+    }
+  ],
+  "related": [
+    "enfield-poltergeist",
+    "cottingley-fairies",
+    "loch-ness"
+  ]
+}

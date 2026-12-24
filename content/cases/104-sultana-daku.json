@@ -1,0 +1,363 @@
+{
+  "slug": "sultana-daku",
+  "category": "crime",
+  "title": "Sultana Daku, bandit or hero?",
+  "titleHi": "सुल्ताना डाकू",
+  "status": "disputed",
+  "statusNote": "His capture and hanging are certain. The Robin Hood stories are mostly folklore.",
+  "tags": [
+    "bijnor",
+    "dacoit",
+    "british raj",
+    "1920s"
+  ],
+  "place": "Najibabad, Bijnor",
+  "state": "Uttar Pradesh",
+  "country": "India",
+  "map": {
+    "lat": 29.6126,
+    "lng": 78.3427
+  },
+  "year": 1924,
+  "yearLabel": "Hanged 7 July 1924",
+  "art": "threads",
+  "question": "Did Sultana really rob the rich to feed the poor?",
+  "summary": "A young bandit hid in the forests below the Himalayas, and a special police force was made just to catch him. The hunter Jim Corbett joined the chase, and came home with kind words for him.",
+  "sections": [
+    {
+      "heading": "The gang",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Sultana led a gang of the Bhantu people. The British listed them as a criminal tribe.",
+          "sources": [
+            "day",
+            "scroll2"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "As a boy he was sent to a camp that the Salvation Army ran in the fort at Najibabad.",
+          "sources": [
+            "bs2"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "His gang robbed rich people in the towns and villages of the plains. The new railways let bandits reach further.",
+          "sources": [
+            "scroll"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The chase",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "A special police force was set up under Freddy Young. For months it tried to catch him and failed.",
+          "sources": [
+            "scroll"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Jim Corbett went along on one of the hunts and wrote about it in his book My India.",
+          "sources": [
+            "scroll2"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "One of his own men is said to have given him away.",
+          "sources": [
+            "bs1"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He was hanged on 7 July 1924.",
+          "sources": [
+            "out",
+            "rana"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The legend",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "People said that he gave what he robbed to the poor. Corbett called him India's Robin Hood.",
+          "sources": [
+            "fwd"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Others remembered him with fear. Families prayed that no child of theirs would become another Sultana.",
+          "sources": [
+            "bs1"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Young is said to have visited him in prison and asked for his life to be spared.",
+          "sources": [
+            "emge"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Plays and films have been made about him, and much of the folklore is invented.",
+          "sources": [
+            "fwd",
+            "patrika"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "Early 1920s",
+      "text": "The gang is hunted across the forests.",
+      "sources": [
+        "scroll"
+      ]
+    },
+    {
+      "date": "7 July 1924",
+      "text": "He is hanged.",
+      "sources": [
+        "out"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "hero",
+      "name": "A friend of the poor",
+      "summary": "He took only from the rich and shared it.",
+      "for": [
+        "Corbett, who hunted him, wrote well of him.",
+        "Local songs and plays remember him that way."
+      ],
+      "against": [
+        "The stories grew after his death."
+      ]
+    },
+    {
+      "id": "bandit",
+      "name": "A bandit like any other",
+      "summary": "People made him a hero later.",
+      "for": [
+        "Official records and many families remember fear.",
+        "Writers who looked into it found few solid records."
+      ],
+      "against": [
+        "Even some of the men who caught him felt sorry for him."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "sul",
+        "kind": "person",
+        "label": "Sultana",
+        "note": "Hanged as a young man.",
+        "sources": [
+          "out"
+        ]
+      },
+      {
+        "id": "fort",
+        "kind": "place",
+        "label": "Najibabad fort",
+        "note": "He was kept there as a boy.",
+        "sources": [
+          "bs2"
+        ],
+        "image": "File:Patthargarh fort outside Najibabad, 1814-15.jpg"
+      },
+      {
+        "id": "you",
+        "kind": "person",
+        "label": "Freddy Young",
+        "note": "Head of the special force.",
+        "sources": [
+          "scroll"
+        ]
+      },
+      {
+        "id": "cor",
+        "kind": "person",
+        "label": "Jim Corbett",
+        "note": "Hunter and writer.",
+        "sources": [
+          "scroll2"
+        ]
+      },
+      {
+        "id": "book",
+        "kind": "document",
+        "label": "My India",
+        "note": "Corbett's book.",
+        "sources": [
+          "scroll2"
+        ]
+      },
+      {
+        "id": "robin",
+        "kind": "theory",
+        "label": "A Robin Hood",
+        "note": "What the songs say.",
+        "sources": []
+      },
+      {
+        "id": "play",
+        "kind": "document",
+        "label": "Plays and films",
+        "note": "They kept him famous.",
+        "sources": [
+          "patrika"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "sul",
+        "to": "fort",
+        "label": "grew up in a camp at",
+        "type": "fact"
+      },
+      {
+        "from": "you",
+        "to": "sul",
+        "label": "hunted",
+        "type": "fact"
+      },
+      {
+        "from": "cor",
+        "to": "you",
+        "label": "joined",
+        "type": "fact"
+      },
+      {
+        "from": "cor",
+        "to": "book",
+        "label": "wrote",
+        "type": "fact"
+      },
+      {
+        "from": "book",
+        "to": "robin",
+        "label": "helped to spread",
+        "type": "fact"
+      },
+      {
+        "from": "play",
+        "to": "robin",
+        "label": "kept alive",
+        "type": "fact"
+      },
+      {
+        "from": "robin",
+        "to": "sul",
+        "label": "may describe",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Did he ever give money to the poor?",
+    "Who gave him away?"
+  ],
+  "sources": [
+    {
+      "id": "scroll",
+      "title": "Daku Sultana and the Special Dacoity Police Force",
+      "publisher": "Scroll",
+      "year": "",
+      "url": "https://scroll.in/article/1047134/scroll_in"
+    },
+    {
+      "id": "scroll2",
+      "title": "The tale of Daku Sultana and his unlikely friendship with a British police officer",
+      "publisher": "Scroll",
+      "year": "",
+      "url": "https://scroll.in/article/1047134/the-tale-of-daku-sultana-and-his-unlikely-friendship-with-a-british-police-officer"
+    },
+    {
+      "id": "bs1",
+      "title": "Sordid tales of bandit Sultana, by Bhupesh Bhandari",
+      "publisher": "Business Standard",
+      "year": "2010",
+      "url": "https://www.business-standard.com/article/beyond-business/bhupesh-bhandari-sordid-tales-of-bandit-sultana-110011300002_1.html"
+    },
+    {
+      "id": "bs2",
+      "title": "The real Sultana Daku",
+      "publisher": "Business Standard",
+      "year": "2012",
+      "url": "https://www.business-standard.com/article/beyond-business/the-real-sultana-daku-112072100023_1.html"
+    },
+    {
+      "id": "day",
+      "title": "The tale of a dreaded daku",
+      "publisher": "ThisDay",
+      "year": "",
+      "url": "https://thisday.app/en/details/the-tale-of-a-dreaded-daku"
+    },
+    {
+      "id": "out",
+      "title": "Honour Killing, a book review",
+      "publisher": "Outlook",
+      "year": "",
+      "url": "https://outlookindia.com/books/honour-killing-news-264648"
+    },
+    {
+      "id": "rana",
+      "title": "Sultana Daku and Raj Bhawan of Nainital",
+      "publisher": "Rana Safvi",
+      "year": "",
+      "url": "https://ranasafvi.com/sultana-daku-and-raj-bhawan-of-nainital-3/amp/"
+    },
+    {
+      "id": "fwd",
+      "title": "Heroes buried in the dust of malice",
+      "publisher": "Forward Press",
+      "year": "2016",
+      "url": "https://forwardpress.in/2016/01/heroes-buried-in-the-dust-of-malice"
+    },
+    {
+      "id": "emge",
+      "title": "The legend of Sultana Daku",
+      "publisher": "wwwemge blog",
+      "year": "2014",
+      "url": "https://wwwemge.blogspot.com/search/label/Dacoit"
+    },
+    {
+      "id": "patrika",
+      "title": "The story of Sultana Daku (in Hindi)",
+      "publisher": "Patrika",
+      "year": "",
+      "url": "https://www.patrika.com/lucknow-news/untold-story-of-sultana-daku-daquit-3572659/"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Patthargarh fort outside Najibabad, 1814-15.jpg",
+      "caption": "The fort at Najibabad in 1814 or 1815, a century before Sultana",
+      "alt": "Old watercolour of a long red fort on a green plain with blue hills behind"
+    }
+  ],
+  "related": [
+    "thug-behram",
+    "billa-ranga",
+    "bawla-murder"
+  ]
+}

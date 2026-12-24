@@ -1,0 +1,356 @@
+{
+  "slug": "jal-1628",
+  "category": "sky",
+  "title": "The cargo jet and the giant ship: JAL 1628",
+  "titleHi": "जापान एयर लाइंस 1628",
+  "status": "disputed",
+  "statusNote": "Planets and a radar echo may explain it. The captain was sure of what he saw.",
+  "tags": [
+    "alaska",
+    "japan",
+    "pilot",
+    "radar"
+  ],
+  "place": "Over eastern Alaska",
+  "state": "Alaska",
+  "country": "United States",
+  "map": {
+    "lat": 66.57,
+    "lng": -145.27
+  },
+  "year": 1986,
+  "yearLabel": "17 November 1986",
+  "art": "rings",
+  "question": "What was flying next to the Boeing?",
+  "summary": "A Japanese cargo jet was crossing Alaska in the evening. The captain said that two small ships flew beside him, and then a huge one. For a moment the radar seemed to agree.",
+  "sections": [
+    {
+      "heading": "The flight",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "On 17 November 1986 a Japan Air Lines Boeing 747 was flying from Paris to Tokyo, with a stop at Anchorage.",
+          "sources": [
+            "brief"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Over eastern Alaska Captain Kenju Terauchi reported lights ahead and to the left. He spoke of two small ships and a mother ship.",
+          "sources": [
+            "wiki",
+            "vault"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "He said that they stayed with him even when he turned.",
+          "sources": [
+            "upi"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The radar",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Aviation officials first said that a controller had seen something behind the jet on his screen. The Air Force said that its radar had picked up something too.",
+          "sources": [
+            "upi"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Later the aviation agency said that it was a split image, an echo of the jet itself.",
+          "sources": [
+            "upi2",
+            "bad"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Two other planes in the area saw the jet and nothing else.",
+          "sources": [
+            "wiki2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The planets",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "Philip Klass, a writer on aviation, noted that Jupiter was very bright that evening, just where the captain saw the big ship. Mars was near it.",
+          "sources": [
+            "skep",
+            "bad"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The captain reported UFOs at other times too. The agency's file calls him a UFO repeater.",
+          "sources": [
+            "wiki2"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He gave his own account in writing, with drawings.",
+          "sources": [
+            "stmt"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "17 November 1986",
+      "text": "The sighting.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "End of December 1986",
+      "text": "The story reaches the news.",
+      "sources": [
+        "upi"
+      ]
+    },
+    {
+      "date": "January 1987",
+      "text": "The captain reports another UFO.",
+      "sources": [
+        "upi2"
+      ]
+    },
+    {
+      "date": "5 March 1987",
+      "text": "Officials give their split-image explanation.",
+      "sources": [
+        "cast"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "planet",
+      "name": "Jupiter, Mars and an echo",
+      "summary": "Bright planets looked like ships, and the radar showed a double.",
+      "for": [
+        "Jupiter was in the right place.",
+        "The other planes saw nothing."
+      ],
+      "against": [
+        "The captain described shapes and lights close to his plane."
+      ]
+    },
+    {
+      "id": "craft",
+      "name": "A real object",
+      "summary": "Something large flew beside the jet.",
+      "for": [
+        "An experienced captain reported it.",
+        "Radar showed something for a while."
+      ],
+      "against": [
+        "Officials later took back the radar claim.",
+        "No other plane saw it."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "jet",
+        "kind": "object",
+        "label": "The Boeing 747",
+        "note": "A cargo flight.",
+        "sources": [
+          "brief"
+        ]
+      },
+      {
+        "id": "cap",
+        "kind": "person",
+        "label": "Captain Terauchi",
+        "note": "He wrote down what he saw.",
+        "sources": [
+          "stmt"
+        ]
+      },
+      {
+        "id": "ship",
+        "kind": "theory",
+        "label": "The mother ship",
+        "note": "As the captain described it.",
+        "sources": []
+      },
+      {
+        "id": "radar",
+        "kind": "document",
+        "label": "The radar record",
+        "note": "First a sign, then an echo.",
+        "sources": [
+          "upi2"
+        ]
+      },
+      {
+        "id": "jup",
+        "kind": "object",
+        "label": "Jupiter",
+        "note": "Very bright that evening.",
+        "sources": [
+          "skep"
+        ]
+      },
+      {
+        "id": "klass",
+        "kind": "person",
+        "label": "Philip Klass",
+        "note": "He pointed to the planets.",
+        "sources": [
+          "skep"
+        ]
+      },
+      {
+        "id": "other",
+        "kind": "person",
+        "label": "Two other planes",
+        "note": "They saw only the jet.",
+        "sources": [
+          "wiki2"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "cap",
+        "to": "jet",
+        "label": "flew",
+        "type": "fact"
+      },
+      {
+        "from": "cap",
+        "to": "ship",
+        "label": "reported",
+        "type": "witness"
+      },
+      {
+        "from": "radar",
+        "to": "jet",
+        "label": "may have doubled",
+        "type": "fact"
+      },
+      {
+        "from": "klass",
+        "to": "jup",
+        "label": "pointed to",
+        "type": "fact"
+      },
+      {
+        "from": "jup",
+        "to": "ship",
+        "label": "may have been",
+        "type": "theory"
+      },
+      {
+        "from": "other",
+        "to": "jet",
+        "label": "looked for the lights near",
+        "type": "fact"
+      },
+      {
+        "from": "radar",
+        "to": "ship",
+        "label": "seemed to show",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "What was on the Air Force radar?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Japan Air Lines Cargo Flight 1628",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Japan_Air_Lines_Cargo_Flight_1628"
+    },
+    {
+      "id": "wiki2",
+      "title": "Japan Air Lines Cargo Flight 1628 incident",
+      "publisher": "Wikipedia mirror",
+      "year": "",
+      "url": "https://en.wikipedia.com/wiki/Japan_Airlines_Flight_1628_incident"
+    },
+    {
+      "id": "upi",
+      "title": "JAL pilot describes UFO",
+      "publisher": "UPI",
+      "year": "1986",
+      "url": "https://www.upi.com/Archives/1986/12/31/JAL-pilot-describes-UFO/6559536389200/"
+    },
+    {
+      "id": "upi2",
+      "title": "JAL pilot reports second UFO sighting",
+      "publisher": "UPI",
+      "year": "1987",
+      "url": "https://www.upi.com/Archives/1987/01/12/JAL-pilot-reports-second-UFO-sighting/8247537426000/"
+    },
+    {
+      "id": "skep",
+      "title": "The Japan Air Lines Alaska UFO",
+      "publisher": "Skeptoid",
+      "year": "",
+      "url": "https://skeptoid.com/episodes/753"
+    },
+    {
+      "id": "bad",
+      "title": "JAL 1628: Captain Terauchi's marvellous spaceship",
+      "publisher": "Bad UFOs",
+      "year": "2014",
+      "url": "https://badufos.blogspot.com/2014/07/jal-1628-capt-terauchis-marvellous.html"
+    },
+    {
+      "id": "brief",
+      "title": "What really happened to Japan Airlines flight 1628?",
+      "publisher": "The Debrief",
+      "year": "2021",
+      "url": "https://thedebrief.org/uap/what-really-happened-to-japan-airlines-flight-1628-in-1986"
+    },
+    {
+      "id": "vault",
+      "title": "1986 Alaska JAL flight 1628",
+      "publisher": "The Black Vault",
+      "year": "",
+      "url": "https://www.theblackvault.com/casefiles/the-vault-files-1986-alaska-jal-flight-1628/"
+    },
+    {
+      "id": "stmt",
+      "title": "Statement of Captain Terauchi, translated",
+      "publisher": "Federal Aviation Administration, via The Black Vault",
+      "year": "1987",
+      "url": "https://documents.theblackvault.com/documents/ufos/jal1628/733667-001-007.pdf"
+    },
+    {
+      "id": "cast",
+      "title": "The UFO incident with Japan Airlines 1628",
+      "publisher": "Unsolved Mysteries of the World",
+      "year": "",
+      "url": "https://shows.acast.com/api/oembed/597908e4006cad3430c2c265/5d59aad2e6f5dad94a5beb0b"
+    }
+  ],
+  "images": [],
+  "related": [
+    "tehran-ufo",
+    "navy-tic-tac",
+    "foo-fighters"
+  ]
+}

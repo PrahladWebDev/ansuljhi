@@ -1,0 +1,360 @@
+{
+  "slug": "lizzie-borden",
+  "category": "crime",
+  "title": "The Borden house: who held the axe?",
+  "titleHi": "लिज़ी बोर्डन मामला",
+  "status": "open",
+  "statusNote": "Lizzie Borden was found not guilty. No one else was ever charged.",
+  "tags": [
+    "usa",
+    "trial",
+    "murder",
+    "19th century"
+  ],
+  "place": "Fall River, Massachusetts",
+  "state": "Massachusetts",
+  "country": "United States",
+  "map": {
+    "lat": 41.699,
+    "lng": -71.1562
+  },
+  "year": 1892,
+  "yearLabel": "4 August 1892",
+  "art": "threads",
+  "question": "If Lizzie didn't do it, who did?",
+  "summary": "A rich man and his wife were killed with a hatchet in their own home, in the middle of the morning. Only a daughter and the maid were known to be there. The jury let the daughter go free.",
+  "sections": [
+    {
+      "heading": "The morning",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Andrew Borden and his second wife Abby were killed at home on 4 August 1892.",
+          "sources": [
+            "giz",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "His daughter Lizzie, 32, was at home. The maid, Bridget Sullivan, was washing windows and later resting upstairs.",
+          "sources": [
+            "aetv",
+            "smith"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Lizzie's sister Emma was away. A guest, John Morse, was out visiting.",
+          "sources": [
+            "giz"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What looked bad",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Lizzie gave different answers about where she had been.",
+          "sources": [
+            "natgeo"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "A chemist's clerk said that she tried to buy prussic acid, a deadly poison, the day before.",
+          "sources": [
+            "aetv"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A friend saw her burn a dress a few days later. Lizzie said that it had paint on it.",
+          "sources": [
+            "aetv",
+            "pw"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The trial",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The trial opened on 5 June 1893. She was found not guilty on 20 June.",
+          "sources": [
+            "ency",
+            "hist"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Her lawyers pointed out that there was no proven weapon and no bloody clothing.",
+          "sources": [
+            "smith"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The jury never heard about the poison. The judges ruled it out.",
+          "sources": [
+            "giz"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "She stayed in Fall River until she died in 1927.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "3 August 1892",
+      "text": "The clerk says that Lizzie asks for poison.",
+      "sources": [
+        "aetv"
+      ]
+    },
+    {
+      "date": "4 August 1892",
+      "text": "The murders.",
+      "sources": [
+        "giz"
+      ]
+    },
+    {
+      "date": "11 August 1892",
+      "text": "Lizzie is arrested.",
+      "sources": [
+        "aetv"
+      ]
+    },
+    {
+      "date": "20 June 1893",
+      "text": "She is found not guilty.",
+      "sources": [
+        "hist"
+      ]
+    },
+    {
+      "date": "1 June 1927",
+      "text": "She dies.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "lizzie",
+      "name": "Lizzie did it",
+      "summary": "She had the chance, and there was trouble over money at home.",
+      "for": [
+        "She was in the house.",
+        "She burned a dress.",
+        "Her answers kept changing."
+      ],
+      "against": [
+        "No blood was found on her.",
+        "A jury cleared her."
+      ]
+    },
+    {
+      "id": "other",
+      "name": "Someone from outside",
+      "summary": "A stranger got in and out without being seen.",
+      "for": [
+        "Police looked at other people as well."
+      ],
+      "against": [
+        "Nothing tied any of them to the murders.",
+        "The two deaths were more than an hour apart, so the killer would have had to hide in the house."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "liz",
+        "kind": "person",
+        "label": "Lizzie Borden",
+        "note": "Tried and found not guilty.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Lizzie borden.jpg"
+      },
+      {
+        "id": "house",
+        "kind": "place",
+        "label": "The Borden house",
+        "note": "Fall River, Massachusetts.",
+        "sources": [
+          "giz"
+        ]
+      },
+      {
+        "id": "brid",
+        "kind": "person",
+        "label": "Bridget Sullivan",
+        "note": "The maid.",
+        "sources": [
+          "smith"
+        ]
+      },
+      {
+        "id": "dress",
+        "kind": "object",
+        "label": "The burned dress",
+        "note": "Stained with paint, she said.",
+        "sources": [
+          "aetv"
+        ]
+      },
+      {
+        "id": "acid",
+        "kind": "object",
+        "label": "Prussic acid",
+        "note": "The jury never heard about it.",
+        "sources": [
+          "giz"
+        ]
+      },
+      {
+        "id": "jury",
+        "kind": "document",
+        "label": "The verdict",
+        "note": "Not guilty, 20 June 1893.",
+        "sources": [
+          "hist"
+        ]
+      },
+      {
+        "id": "out",
+        "kind": "theory",
+        "label": "A stranger",
+        "note": "Never traced.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "liz",
+        "to": "house",
+        "label": "lived in",
+        "type": "fact"
+      },
+      {
+        "from": "brid",
+        "to": "house",
+        "label": "worked in",
+        "type": "fact"
+      },
+      {
+        "from": "liz",
+        "to": "dress",
+        "label": "burned",
+        "type": "fact"
+      },
+      {
+        "from": "liz",
+        "to": "acid",
+        "label": "is said to have asked for",
+        "type": "witness"
+      },
+      {
+        "from": "jury",
+        "to": "liz",
+        "label": "cleared",
+        "type": "fact"
+      },
+      {
+        "from": "out",
+        "to": "house",
+        "label": "may have entered",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "What happened to the weapon?",
+    "Was it blood or paint on the dress?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Lizzie Borden",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Lizzie_Borden"
+    },
+    {
+      "id": "smith",
+      "title": "How Lizzie Borden got away with murder",
+      "publisher": "Smithsonian Magazine",
+      "year": "2019",
+      "url": "https://www.smithsonianmag.com/history/how-lizzie-borden-got-away-with-murder-180972707/"
+    },
+    {
+      "id": "aetv",
+      "title": "Why was Lizzie Borden acquitted?",
+      "publisher": "A&E Crime and Investigation",
+      "year": "",
+      "url": "https://www.aetv.com/articles/why-was-lizzie-borden-acquitted"
+    },
+    {
+      "id": "natgeo",
+      "title": "The Lizzie Borden trial",
+      "publisher": "National Geographic",
+      "year": "",
+      "url": "https://www.nationalgeographic.com/premium/article/lizzie-borden-trial-axe-murder"
+    },
+    {
+      "id": "giz",
+      "title": "All the evidence against Lizzie Borden, and why she was acquitted",
+      "publisher": "Gizmodo",
+      "year": "",
+      "url": "https://gizmodo.com/all-the-evidence-against-lizzie-borden-and-why-she-was-1721936980"
+    },
+    {
+      "id": "ency",
+      "title": "Lizzie Borden trial: 1893",
+      "publisher": "Encyclopedia.com",
+      "year": "",
+      "url": "https://www.encyclopedia.com/law/law-magazines/lizzie-borden-trial-1893"
+    },
+    {
+      "id": "hist",
+      "title": "Lizzie Borden acquitted",
+      "publisher": "History",
+      "year": "",
+      "url": "https://www.history.com/this-day-in-history/june-20/lizzie-borden-acquitted"
+    },
+    {
+      "id": "pw",
+      "title": "The trial of Lizzie Borden, by Cara Robertson",
+      "publisher": "Publishers Weekly",
+      "year": "",
+      "url": "https://www.publishersweekly.com/cararobertson"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Lizzie borden.jpg",
+      "caption": "Lizzie Borden",
+      "alt": "Old portrait photograph of a young woman with curled hair and a high white lace collar"
+    }
+  ],
+  "related": [
+    "jack-the-ripper",
+    "nanavati-case",
+    "bhawal-sannyasi"
+  ]
+}

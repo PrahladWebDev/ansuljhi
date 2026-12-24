@@ -1,0 +1,339 @@
+{
+  "slug": "westall-1966",
+  "category": "sky",
+  "title": "The school that saw a UFO: Westall",
+  "titleHi": "वेस्टॉल स्कूल का यूएफओ",
+  "status": "disputed",
+  "statusNote": "A lost test balloon is the best suggestion. Many of the witnesses don't accept it.",
+  "tags": [
+    "australia",
+    "school",
+    "balloon",
+    "1960s"
+  ],
+  "place": "Westall High School, Melbourne",
+  "state": "Victoria",
+  "country": "Australia",
+  "map": {
+    "lat": -37.9411,
+    "lng": 145.1339
+  },
+  "year": 1966,
+  "yearLabel": "6 April 1966",
+  "art": "rings",
+  "question": "What came down behind the school?",
+  "summary": "Pupils were out playing sport when something silver crossed the sky and came down in a field nearby. They are still talking about it 60 years later.",
+  "sections": [
+    {
+      "heading": "The morning",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "On 6 April 1966 pupils and a teacher at Westall High School saw a strange object in the sky.",
+          "sources": [
+            "wiki",
+            "hm"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Witnesses describe a silvery thing, two or three cars wide, that came down in a field nearby.",
+          "sources": [
+            "ped"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The number of people who saw it is not certain. Later reports say more than 200.",
+          "sources": [
+            "hm",
+            "grail"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The next day a Melbourne paper, The Age, suggested that it was perhaps a balloon.",
+          "sources": [
+            "enig"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Be quiet",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "Some witnesses say that men in suits or uniforms came and told them not to talk.",
+          "sources": [
+            "cult"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "No document has been shown to confirm this.",
+          "sources": [
+            "hm"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Flight 292",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "In 2014 the researcher Keith Basterfield suggested a runaway balloon from a project called HIBAL. It measured radiation after the British atom bomb tests at Maralinga.",
+          "sources": [
+            "ped",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He pointed to flight number 292, planned for the day before. Its papers are missing.",
+          "sources": [
+            "ped",
+            "hm2"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Another researcher, Bill Chalker, notes that HIBAL was not a secret. Papers were already writing about it.",
+          "sources": [
+            "oz"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A park near the school now has a silver flying saucer for children to play on.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "6 April 1966",
+      "text": "The sighting.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "7 April 1966",
+      "text": "The Age suggests a balloon.",
+      "sources": [
+        "enig"
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "The HIBAL idea is published.",
+      "sources": [
+        "ped"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "hibal",
+      "name": "A HIBAL balloon",
+      "summary": "A large silver balloon with a heavy load drifted off course and came down.",
+      "for": [
+        "The colour fits.",
+        "A launch was planned for the day before."
+      ],
+      "against": [
+        "The papers for that flight are missing.",
+        "Witnesses say that it flew off at great speed."
+      ]
+    },
+    {
+      "id": "ufo",
+      "name": "An unknown craft",
+      "summary": "It was a machine that nobody can name.",
+      "for": [
+        "Many people saw it in daylight."
+      ],
+      "against": [
+        "The accounts differ, and most were collected years later."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "school",
+        "kind": "place",
+        "label": "Westall High School",
+        "note": "Where pupils saw it.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "obj",
+        "kind": "object",
+        "label": "The silver object",
+        "note": "Two or three cars wide.",
+        "sources": [
+          "ped"
+        ]
+      },
+      {
+        "id": "kids",
+        "kind": "person",
+        "label": "The pupils",
+        "note": "Perhaps more than 200 saw it.",
+        "sources": [
+          "grail"
+        ]
+      },
+      {
+        "id": "age",
+        "kind": "document",
+        "label": "The Age",
+        "note": "It said perhaps a balloon.",
+        "sources": [
+          "enig"
+        ]
+      },
+      {
+        "id": "bas",
+        "kind": "person",
+        "label": "Keith Basterfield",
+        "note": "He found the balloon papers.",
+        "sources": [
+          "ped"
+        ]
+      },
+      {
+        "id": "f292",
+        "kind": "document",
+        "label": "Flight 292",
+        "note": "Its papers are missing.",
+        "sources": [
+          "hm2"
+        ]
+      },
+      {
+        "id": "suit",
+        "kind": "person",
+        "label": "Men in suits",
+        "note": "Some say that they came.",
+        "sources": [
+          "cult"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "kids",
+        "to": "obj",
+        "label": "saw",
+        "type": "witness"
+      },
+      {
+        "from": "obj",
+        "to": "school",
+        "label": "came down near",
+        "type": "witness"
+      },
+      {
+        "from": "age",
+        "to": "obj",
+        "label": "reported",
+        "type": "fact"
+      },
+      {
+        "from": "bas",
+        "to": "f292",
+        "label": "pointed to",
+        "type": "fact"
+      },
+      {
+        "from": "f292",
+        "to": "obj",
+        "label": "may have been",
+        "type": "theory"
+      },
+      {
+        "from": "suit",
+        "to": "kids",
+        "label": "are said to have warned",
+        "type": "witness"
+      }
+    ]
+  },
+  "unanswered": [
+    "Where did HIBAL flight 292 land?",
+    "Who were the men in suits, if they came?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Westall UFO",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Westall_UFO"
+    },
+    {
+      "id": "hm",
+      "title": "The Westall UFO",
+      "publisher": "Historic Mysteries",
+      "year": "",
+      "url": "https://www.historicmysteries.com/unexplained-mysteries/westall-ufo/40214/"
+    },
+    {
+      "id": "hm2",
+      "title": "The Westall UFO and HIBAL flight 292",
+      "publisher": "Historic Mysteries",
+      "year": "",
+      "url": "https://www.historicmysteries.com/?p=40214"
+    },
+    {
+      "id": "ped",
+      "title": "The Westall UFO incident",
+      "publisher": "Pedestrian",
+      "year": "",
+      "url": "https://www.pedestrian.tv/news/westall-ufo-incident-aamh"
+    },
+    {
+      "id": "enig",
+      "title": "Westall, with the 1966 newspaper report",
+      "publisher": "Enigma Labs",
+      "year": "",
+      "url": "https://enigmalabs.io/library/18d89d1c-876c-4da8-bc0a-354080fa19cb"
+    },
+    {
+      "id": "cult",
+      "title": "Westall and the radiation balloons",
+      "publisher": "Cult Education Institute",
+      "year": "2014",
+      "url": "https://culteducation.com/group/1208-the-ufo-believers/27602-westall-ufo-incident-was-actually-government-radiation-testing-reports-reveal.html"
+    },
+    {
+      "id": "oz",
+      "title": "Westall '66: UFO or HIBAL? By Bill Chalker",
+      "publisher": "The OZ Files",
+      "year": "2014",
+      "url": "https://theozfiles.blogspot.com/2014/08/westall-66-ufo-or-hibal-answer-is.html"
+    },
+    {
+      "id": "grail",
+      "title": "Westall and Valentich in the news",
+      "publisher": "The Daily Grail",
+      "year": "",
+      "url": "https://dailygrail.com/?p=7321"
+    }
+  ],
+  "images": [],
+  "related": [
+    "frederick-valentich",
+    "rendlesham-forest",
+    "roswell"
+  ]
+}

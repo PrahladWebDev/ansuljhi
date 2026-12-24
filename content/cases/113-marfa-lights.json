@@ -1,0 +1,326 @@
+{
+  "slug": "marfa-lights",
+  "category": "sky",
+  "title": "The dancing lights of Marfa",
+  "titleHi": "मार्फा की रोशनियाँ",
+  "status": "explained",
+  "statusNote": "Tests show that most of them are car headlights. Some people think that a few are not.",
+  "tags": [
+    "usa",
+    "texas",
+    "lights",
+    "desert"
+  ],
+  "place": "Mitchell Flat, near Marfa",
+  "state": "Texas",
+  "country": "United States",
+  "map": {
+    "lat": 30.2752,
+    "lng": -103.883
+  },
+  "year": 1883,
+  "yearLabel": "First reported 1883",
+  "art": "rings",
+  "question": "Are the lights only cars, and what did people see before there were cars?",
+  "summary": "On clear nights small lights float, split and join above the desert outside a Texas town. The town built a place to watch them. Then some students brought a traffic counter.",
+  "sections": [
+    {
+      "heading": "The lights",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "People see round lights in the distance that hover, join, split in two and dart about.",
+          "sources": [
+            "live"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "A young cowboy, Robert Reed Ellison, is said to have seen one in 1883 and taken it for a campfire.",
+          "sources": [
+            "wiki",
+            "live"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "That story was told later by his family. No account written at the time is known.",
+          "sources": [
+            "acad"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The town got public money to build a viewing centre.",
+          "sources": [
+            "tm"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The student test",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In May 2004 physics students from the University of Texas at Dallas filmed the lights from the viewing area. They put a traffic counter on Highway 67 and sent a car down it.",
+          "sources": [
+            "hm",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They found that every light they could reliably see was a car headlight.",
+          "sources": [
+            "hm"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Scientists who watched between 2000 and 2008 agreed. Warm desert air bends the headlights and makes them dance.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What is left",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "James Bunnell, a former NASA engineer, set up cameras for years. He listed 34 sightings from 1945 to 2008 that he counted as real.",
+          "sources": [
+            "wiki",
+            "hsw"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "The oldest reports are from before cars. Campfires, lamps and mirages could explain them, but nobody can test that now.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1883",
+      "text": "Ellison's sighting, by his family's account.",
+      "sources": [
+        "acad"
+      ]
+    },
+    {
+      "date": "2003",
+      "text": "Work begins on a larger viewing centre.",
+      "sources": [
+        "tm"
+      ]
+    },
+    {
+      "date": "May 2004",
+      "text": "The student test.",
+      "sources": [
+        "hm"
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "The last of the longer studies ends.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "cars",
+      "name": "Car headlights",
+      "summary": "Headlights on Highway 67 shine through layers of warm and cool air.",
+      "for": [
+        "The traffic counter and the test car matched the lights.",
+        "The road is far off and hard to notice."
+      ],
+      "against": [
+        "It can't explain 1883."
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "A few real unknowns",
+      "summary": "Most are cars, but some come from gas or electricity in the ground.",
+      "for": [
+        "Bunnell's cameras caught some that he couldn't explain."
+      ],
+      "against": [
+        "No one has shown how the ground could do it."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "light",
+        "kind": "object",
+        "label": "The lights",
+        "note": "They split and join.",
+        "sources": [
+          "live"
+        ]
+      },
+      {
+        "id": "view",
+        "kind": "place",
+        "label": "The viewing centre",
+        "note": "Outside the town.",
+        "sources": [
+          "tm"
+        ],
+        "image": "File:Marfa Lights Viewing Area (52010763011).jpg"
+      },
+      {
+        "id": "ell",
+        "kind": "person",
+        "label": "Robert Reed Ellison",
+        "note": "The cowboy of 1883.",
+        "sources": [
+          "live"
+        ]
+      },
+      {
+        "id": "road",
+        "kind": "place",
+        "label": "Highway 67",
+        "note": "It runs south from Marfa.",
+        "sources": [
+          "hm"
+        ]
+      },
+      {
+        "id": "stu",
+        "kind": "person",
+        "label": "The students",
+        "note": "They tested it in 2004.",
+        "sources": [
+          "hm"
+        ]
+      },
+      {
+        "id": "bun",
+        "kind": "person",
+        "label": "James Bunnell",
+        "note": "He watched for years.",
+        "sources": [
+          "hsw"
+        ]
+      },
+      {
+        "id": "air",
+        "kind": "theory",
+        "label": "Warm desert air",
+        "note": "It bends the light.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "ell",
+        "to": "light",
+        "label": "is said to have seen",
+        "type": "witness"
+      },
+      {
+        "from": "light",
+        "to": "view",
+        "label": "are watched from",
+        "type": "fact"
+      },
+      {
+        "from": "stu",
+        "to": "road",
+        "label": "counted cars on",
+        "type": "fact"
+      },
+      {
+        "from": "road",
+        "to": "light",
+        "label": "is the source of most",
+        "type": "fact"
+      },
+      {
+        "from": "bun",
+        "to": "light",
+        "label": "filmed",
+        "type": "fact"
+      },
+      {
+        "from": "air",
+        "to": "light",
+        "label": "makes a dance of",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "What did people see before 1900?",
+    "Are Bunnell's 34 sightings different?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Marfa lights",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Marfa_lights"
+    },
+    {
+      "id": "live",
+      "title": "What are the Marfa Lights?",
+      "publisher": "Live Science",
+      "year": "",
+      "url": "https://www.livescience.com/37579-what-are-marfa-lights-texas.html"
+    },
+    {
+      "id": "hm",
+      "title": "The Marfa lights",
+      "publisher": "Historic Mysteries",
+      "year": "",
+      "url": "https://www.historicmysteries.com/unexplained-mysteries/marfa-lights/40295/"
+    },
+    {
+      "id": "tm",
+      "title": "The truth is out there",
+      "publisher": "Texas Monthly",
+      "year": "",
+      "url": "https://www.texasmonthly.com/articles/the-truth-is-out-there"
+    },
+    {
+      "id": "acad",
+      "title": "The Marfa lights: examining the photographic evidence",
+      "publisher": "Academia.edu",
+      "year": "",
+      "url": "https://www.academia.edu/43589341"
+    },
+    {
+      "id": "hsw",
+      "title": "Do Marfa lights come from UFOs, cars, the military or ghosts?",
+      "publisher": "HowStuffWorks",
+      "year": "",
+      "url": "https://science.howstuffworks.com/science-vs-myth/unexplained-phenomena/marfa-lights.htm"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Marfa Lights Viewing Area (52010763011).jpg",
+      "caption": "The viewing centre outside Marfa",
+      "alt": "Round sand-coloured building and a low stone wall in a dry plain under a blue sky"
+    }
+  ],
+  "related": [
+    "hessdalen-lights",
+    "chir-batti",
+    "aleya-lights"
+  ]
+}

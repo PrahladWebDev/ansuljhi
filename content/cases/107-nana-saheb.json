@@ -1,0 +1,379 @@
+{
+  "slug": "nana-saheb",
+  "category": "unsolved",
+  "title": "Where did Nana Saheb go?",
+  "titleHi": "नाना साहेब कहाँ गए",
+  "status": "open",
+  "statusNote": "His last certain letter is from 1859. At least four different deaths have been claimed.",
+  "tags": [
+    "1857",
+    "kanpur",
+    "nepal",
+    "maratha"
+  ],
+  "place": "Bithoor, near Kanpur",
+  "state": "Uttar Pradesh",
+  "country": "India",
+  "map": {
+    "lat": 26.612,
+    "lng": 80.272
+  },
+  "year": 1859,
+  "yearLabel": "After 1859",
+  "art": "peak",
+  "question": "How did the most wanted man of 1857 end his life?",
+  "summary": "The British offered one lakh rupees for him and never got him. He crossed into Nepal and wrote one last letter. After that there is a tiger, a fever, and two old holy men who may have been him.",
+  "sections": [
+    {
+      "heading": "The rebel",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Nana Saheb was the adopted son of the last Peshwa, Baji Rao II. The East India Company refused him the Peshwa's pension.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 1857 he led the siege of the British at Kanpur. After they gave up, men, women and children were killed at the river and later at Bibighar. How far he ordered it is still argued.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "When the British took Kanpur back, he disappeared. They offered 100,000 rupees for him.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Over the river",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "At the end of 1858 he is understood to have crossed into Nepal with his brother Bala.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The last letter known to be his, with his own seal, is dated 13 May 1859.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Too many deaths",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "Some government records say that a tiger killed him during a hunt on 24 September 1859.",
+          "sources": [
+            "wiki",
+            "react"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "The British in Kathmandu were told that he died of malaria on 24 September 1860.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "A man questioned by the British said that he met him in Nepal in 1861.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Letters and a diary found in Sihor, Gujarat, in the 1970s say that he lived there as a holy man and died in 1903.",
+          "sources": [
+            "wiki",
+            "react2"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "A book about a Maharashtrian saint says that he lived at Naimisharanya until 1906.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The false Nanas",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "For decades people were arrested on suspicion of being him, more than twenty in all.",
+          "sources": [
+            "pro"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 1895 an officer arrested a wandering sadhu who said that he was Nana. He was told to let the man go at once.",
+          "sources": [
+            "pro"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "June 1857",
+      "text": "The siege of Kanpur.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "December 1858",
+      "text": "He crosses into Nepal.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "13 May 1859",
+      "text": "His last confirmed letter.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1895",
+      "text": "An officer arrests another man who claims to be him.",
+      "sources": [
+        "pro"
+      ]
+    },
+    {
+      "date": "1970s",
+      "text": "The Sihor papers are found.",
+      "sources": [
+        "react"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "nepal",
+      "name": "He died in Nepal",
+      "summary": "Fever or a tiger killed him within a year or two.",
+      "for": [
+        "Reports of his death reached the British from Nepal.",
+        "His own officer said at his trial that he saw the cremation."
+      ],
+      "against": [
+        "The dates and causes don't match."
+      ]
+    },
+    {
+      "id": "sihor",
+      "name": "He lived in Gujarat",
+      "summary": "He became a holy man in Sihor and died in 1903.",
+      "for": [
+        "There are letters and a diary.",
+        "A former director of the National Museum accepted them in 1992."
+      ],
+      "against": [
+        "The papers have no official recognition."
+      ]
+    },
+    {
+      "id": "naimi",
+      "name": "He lived at Naimisharanya",
+      "summary": "He spent his old age there under a saint's care.",
+      "for": [
+        "A book gives details of his last days."
+      ],
+      "against": [
+        "Nothing outside the book supports it."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "nana",
+        "kind": "person",
+        "label": "Nana Saheb",
+        "note": "Adopted son of the last Peshwa.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Nana Sahib with his escort.jpg"
+      },
+      {
+        "id": "kan",
+        "kind": "place",
+        "label": "Kanpur",
+        "note": "The siege of 1857.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "let",
+        "kind": "document",
+        "label": "The last letter",
+        "note": "13 May 1859, with his seal.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "nep",
+        "kind": "place",
+        "label": "Nepal",
+        "note": "Where he went in hiding.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "tig",
+        "kind": "theory",
+        "label": "The tiger",
+        "note": "One of the stories of his death.",
+        "sources": []
+      },
+      {
+        "id": "diary",
+        "kind": "document",
+        "label": "The Sihor diary",
+        "note": "It says 1903.",
+        "sources": [
+          "react2"
+        ]
+      },
+      {
+        "id": "sad",
+        "kind": "person",
+        "label": "The sadhu of 1895",
+        "note": "He said that he was Nana.",
+        "sources": [
+          "pro"
+        ]
+      },
+      {
+        "id": "rew",
+        "kind": "document",
+        "label": "The reward",
+        "note": "One lakh rupees.",
+        "sources": [
+          "wiki"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "nana",
+        "to": "kan",
+        "label": "led the siege of",
+        "type": "fact"
+      },
+      {
+        "from": "rew",
+        "to": "nana",
+        "label": "was offered for",
+        "type": "fact"
+      },
+      {
+        "from": "nana",
+        "to": "nep",
+        "label": "crossed into",
+        "type": "fact"
+      },
+      {
+        "from": "nana",
+        "to": "let",
+        "label": "wrote",
+        "type": "fact"
+      },
+      {
+        "from": "let",
+        "to": "nep",
+        "label": "was sent from",
+        "type": "fact"
+      },
+      {
+        "from": "tig",
+        "to": "nep",
+        "label": "is a story from",
+        "type": "witness"
+      },
+      {
+        "from": "diary",
+        "to": "nana",
+        "label": "says it knew",
+        "type": "witness"
+      },
+      {
+        "from": "sad",
+        "to": "nana",
+        "label": "claimed to be",
+        "type": "witness"
+      }
+    ]
+  },
+  "unanswered": [
+    "Where is he buried or cremated?",
+    "Are the Sihor papers real?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Nana Saheb Peshwa II",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Nana_Saheb_Peshwa_II"
+    },
+    {
+      "id": "react",
+      "title": "Lost history: what happened to Nana Saheb?",
+      "publisher": "Reaction",
+      "year": "",
+      "url": "https://reaction.life/lost-history-what-happened-to-nana-saheb-the-indian-prince-who-defied-the-british-empire"
+    },
+    {
+      "id": "react2",
+      "title": "Lost history: the Sihor diary",
+      "publisher": "Reaction",
+      "year": "",
+      "url": "https://www.reaction.life/p/lost-history-what-happened-to-nana-saheb-the-indian-prince-who-defied-the-british-empire"
+    },
+    {
+      "id": "pro",
+      "title": "Nana Sahib in British culture and memory",
+      "publisher": "The Historical Journal, on ProQuest",
+      "year": "",
+      "url": "https://www.proquest.com/docview/1679944366"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Nana Sahib with his escort.jpg",
+      "caption": "Nana Saheb with his escort, in an old British print",
+      "alt": "Engraving of a man riding in a covered seat on a decorated elephant, with armed horsemen around him"
+    }
+  ],
+  "related": [
+    "netaji-bose",
+    "bhawal-sannyasi",
+    "princes-in-the-tower"
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "slug": "plain-of-jars",
+  "category": "ancient",
+  "title": "The Plain of Jars",
+  "titleHi": "पत्थर के घड़ों का मैदान",
+  "status": "disputed",
+  "statusNote": "They have to do with burials. How the jars themselves were used is not settled.",
+  "tags": [
+    "laos",
+    "stone",
+    "burial",
+    "megalith"
+  ],
+  "place": "Xieng Khouang plateau",
+  "state": "Xieng Khouang",
+  "country": "Laos",
+  "map": {
+    "lat": 19.4311,
+    "lng": 103.1525
+  },
+  "year": -1000,
+  "yearLabel": "From 1240 to 660 BCE",
+  "art": "ruins",
+  "question": "What were two thousand stone jars for?",
+  "summary": "Thousands of stone jars, some taller than a man, stand in groups on the hills of Laos. Nobody is sure what they held. The ground around them is full of graves.",
+  "sections": [
+    {
+      "heading": "The jars",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "More than 2,000 jars are spread over at least 120 sites. They are one to three metres high.",
+          "sources": [
+            "pur",
+            "phys"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The largest weighs about 30 tonnes.",
+          "sources": [
+            "pur"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "At the best-known site, the stone was probably brought from a quarry about eight kilometres away.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The graves",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The French researcher Madeleine Colani studied them in the 1930s. She concluded that they were part of burials.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Digs since then have found human remains, grave goods and buried pots around the jars.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Large stones on the ground mark burial pots below.",
+          "sources": [
+            "melb"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A new date",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 2021 scientists tested the soil under some jars. It last saw sunlight between 1240 and 660 BCE.",
+          "sources": [
+            "melb",
+            "plos"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Many of the burials are much later, from the 9th to 13th century CE. People came back to the place for a very long time.",
+          "sources": [
+            "past"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The area was heavily bombed in the 1960s. Unexploded bombs still make parts of it dangerous.",
+          "sources": [
+            "think"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1240 to 660 BCE",
+      "text": "Some of the jars are put in place.",
+      "sources": [
+        "melb"
+      ]
+    },
+    {
+      "date": "9th to 13th century CE",
+      "text": "People bury their dead among them.",
+      "sources": [
+        "past"
+      ]
+    },
+    {
+      "date": "1930s",
+      "text": "Colani studies the sites.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "The new dates are published.",
+      "sources": [
+        "plos"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "body",
+      "name": "For the dead",
+      "summary": "A body lay in the jar first, and the bones were buried later.",
+      "for": [
+        "There are graves all around.",
+        "Some jars held human remains."
+      ],
+      "against": [
+        "It has not been shown for most of the jars."
+      ]
+    },
+    {
+      "id": "mark",
+      "name": "To mark a holy place",
+      "summary": "The jars were signs, not containers.",
+      "for": [
+        "People came back to bury their dead here for centuries."
+      ],
+      "against": [
+        "It doesn't explain why they were hollowed out."
+      ]
+    },
+    {
+      "id": "rain",
+      "name": "To catch rain",
+      "summary": "Travellers used them for water in the dry season.",
+      "for": [
+        "They are open at the top."
+      ],
+      "against": [
+        "The graves don't fit this well."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "jar",
+        "kind": "object",
+        "label": "The jars",
+        "note": "One to three metres high.",
+        "sources": [
+          "phys"
+        ],
+        "image": "File:The Plain of Jars at Dawn.jpg"
+      },
+      {
+        "id": "site",
+        "kind": "place",
+        "label": "The plateau",
+        "note": "Northern Laos.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "col",
+        "kind": "person",
+        "label": "Madeleine Colani",
+        "note": "She linked them to burials.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "quar",
+        "kind": "place",
+        "label": "The quarry",
+        "note": "About eight kilometres away.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "pot",
+        "kind": "object",
+        "label": "Buried pots",
+        "note": "Some held bones.",
+        "sources": [
+          "melb"
+        ]
+      },
+      {
+        "id": "date",
+        "kind": "document",
+        "label": "The 2021 study",
+        "note": "1240 to 660 BCE.",
+        "sources": [
+          "plos"
+        ]
+      },
+      {
+        "id": "body",
+        "kind": "theory",
+        "label": "First graves",
+        "note": "One idea for their use.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "jar",
+        "to": "site",
+        "label": "stand on",
+        "type": "fact"
+      },
+      {
+        "from": "jar",
+        "to": "quar",
+        "label": "were cut at",
+        "type": "fact"
+      },
+      {
+        "from": "col",
+        "to": "jar",
+        "label": "studied",
+        "type": "fact"
+      },
+      {
+        "from": "pot",
+        "to": "jar",
+        "label": "were found near",
+        "type": "fact"
+      },
+      {
+        "from": "date",
+        "to": "jar",
+        "label": "gives an age for",
+        "type": "fact"
+      },
+      {
+        "from": "body",
+        "to": "jar",
+        "label": "may explain",
+        "type": "theory"
+      },
+      {
+        "from": "pot",
+        "to": "body",
+        "label": "supports",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "Who made the jars?",
+    "How did they move 30 tonnes?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Plain of Jars",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Plain_of_Jars"
+    },
+    {
+      "id": "plos",
+      "title": "Dating the megalithic culture of Laos",
+      "publisher": "PLOS ONE",
+      "year": "2021",
+      "url": "https://doi.org/10.1371/journal.pone.0247167"
+    },
+    {
+      "id": "melb",
+      "title": "Researchers solve more of the mystery of Laos megalithic jars",
+      "publisher": "University of Melbourne",
+      "year": "2021",
+      "url": "https://www.unimelb.edu.au/newsroom/news/2021/march/researchers-solve-more-of-the-mystery-of-laos-megalithic-jars"
+    },
+    {
+      "id": "pur",
+      "title": "Saving the secrets of the jars of Laos",
+      "publisher": "Pursuit, University of Melbourne",
+      "year": "2021",
+      "url": "https://pursuit.unimelb.edu.au/articles/laos-jars-are-slowly-revealing-their-secrets"
+    },
+    {
+      "id": "phys",
+      "title": "Researchers solve more of the mystery of the jars",
+      "publisher": "Phys.org",
+      "year": "2021",
+      "url": "https://phys.org/news/2021-03-mystery-laos-megalithic-jars.pdf"
+    },
+    {
+      "id": "past",
+      "title": "Dating the Plain of Jars",
+      "publisher": "The Past",
+      "year": "2021",
+      "url": "https://the-past.com/world-archaeology/108/news/dating-the-plain-of-jars/"
+    },
+    {
+      "id": "think",
+      "title": "The Plain of Jars",
+      "publisher": "Big Think",
+      "year": "",
+      "url": "https://bigthink.com/surprising-science/plain-of-jars?rebelltitem=2"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:The Plain of Jars at Dawn.jpg",
+      "caption": "The jars at dawn",
+      "alt": "Large hollow stone jars on wet green grass in thick mist"
+    }
+  ],
+  "related": [
+    "stonehenge",
+    "gobekli-tepe",
+    "easter-island-moai"
+  ]
+}

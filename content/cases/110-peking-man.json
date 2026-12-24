@@ -1,0 +1,381 @@
+{
+  "slug": "peking-man",
+  "category": "unsolved",
+  "title": "The lost bones of Peking Man",
+  "titleHi": "पेकिंग मानव की गुम हड्डियाँ",
+  "status": "open",
+  "statusNote": "The bones were packed for America in 1941 and never seen again. Only casts are left.",
+  "tags": [
+    "china",
+    "fossils",
+    "war",
+    "1940s"
+  ],
+  "place": "Camp Holcomb, Qinhuangdao",
+  "state": "Hebei",
+  "country": "China",
+  "map": {
+    "lat": 39.8999,
+    "lng": 119.5476
+  },
+  "year": 1941,
+  "yearLabel": "December 1941",
+  "art": "peak",
+  "question": "Where are the two boxes?",
+  "summary": "They were among the most important human fossils ever found. To keep them safe from war, they were packed into two military footlockers and sent to a ship. The ship never came, and the boxes were lost within days.",
+  "sections": [
+    {
+      "heading": "The find",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The bones came from a cave at Zhoukoudian, about 50 kilometres from Beijing. The first tooth was found in 1921.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They belong to Homo erectus, an early kind of human.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The lost boxes held remains of about 40 people.",
+          "sources": [
+            "sajs"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "December 1941",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The bones were packed into two large wooden footlockers and handed to the US Marines.",
+          "sources": [
+            "sajs2",
+            "sciam"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Witnesses say that the boxes went by train to Camp Holcomb, a Marine base on the coast.",
+          "sources": [
+            "shi"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The ship sent to collect them, the President Harrison, ran aground while Japanese warships chased it. It never arrived.",
+          "sources": [
+            "sajs2"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The camp surrendered to the Japanese on 8 December. The boxes were not seen again.",
+          "sources": [
+            "camp"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A marine's memory",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "Richard Bowen, a US Marine, said that he found a box of bones while digging a hole at the same camp in 1947.",
+          "sources": [
+            "sciam",
+            "shi"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Researchers went to the place years later. It was under a car park and warehouses.",
+          "sources": [
+            "artnet"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Casts of the bones had already been sent to America, so scientists can still study their shape.",
+          "sources": [
+            "psy"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1921",
+      "text": "The first tooth is found.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "4 December 1941",
+      "text": "Two Marines are said to move the boxes by train.",
+      "sources": [
+        "sajs2"
+      ]
+    },
+    {
+      "date": "8 December 1941",
+      "text": "Camp Holcomb surrenders.",
+      "sources": [
+        "camp"
+      ]
+    },
+    {
+      "date": "1947",
+      "text": "Bowen digs up a box of bones.",
+      "sources": [
+        "sciam"
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "A local search committee is set up.",
+      "sources": [
+        "smith"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "bury",
+      "name": "Buried at the camp",
+      "summary": "The marines hid the boxes in the ground.",
+      "for": [
+        "Most accounts say that the boxes reached the camp.",
+        "Bowen's memory fits."
+      ],
+      "against": [
+        "The place is built over and has not been dug."
+      ]
+    },
+    {
+      "id": "sea",
+      "name": "Lost at sea",
+      "summary": "The Japanese took them, and the ship sank.",
+      "for": [
+        "The ship Awa Maru is often named."
+      ],
+      "against": [
+        "No list of its cargo has been shown to include them."
+      ]
+    },
+    {
+      "id": "gone",
+      "name": "Thrown away",
+      "summary": "Soldiers who didn't know what they were broke or dumped them.",
+      "for": [
+        "The camp was looted in the first days of war."
+      ],
+      "against": [
+        "No one ever said that they did it."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "bone",
+        "kind": "object",
+        "label": "The fossils",
+        "note": "Now known only from casts.",
+        "sources": [
+          "sajs2"
+        ],
+        "image": "File:Homo erectus Peking man skull.jpg"
+      },
+      {
+        "id": "cave",
+        "kind": "place",
+        "label": "Zhoukoudian",
+        "note": "The cave near Beijing.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "box",
+        "kind": "object",
+        "label": "Two footlockers",
+        "note": "Packed in 1941.",
+        "sources": [
+          "sajs2"
+        ]
+      },
+      {
+        "id": "camp",
+        "kind": "place",
+        "label": "Camp Holcomb",
+        "note": "The last likely stop.",
+        "sources": [
+          "camp"
+        ]
+      },
+      {
+        "id": "ship",
+        "kind": "object",
+        "label": "President Harrison",
+        "note": "The ship that never came.",
+        "sources": [
+          "sajs2"
+        ]
+      },
+      {
+        "id": "bow",
+        "kind": "person",
+        "label": "Richard Bowen",
+        "note": "He found bones in 1947.",
+        "sources": [
+          "sciam"
+        ]
+      },
+      {
+        "id": "park",
+        "kind": "place",
+        "label": "A car park",
+        "note": "It covers the place now.",
+        "sources": [
+          "artnet"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "bone",
+        "to": "cave",
+        "label": "came from",
+        "type": "fact"
+      },
+      {
+        "from": "bone",
+        "to": "box",
+        "label": "were packed in",
+        "type": "fact"
+      },
+      {
+        "from": "box",
+        "to": "camp",
+        "label": "were sent to",
+        "type": "witness"
+      },
+      {
+        "from": "ship",
+        "to": "box",
+        "label": "was meant to carry",
+        "type": "fact"
+      },
+      {
+        "from": "bow",
+        "to": "camp",
+        "label": "dug a hole at",
+        "type": "fact"
+      },
+      {
+        "from": "park",
+        "to": "camp",
+        "label": "now covers",
+        "type": "fact"
+      },
+      {
+        "from": "bow",
+        "to": "box",
+        "label": "may have found",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Did the boxes reach the camp?",
+    "What did Bowen find?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Peking Man",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Peking_Man"
+    },
+    {
+      "id": "sciam",
+      "title": "Report from former US Marine hints at whereabouts of long-lost Peking Man fossils",
+      "publisher": "Scientific American",
+      "year": "2012",
+      "url": "https://www.scientificamerican.com/blog/observations/report-from-former-u-s-marine-hints-at-whereabouts-of-long-lost-peking-man-fossils/"
+    },
+    {
+      "id": "sajs",
+      "title": "The search for the Peking Man fossils",
+      "publisher": "South African Journal of Science",
+      "year": "2012",
+      "url": "https://sajs.co.za/article/view/9878/12918"
+    },
+    {
+      "id": "sajs2",
+      "title": "The loss of the Peking Man fossils in 1941",
+      "publisher": "South African Journal of Science",
+      "year": "2012",
+      "url": "https://sajs.co.za/article/view/9878/12919"
+    },
+    {
+      "id": "shi",
+      "title": "Parking lot or Peking lot?",
+      "publisher": "Science History Institute",
+      "year": "",
+      "url": "https://sciencehistory.org/stories/disappearing-pod/parking-lot-or-peking-lot/"
+    },
+    {
+      "id": "camp",
+      "title": "Camp Holcomb",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Camp_Holcomb"
+    },
+    {
+      "id": "artnet",
+      "title": "The hunt: Peking Man",
+      "publisher": "Artnet News",
+      "year": "",
+      "url": "https://news.artnet.com/art-world/the-hunt-peking-man-fossils-2514199"
+    },
+    {
+      "id": "smith",
+      "title": "The mystery of the missing hominid fossils",
+      "publisher": "Smithsonian Magazine",
+      "year": "",
+      "url": "https://www.smithsonianmag.com/science-nature/the-mystery-of-the-missing-hominid-fossils-1985559/"
+    },
+    {
+      "id": "psy",
+      "title": "What is the second greatest mystery in anthropology?",
+      "publisher": "Psychology Today",
+      "year": "2019",
+      "url": "https://www.psychologytoday.com/gb/blog/how-think-neandertal/201912/what-is-the-second-greatest-mystery-in-anthropology"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Homo erectus Peking man skull.jpg",
+      "caption": "A cast of a Peking Man skullcap in a Swedish museum. The label says that it is a copy.",
+      "alt": "Brown skullcap with a heavy brow ridge on a metal stand above a printed museum label"
+    }
+  ],
+  "related": [
+    "mona-lisa-theft",
+    "roopkund",
+    "somerton-man"
+  ]
+}

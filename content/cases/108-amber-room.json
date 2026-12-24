@@ -1,0 +1,357 @@
+{
+  "slug": "amber-room",
+  "category": "unsolved",
+  "title": "The Amber Room that vanished",
+  "titleHi": "गुम हुआ एम्बर रूम",
+  "status": "open",
+  "statusNote": "Most evidence says that it burned in 1945. No one has proved it.",
+  "tags": [
+    "russia",
+    "war",
+    "treasure",
+    "1940s"
+  ],
+  "place": "Königsberg Castle, now Kaliningrad",
+  "state": "Kaliningrad",
+  "country": "Russia",
+  "map": {
+    "lat": 54.71,
+    "lng": 20.51
+  },
+  "year": 1945,
+  "yearLabel": "Last seen 1944 to 1945",
+  "art": "ruins",
+  "question": "Did the Amber Room burn, or is it still in its crates?",
+  "summary": "A whole room made of amber and gold was taken from a Russian palace in 36 hours. It was shown off in a German castle, packed into crates, and then lost as the city fell.",
+  "sections": [
+    {
+      "heading": "The room",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "It was begun in Prussia in 1701. In 1716 the king gave it to Peter the Great of Russia.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In the Catherine Palace near Saint Petersburg it grew to more than 55 square metres, with over six tonnes of amber.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 1941 German soldiers took it apart in about 36 hours and sent it to Königsberg Castle.",
+          "sources": [
+            "hc"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The last days",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Alfred Rohde, who ran the city's art collections, put it back together there. In early 1944 it was packed into crates.",
+          "sources": [
+            "wiki",
+            "hn"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The city was bombed in August 1944 and taken by the Red Army in April 1945.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Rohde told his chief that the panels had been saved. A few weeks earlier he had told a family friend that they were destroyed.",
+          "sources": [
+            "atlas"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He died in December 1945. The Soviets later pulled the castle down.",
+          "sources": [
+            "hn"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The search",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 2004 two British journalists concluded that it had most likely burned with the castle.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "In 2020 divers found the wreck of the Karlsruhe, a ship that left the city in 1945. It did not hold the room.",
+          "sources": [
+            "hist"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A copy took more than 20 years to make. It opened in the Catherine Palace in 2003.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1716",
+      "text": "The room is given to Peter the Great.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1941",
+      "text": "It is taken to Königsberg.",
+      "sources": [
+        "hc"
+      ]
+    },
+    {
+      "date": "Early 1944",
+      "text": "It is packed into crates.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "April 1945",
+      "text": "The city falls.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2003",
+      "text": "The copy opens.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "The Karlsruhe wreck is found.",
+      "sources": [
+        "hist"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "burn",
+      "name": "It burned in the castle",
+      "summary": "Fire destroyed the crates in 1945.",
+      "for": [
+        "The castle burned, and amber burns easily.",
+        "It was the last place where it was seen."
+      ],
+      "against": [
+        "No one has found clear remains."
+      ]
+    },
+    {
+      "id": "ship",
+      "name": "It went down with a ship",
+      "summary": "It was loaded on a ship that was sunk.",
+      "for": [
+        "Ships did carry goods out of the city in 1945."
+      ],
+      "against": [
+        "The best-known wreck did not have it."
+      ]
+    },
+    {
+      "id": "hide",
+      "name": "It is hidden",
+      "summary": "It lies in a mine, a bunker or a lake.",
+      "for": [
+        "Rohde once said that it was safe."
+      ],
+      "against": [
+        "Many places have been searched and nothing was found."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "room",
+        "kind": "object",
+        "label": "The Amber Room",
+        "note": "Amber, gold leaf and mirrors.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Andrey Zeest - Amber Room (autochrome).jpg"
+      },
+      {
+        "id": "pal",
+        "kind": "place",
+        "label": "The Catherine Palace",
+        "note": "Its home for almost 200 years.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "cas",
+        "kind": "place",
+        "label": "Königsberg Castle",
+        "note": "The last place it was seen.",
+        "sources": [
+          "hn"
+        ]
+      },
+      {
+        "id": "roh",
+        "kind": "person",
+        "label": "Alfred Rohde",
+        "note": "He told two different stories.",
+        "sources": [
+          "atlas"
+        ]
+      },
+      {
+        "id": "crate",
+        "kind": "object",
+        "label": "The crates",
+        "note": "Packed in early 1944.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "ship",
+        "kind": "object",
+        "label": "The Karlsruhe",
+        "note": "A wreck found in 2020.",
+        "sources": [
+          "hist"
+        ]
+      },
+      {
+        "id": "fire",
+        "kind": "theory",
+        "label": "Fire",
+        "note": "The likeliest end.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "room",
+        "to": "pal",
+        "label": "was taken from",
+        "type": "fact"
+      },
+      {
+        "from": "room",
+        "to": "cas",
+        "label": "was shown in",
+        "type": "fact"
+      },
+      {
+        "from": "roh",
+        "to": "crate",
+        "label": "looked after",
+        "type": "fact"
+      },
+      {
+        "from": "room",
+        "to": "crate",
+        "label": "was packed in",
+        "type": "fact"
+      },
+      {
+        "from": "ship",
+        "to": "cas",
+        "label": "left the city of",
+        "type": "fact"
+      },
+      {
+        "from": "ship",
+        "to": "crate",
+        "label": "did not hold",
+        "type": "fact"
+      },
+      {
+        "from": "fire",
+        "to": "crate",
+        "label": "probably destroyed",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Why did Rohde tell two stories?",
+    "Did any panel survive?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Amber Room",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Amber_Room"
+    },
+    {
+      "id": "hist",
+      "title": "The mystery of the Amber Room",
+      "publisher": "History",
+      "year": "",
+      "url": "https://www.history.com/articles/amber-room-mystery"
+    },
+    {
+      "id": "hn",
+      "title": "The Amber Room",
+      "publisher": "HistoryNet",
+      "year": "",
+      "url": "https://www.historynet.com/amber-room-russia.htm"
+    },
+    {
+      "id": "hc",
+      "title": "The Amber Room, lost treasure",
+      "publisher": "History Collection",
+      "year": "",
+      "url": "https://historycollection.com/amber-room-lost-treasure-nazi-looting-mystery/"
+    },
+    {
+      "id": "atlas",
+      "title": "The Amber Room mystery",
+      "publisher": "Atlas Obscura",
+      "year": "",
+      "url": "https://assets.atlasobscura.com/articles/amber-room-mystery-russia-nazis"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Andrey Zeest - Amber Room (autochrome).jpg",
+      "caption": "The real Amber Room, in an early colour photograph",
+      "alt": "Corner of a grand room with walls of glowing yellow and brown amber panels and gold frames"
+    }
+  ],
+  "related": [
+    "gardner-museum-theft",
+    "irish-crown-jewels",
+    "padmanabhaswamy-vault"
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "slug": "unakoti",
+  "category": "ancient",
+  "title": "Unakoti, one less than a crore",
+  "titleHi": "उनाकोटि",
+  "status": "open",
+  "statusNote": "The carvings are dated by their style. Nobody knows for certain who ordered them.",
+  "tags": [
+    "tripura",
+    "shiva",
+    "rock carving",
+    "forest"
+  ],
+  "place": "Unakoti, near Kailashahar",
+  "state": "Tripura",
+  "country": "India",
+  "map": {
+    "lat": 24.3167,
+    "lng": 92.0667
+  },
+  "year": 800,
+  "yearLabel": "7th to 9th century",
+  "art": "ruins",
+  "question": "Who carved these giant faces into a hill in Tripura?",
+  "summary": "Huge stone faces look out of a green hillside in the far north-east of India. Legend says that they were gods who overslept. No king's name is cut into the rock to say who made them.",
+  "sections": [
+    {
+      "heading": "The faces",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The largest is a head of Shiva about 30 feet high. It is called Unakotiswara Kal Bhairava.",
+          "sources": [
+            "better",
+            "trip"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "There are two kinds of work here. Some figures are cut into the rock face, and others are separate stone images.",
+          "sources": [
+            "trip"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "There are giant figures of Ganesha too.",
+          "sources": [
+            "inc"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The legends",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "Shiva was going to Kashi with one crore gods. They stopped here for the night, and he told them to wake before sunrise. Only he woke, so he left them as stone. That is one less than a crore.",
+          "sources": [
+            "inc",
+            "acm"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "In another story a potter called Kallu Kumhar had to make one crore images of Shiva in one night. At dawn he was one short.",
+          "sources": [
+            "trip"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What is known",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "From their style the carvings are placed in the 7th to 9th century.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The Archaeological Survey of India puts the site in the 8th or 9th century.",
+          "sources": [
+            "atlas"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The only inscription is on another image. It is from the 11th or 12th century and names one Sri Jayadeva, who was probably a pilgrim.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Nobody has counted the images.",
+          "sources": [
+            "lhi"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The site went on India's list for UNESCO in 2022.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "7th to 9th century",
+      "text": "The rock carvings are made, going by their style.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "11th or 12th century",
+      "text": "A visitor leaves an inscription.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "The site joins the UNESCO Tentative List.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "king",
+      "name": "The work of a dynasty",
+      "summary": "A line of kings in Bengal paid for it.",
+      "for": [
+        "Work on this scale needed money and many hands.",
+        "One account names the Deva rulers of the region."
+      ],
+      "against": [
+        "No inscription names a king."
+      ]
+    },
+    {
+      "id": "local",
+      "name": "Carved by local people",
+      "summary": "Hill people and pilgrims made it over many years.",
+      "for": [
+        "The faces have a style of their own.",
+        "The place has long been holy to people here."
+      ],
+      "against": [
+        "No record says so."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "face",
+        "kind": "object",
+        "label": "The head of Shiva",
+        "note": "About 30 feet high.",
+        "sources": [
+          "better"
+        ],
+        "image": "File:Shiva's Head, Unakoti, Tripura.jpg"
+      },
+      {
+        "id": "hill",
+        "kind": "place",
+        "label": "Unakoti hill",
+        "note": "In north Tripura.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "kal",
+        "kind": "person",
+        "label": "Kallu Kumhar",
+        "note": "The potter in the legend.",
+        "sources": [
+          "trip"
+        ]
+      },
+      {
+        "id": "gods",
+        "kind": "theory",
+        "label": "The sleeping gods",
+        "note": "One less than a crore.",
+        "sources": []
+      },
+      {
+        "id": "ins",
+        "kind": "document",
+        "label": "The inscription",
+        "note": "It names Sri Jayadeva.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "asi",
+        "kind": "document",
+        "label": "The ASI's date",
+        "note": "8th or 9th century.",
+        "sources": [
+          "atlas"
+        ]
+      },
+      {
+        "id": "king",
+        "kind": "theory",
+        "label": "A lost patron",
+        "note": "No name is carved.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "face",
+        "to": "hill",
+        "label": "is cut into",
+        "type": "fact"
+      },
+      {
+        "from": "kal",
+        "to": "face",
+        "label": "carved, in one legend",
+        "type": "witness"
+      },
+      {
+        "from": "gods",
+        "to": "hill",
+        "label": "turned to stone on",
+        "type": "witness"
+      },
+      {
+        "from": "ins",
+        "to": "hill",
+        "label": "was found on",
+        "type": "fact"
+      },
+      {
+        "from": "asi",
+        "to": "face",
+        "label": "gives an age for",
+        "type": "fact"
+      },
+      {
+        "from": "king",
+        "to": "face",
+        "label": "may have paid for",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "Who paid for the work?",
+    "Why here, so far from any known capital?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Unakoti",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Unakoti"
+    },
+    {
+      "id": "inc",
+      "title": "Rock-cut heritage of Unakoti",
+      "publisher": "Incredible India",
+      "year": "",
+      "url": "https://www.incredibleindia.gov.in/en/tripura/unakoti/rock-cut-heritage"
+    },
+    {
+      "id": "trip",
+      "title": "Unakoti",
+      "publisher": "Tripura Tourism",
+      "year": "",
+      "url": "https://tripuratourism.gov.in/images/documents/1731058221.pdf"
+    },
+    {
+      "id": "better",
+      "title": "The forested wonder of Unakoti",
+      "publisher": "The Better India",
+      "year": "",
+      "url": "https://thebetterindia.com/129078/forested-wonder-unakoti-tripuras-best-kept-travel-secret/amp"
+    },
+    {
+      "id": "atlas",
+      "title": "Unakoti, India's hill face wonder",
+      "publisher": "WorldAtlas",
+      "year": "",
+      "url": "https://worldatlas.com/news/unakoti-india-s-hill-face-wonder-demands-immediate-protection.html"
+    },
+    {
+      "id": "lhi",
+      "title": "The mystery of Unakoti",
+      "publisher": "Live History India",
+      "year": "",
+      "url": "https://livehistoryindia.com/story/undefined/the-mystery-of-unakoti-2"
+    },
+    {
+      "id": "acm",
+      "title": "Unakoti Hill: the lost hill of faces",
+      "publisher": "Amar Chitra Katha",
+      "year": "",
+      "url": "https://www.amarchitrakatha.com/?p=17755"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Shiva's Head, Unakoti, Tripura.jpg",
+      "caption": "The great head of Shiva at Unakoti",
+      "alt": "Giant stone face with a crown and large round earrings carved into a rocky green hillside"
+    }
+  ],
+  "related": [
+    "kailasa-temple",
+    "lepakshi-pillar",
+    "easter-island-moai"
+  ]
+}

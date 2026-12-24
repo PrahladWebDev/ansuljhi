@@ -1,0 +1,323 @@
+{
+  "slug": "borley-rectory",
+  "category": "paranormal",
+  "title": "Borley Rectory, England's most haunted",
+  "titleHi": "बोर्ली रेक्टरी",
+  "status": "disputed",
+  "statusNote": "A long study found natural causes, tricks and exaggeration. Some still believe in the nun.",
+  "tags": [
+    "england",
+    "ghost",
+    "nun",
+    "1930s"
+  ],
+  "place": "Borley, Essex",
+  "state": "England",
+  "country": "United Kingdom",
+  "map": {
+    "lat": 52.0546,
+    "lng": 0.6942
+  },
+  "year": 1929,
+  "yearLabel": "1862 to 1944",
+  "art": "ruins",
+  "question": "Was the house haunted, or was it Harry Price?",
+  "summary": "A nun on the lawn, a phantom coach, footsteps in empty rooms. A famous ghost hunter made this house known to everyone. After he died, his own colleagues took his story apart.",
+  "sections": [
+    {
+      "heading": "The house",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The rectory was built in 1862 for the parish priest and his family.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "People spoke of footsteps, a phantom coach and a nun long before the ghost hunters came.",
+          "sources": [
+            "psi"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "The legend said that a monk and a nun had tried to run away together, and that the monk was beheaded.",
+          "sources": [
+            "psi2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Harry Price",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 1929 the Daily Mirror wrote about a visit by the ghost hunter Harry Price. Reports of strange events then grew quickly.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He rented the empty house for a year in 1937, and wrote two books about it.",
+          "sources": [
+            "price"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "On 27 February 1939 a new owner knocked over an oil lamp and the house burned. It was pulled down in 1944.",
+          "sources": [
+            "hm",
+            "psi"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The report",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "In 1956 Eric Dingwall, Kathleen Goldney and Trevor Hall published a long study for the Society for Psychical Research.",
+          "sources": [
+            "hm"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It put most of the events down to imagination or invention, and cast doubt on Price himself.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "By then Price was dead and couldn't answer.",
+          "sources": [
+            "over"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1862",
+      "text": "The house is built.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "June 1929",
+      "text": "Price's first visit is in the news.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1937",
+      "text": "Price rents the house.",
+      "sources": [
+        "price"
+      ]
+    },
+    {
+      "date": "27 February 1939",
+      "text": "The fire.",
+      "sources": [
+        "hm"
+      ]
+    },
+    {
+      "date": "1956",
+      "text": "The critical report.",
+      "sources": [
+        "hm"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "made",
+      "name": "Made up and built up",
+      "summary": "Tricks, noises of an old house and a good storyteller.",
+      "for": [
+        "Three researchers found ordinary causes for most of it.",
+        "Reports jumped after the newspaper came."
+      ],
+      "against": [
+        "Some stories are older than Price."
+      ]
+    },
+    {
+      "id": "haunt",
+      "name": "A real haunting",
+      "summary": "Something was there before Price arrived.",
+      "for": [
+        "Families who lived there told such stories for decades."
+      ],
+      "against": [
+        "Nothing was ever shown under test."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "house",
+        "kind": "place",
+        "label": "Borley Rectory",
+        "note": "Built 1862, burned 1939.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Borley Rectory after the fire.jpg"
+      },
+      {
+        "id": "nun",
+        "kind": "theory",
+        "label": "The nun",
+        "note": "Said to walk on the lawn.",
+        "sources": []
+      },
+      {
+        "id": "pri",
+        "kind": "person",
+        "label": "Harry Price",
+        "note": "The ghost hunter.",
+        "sources": [
+          "price"
+        ]
+      },
+      {
+        "id": "mir",
+        "kind": "document",
+        "label": "The Daily Mirror",
+        "note": "It brought the crowds in 1929.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "lamp",
+        "kind": "object",
+        "label": "The oil lamp",
+        "note": "It started the fire.",
+        "sources": [
+          "hm"
+        ]
+      },
+      {
+        "id": "rep",
+        "kind": "document",
+        "label": "The 1956 report",
+        "note": "It took the story apart.",
+        "sources": [
+          "hm"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "nun",
+        "to": "house",
+        "label": "is said to haunt",
+        "type": "witness"
+      },
+      {
+        "from": "mir",
+        "to": "house",
+        "label": "made famous",
+        "type": "fact"
+      },
+      {
+        "from": "pri",
+        "to": "house",
+        "label": "rented",
+        "type": "fact"
+      },
+      {
+        "from": "lamp",
+        "to": "house",
+        "label": "burned down",
+        "type": "fact"
+      },
+      {
+        "from": "rep",
+        "to": "pri",
+        "label": "criticised",
+        "type": "fact"
+      },
+      {
+        "from": "rep",
+        "to": "nun",
+        "label": "found no proof of",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "What did the first families see?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Borley Rectory",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Borley_Rectory"
+    },
+    {
+      "id": "psi",
+      "title": "Borley Rectory",
+      "publisher": "Psi Encyclopedia, Society for Psychical Research",
+      "year": "",
+      "url": "https://psi-encyclopedia.spr.ac.uk/articles/borley-rectory"
+    },
+    {
+      "id": "psi2",
+      "title": "Borley Rectory: the legend",
+      "publisher": "Psi Encyclopedia, Society for Psychical Research",
+      "year": "",
+      "url": "https://psi-encyclopedia.spr.ac.uk/?p=212"
+    },
+    {
+      "id": "hm",
+      "title": "The Borley Rectory haunting",
+      "publisher": "Historic Mysteries",
+      "year": "",
+      "url": "https://www.historicmysteries.com/unexplained-mysteries/borley-rectory-haunting/40470/"
+    },
+    {
+      "id": "price",
+      "title": "Harry Price",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://www.wikipedia.org/wiki/Harry_Price"
+    },
+    {
+      "id": "over",
+      "title": "The Enigma of Borley Rectory, an extract",
+      "publisher": "OverDrive",
+      "year": "",
+      "url": "https://excerpts.cdn.overdrive.com/FormatType-410/2451-1/757/B6B/AA/EnigmaofBorleyRectory9780572037062.epub"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Borley Rectory after the fire.jpg",
+      "caption": "The house after the fire of 1939, in a photograph coloured later",
+      "alt": "Red brick house without a roof, with empty windows and tall chimneys, half hidden by bushes"
+    }
+  ],
+  "related": [
+    "enfield-poltergeist",
+    "gef-mongoose",
+    "winchester-house"
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "slug": "great-train-robbery",
+  "category": "crime",
+  "title": "The Great Train Robbery's missing man",
+  "titleHi": "ब्रिटेन की महान ट्रेन डकैती",
+  "status": "court",
+  "statusNote": "Most of the gang went to prison. Most of the money, and the inside man, were never found.",
+  "tags": [
+    "britain",
+    "train",
+    "heist",
+    "1960s"
+  ],
+  "place": "Bridego Bridge, Ledburn",
+  "state": "England",
+  "country": "United Kingdom",
+  "map": {
+    "lat": 51.8789,
+    "lng": -0.6694
+  },
+  "year": 1963,
+  "yearLabel": "8 August 1963",
+  "art": "threads",
+  "question": "Who was the Ulsterman, and where did the money go?",
+  "summary": "Fifteen men stopped a night mail train with a false signal and took 2.6 million pounds. They knew exactly which night to strike. The man who told them has never been named for certain.",
+  "sections": [
+    {
+      "heading": "The stop",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The Royal Mail train was running from Glasgow to London on 8 August 1963. The gang changed a signal and stopped it soon after three in the morning.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "At Bridego Bridge they made a human chain and unloaded 120 sacks.",
+          "sources": [
+            "btp"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "They had no guns, but they beat the driver, Jack Mills, on the head. He never got over it.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The farm",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "The gang hid at Leatherslade Farm, 27 miles away, and played Monopoly while they waited.",
+          "sources": [
+            "wiki",
+            "hsw"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A farm worker, John Maris, told the police about it.",
+          "sources": [
+            "sun"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Fingerprints on the Monopoly board and a ketchup bottle gave the men away.",
+          "sources": [
+            "sun"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The leaders were sentenced to 30 years.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What is still missing",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Only about a sixth of the money was found.",
+          "sources": [
+            "goog"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The plan came from someone the gang called the Ulsterman. His name has never been settled.",
+          "sources": [
+            "wiki",
+            "field"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The Post Office looked for a helper among its own staff. It found no proof.",
+          "sources": [
+            "goog"
+          ]
+        },
+        {
+          "type": "speculation",
+          "text": "Several names have been given in books and films since. We don't repeat them, because none has been proved.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "8 August 1963",
+      "text": "The train is robbed.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "13 August 1963",
+      "text": "Police find the farm.",
+      "sources": [
+        "na"
+      ]
+    },
+    {
+      "date": "September 1963",
+      "text": "The man who bought the farm is arrested.",
+      "sources": [
+        "goog"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "post",
+      "name": "He worked for the mail",
+      "summary": "The Ulsterman knew the trains from the inside.",
+      "for": [
+        "He knew which night the big load would travel."
+      ],
+      "against": [
+        "The Post Office found no proof."
+      ]
+    },
+    {
+      "id": "mid",
+      "name": "He was a go-between",
+      "summary": "He passed on what someone else had told him.",
+      "for": [
+        "The gang met him through a lawyer's clerk, not at the railway."
+      ],
+      "against": [
+        "No second person has been found."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "train",
+        "kind": "object",
+        "label": "The mail train",
+        "note": "Glasgow to London.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "br",
+        "kind": "place",
+        "label": "Bridego Bridge",
+        "note": "Where the sacks came off.",
+        "sources": [
+          "btp"
+        ],
+        "image": "File:Site of Great Train Robbery - Bridego Bridge close-up - geograph.org.uk - 1058905.jpg"
+      },
+      {
+        "id": "rey",
+        "kind": "person",
+        "label": "Bruce Reynolds",
+        "note": "Leader of the gang.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "mills",
+        "kind": "person",
+        "label": "Jack Mills",
+        "note": "The driver, badly hurt.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "farm",
+        "kind": "place",
+        "label": "Leatherslade Farm",
+        "note": "The hideout.",
+        "sources": [
+          "na"
+        ]
+      },
+      {
+        "id": "mono",
+        "kind": "object",
+        "label": "The Monopoly board",
+        "note": "It kept their fingerprints.",
+        "sources": [
+          "sun"
+        ]
+      },
+      {
+        "id": "uls",
+        "kind": "person",
+        "label": "The Ulsterman",
+        "note": "The man who knew the night.",
+        "sources": [
+          "field"
+        ]
+      },
+      {
+        "id": "cash",
+        "kind": "object",
+        "label": "The missing money",
+        "note": "About five sixths of it.",
+        "sources": [
+          "goog"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "rey",
+        "to": "train",
+        "label": "led the attack on",
+        "type": "fact"
+      },
+      {
+        "from": "train",
+        "to": "br",
+        "label": "was unloaded at",
+        "type": "fact"
+      },
+      {
+        "from": "mills",
+        "to": "train",
+        "label": "drove",
+        "type": "fact"
+      },
+      {
+        "from": "rey",
+        "to": "farm",
+        "label": "hid at",
+        "type": "fact"
+      },
+      {
+        "from": "mono",
+        "to": "farm",
+        "label": "was found at",
+        "type": "fact"
+      },
+      {
+        "from": "uls",
+        "to": "rey",
+        "label": "gave the plan to",
+        "type": "fact"
+      },
+      {
+        "from": "cash",
+        "to": "train",
+        "label": "was taken from",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "Who was the Ulsterman?",
+    "Where is the rest of the money?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Great Train Robbery (1963)",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Great_Train_Robbery_(1963)"
+    },
+    {
+      "id": "field",
+      "title": "Brian Field",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Brian_Field"
+    },
+    {
+      "id": "btp",
+      "title": "The Great Train Robbery",
+      "publisher": "British Transport Police",
+      "year": "",
+      "url": "https://www.btp.police.uk/police-forces/british-transport-police/areas/campaigns/our-history/crime-history/great-train-robbery/"
+    },
+    {
+      "id": "na",
+      "title": "The Great Train Robbery",
+      "publisher": "The National Archives",
+      "year": "",
+      "url": "https://blog.nationalarchives.gov.uk/the-great-train-robbery"
+    },
+    {
+      "id": "goog",
+      "title": "The Travelling Post Office",
+      "publisher": "Google Arts and Culture",
+      "year": "",
+      "url": "https://artsandculture.google.com/story/aAWRARcgrhkA8A"
+    },
+    {
+      "id": "sun",
+      "title": "Victims of the Great Train Robbery",
+      "publisher": "Sunday Times, South Africa",
+      "year": "2021",
+      "url": "https://www.pressreader.com/south-africa/sunday-times-1107/20210808/282518661556231"
+    },
+    {
+      "id": "hsw",
+      "title": "How the Great Train Robbery worked",
+      "publisher": "HowStuffWorks",
+      "year": "",
+      "url": "https://history.howstuffworks.com/historical-events/great-train-robbery.htm"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Site of Great Train Robbery - Bridego Bridge close-up - geograph.org.uk - 1058905.jpg",
+      "caption": "The bridge where the sacks were unloaded",
+      "alt": "Dark brick railway arch over a muddy lane, with the number 127 on a small sign"
+    }
+  ],
+  "related": [
+    "opera-house-heist",
+    "gardner-museum-theft",
+    "db-cooper"
+  ]
+}

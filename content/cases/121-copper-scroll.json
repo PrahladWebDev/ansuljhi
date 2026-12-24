@@ -1,0 +1,353 @@
+{
+  "slug": "copper-scroll",
+  "category": "ancient",
+  "title": "The Copper Scroll's treasure list",
+  "titleHi": "तांबे का खज़ाना पत्र",
+  "status": "open",
+  "statusNote": "Most scholars think that the treasure was real. None of it has been found.",
+  "tags": [
+    "dead sea scrolls",
+    "treasure",
+    "copper",
+    "hebrew"
+  ],
+  "place": "Cave 3, Qumran",
+  "state": "Dead Sea",
+  "country": "West Bank",
+  "map": {
+    "lat": 31.741,
+    "lng": 35.459
+  },
+  "year": 70,
+  "yearLabel": "50 to 100 CE",
+  "art": "threads",
+  "question": "Is it a real treasure map, and where did the gold go?",
+  "summary": "Most of the Dead Sea Scrolls are religious texts on skin. One is a dry list hammered into copper. It names 64 places where gold and silver are buried.",
+  "sections": [
+    {
+      "heading": "The find",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "An archaeologist found it on 14 March 1952, at the back of Cave 3 near Qumran.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "It was in two rolls, too brittle to unroll. In 1955 and 1956 it was cut into 23 strips.",
+          "sources": [
+            "usc",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Before it was opened, one scholar guessed from a few letters that it was a list of treasure. He was right.",
+          "sources": [
+            "usc"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The list",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "It names 64 hiding places. The first entry tells the reader to dig 40 cubits under some steps, for a money chest.",
+          "sources": [
+            "wiki",
+            "usc2"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Added up, the metal comes to between 58 and 174 tons, depending on how it is read.",
+          "sources": [
+            "bas"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The Hebrew is different from that of the other scrolls.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Real or not?",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Some scholars have called it fiction or even a hoax. Most now think that it describes real treasure.",
+          "sources": [
+            "bas2",
+            "bas"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "Some believe that it is the wealth of the Temple in Jerusalem, hidden before the Romans destroyed it in 70 CE.",
+          "sources": [
+            "usc2"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "John Allegro, who helped to open the scroll, went looking for the treasure. Nothing from the list has been reported found.",
+          "sources": [
+            "hm",
+            "usc2"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "50 to 100 CE",
+      "text": "The scroll is written.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "70 CE",
+      "text": "The Temple in Jerusalem is destroyed.",
+      "sources": [
+        "usc2"
+      ]
+    },
+    {
+      "date": "14 March 1952",
+      "text": "The scroll is found.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1955 to 1956",
+      "text": "It is cut open.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "It goes on show in the Jordan Museum in Amman.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "temple",
+      "name": "The Temple's treasure",
+      "summary": "Priests hid it from the Romans.",
+      "for": [
+        "The amounts are huge.",
+        "The date fits the war with Rome."
+      ],
+      "against": [
+        "The scroll doesn't say whose it was."
+      ]
+    },
+    {
+      "id": "later",
+      "name": "Collected after the war",
+      "summary": "It was gathered for the Temple after it fell.",
+      "for": [
+        "One scholar found words for religious offerings in the text."
+      ],
+      "against": [
+        "Few people have followed him."
+      ]
+    },
+    {
+      "id": "tale",
+      "name": "A made-up list",
+      "summary": "There was never any gold.",
+      "for": [
+        "No one has found any of it."
+      ],
+      "against": [
+        "Why cut a dull list into costly copper?"
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "scr",
+        "kind": "object",
+        "label": "The Copper Scroll",
+        "note": "About 2.4 metres long.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Strip 13, part of the Copper Dear Sea Scrolls, from Qumran Cave 3, Jordan Museum.jpg"
+      },
+      {
+        "id": "cave",
+        "kind": "place",
+        "label": "Cave 3",
+        "note": "Near Qumran.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "all",
+        "kind": "person",
+        "label": "John Allegro",
+        "note": "He helped to open it.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "list",
+        "kind": "document",
+        "label": "The 64 places",
+        "note": "Dry directions for digging.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "gold",
+        "kind": "object",
+        "label": "Gold and silver",
+        "note": "58 to 174 tons.",
+        "sources": [
+          "bas"
+        ]
+      },
+      {
+        "id": "tem",
+        "kind": "theory",
+        "label": "The Temple",
+        "note": "A likely owner.",
+        "sources": []
+      },
+      {
+        "id": "mus",
+        "kind": "place",
+        "label": "The Jordan Museum",
+        "note": "Its home since 2013.",
+        "sources": [
+          "wiki"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "scr",
+        "to": "cave",
+        "label": "was found in",
+        "type": "fact"
+      },
+      {
+        "from": "all",
+        "to": "scr",
+        "label": "helped to open",
+        "type": "fact"
+      },
+      {
+        "from": "scr",
+        "to": "list",
+        "label": "contains",
+        "type": "fact"
+      },
+      {
+        "from": "list",
+        "to": "gold",
+        "label": "leads to",
+        "type": "fact"
+      },
+      {
+        "from": "tem",
+        "to": "gold",
+        "label": "may have owned",
+        "type": "theory"
+      },
+      {
+        "from": "scr",
+        "to": "mus",
+        "label": "is shown at",
+        "type": "fact"
+      },
+      {
+        "from": "all",
+        "to": "gold",
+        "label": "went looking for",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "Where are the 64 places?",
+    "Did someone empty them long ago?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Copper Scroll",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Copper_Scroll"
+    },
+    {
+      "id": "usc",
+      "title": "The Copper Scroll (3Q15)",
+      "publisher": "West Semitic Research Project, University of Southern California",
+      "year": "",
+      "url": "https://dornsife.usc.edu/wsrp/copper-scroll/"
+    },
+    {
+      "id": "usc2",
+      "title": "The Copper Scroll: the treasure",
+      "publisher": "West Semitic Research Project, University of Southern California",
+      "year": "",
+      "url": "https://dornsife.usc.edu/wsrp/?p=552"
+    },
+    {
+      "id": "bas",
+      "title": "Clues to buried treasure?",
+      "publisher": "Biblical Archaeology Society",
+      "year": "",
+      "url": "https://library.biblicalarchaeology.org/?p=100981"
+    },
+    {
+      "id": "bas2",
+      "title": "Spotlight on scroll scholars, note 7",
+      "publisher": "Biblical Archaeology Society",
+      "year": "",
+      "url": "https://library.biblicalarchaeology.org/endnote/endnote-7-spotlight-on-scroll-scholars-dissecting-the-qumran-essene-hypothesis/"
+    },
+    {
+      "id": "hm",
+      "title": "The Copper Scroll",
+      "publisher": "Historic Mysteries",
+      "year": "",
+      "url": "https://www.historicmysteries.com/copper-scroll/"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Strip 13, part of the Copper Dear Sea Scrolls, from Qumran Cave 3, Jordan Museum.jpg",
+      "caption": "Strip 13 of the scroll, in the Jordan Museum",
+      "alt": "Curved strip of green and brown copper with rows of old Hebrew letters"
+    }
+  ],
+  "related": [
+    "beale-ciphers",
+    "oak-island",
+    "padmanabhaswamy-vault"
+  ]
+}

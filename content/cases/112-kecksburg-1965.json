@@ -1,0 +1,368 @@
+{
+  "slug": "kecksburg-1965",
+  "category": "sky",
+  "title": "The acorn from the sky: Kecksburg",
+  "titleHi": "केक्सबर्ग का यूएफओ",
+  "status": "disputed",
+  "statusNote": "The fireball was real, and probably a meteor. What the soldiers looked for is still argued.",
+  "tags": [
+    "usa",
+    "fireball",
+    "nasa",
+    "1960s"
+  ],
+  "place": "Kecksburg, Pennsylvania",
+  "state": "Pennsylvania",
+  "country": "United States",
+  "map": {
+    "lat": 40.184,
+    "lng": -79.4612
+  },
+  "year": 1965,
+  "yearLabel": "9 December 1965",
+  "art": "rings",
+  "question": "Did the army carry something out of the woods?",
+  "summary": "A fireball crossed six American states. In one small village people said that it came down in the woods. They remember soldiers, a truck and a metal thing shaped like an acorn.",
+  "sections": [
+    {
+      "heading": "The fireball",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "On 9 December 1965 a bright fireball was seen from Canada and at least six US states.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Astronomers worked out its path. It was too steep for something falling out of orbit, and more like a meteor.",
+          "sources": [
+            "hm"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Soldiers and police searched the woods at Kecksburg that night. Officially they found nothing.",
+          "sources": [
+            "hm2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The acorn",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "Local people described a metal object, about as big as a small car and shaped like an acorn. It had marks like Egyptian writing on a band.",
+          "sources": [
+            "hm2",
+            "vault"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Some said that a flatbed truck drove it away.",
+          "sources": [
+            "nbc"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A model made from these descriptions stands in the village.",
+          "sources": [
+            "nbc"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The papers",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "In 2005 a NASA spokesman said that it was a Russian satellite. He said that experts had looked at pieces of it, and that the records were lost.",
+          "sources": [
+            "news24"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The Soviet probe Kosmos 96 did fall back to Earth on the same day.",
+          "sources": [
+            "hm2"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "But NASA's own record of Kosmos 96 says that the fireball was more likely a meteor.",
+          "sources": [
+            "hm"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A journalist, Leslie Kean, took NASA to court. In 2007 it agreed to search its files again.",
+          "sources": [
+            "nbc",
+            "fox"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "9 December 1965",
+      "text": "The fireball and the search.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2005",
+      "text": "NASA speaks of a Russian satellite.",
+      "sources": [
+        "news24"
+      ]
+    },
+    {
+      "date": "October 2007",
+      "text": "NASA agrees to search again.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "met",
+      "name": "A meteor",
+      "summary": "It burned up far away. The rest is memory and rumour.",
+      "for": [
+        "The path fits a meteor.",
+        "The searchers reported nothing."
+      ],
+      "against": [
+        "Many local people say that they saw the object."
+      ]
+    },
+    {
+      "id": "sat",
+      "name": "A piece of a Soviet probe",
+      "summary": "Something from Kosmos 96 came down, and the army took it.",
+      "for": [
+        "It fell on the same day.",
+        "NASA once said it was a satellite."
+      ],
+      "against": [
+        "The path was too steep.",
+        "NASA's own record says that it was probably a meteor."
+      ]
+    },
+    {
+      "id": "ufo",
+      "name": "An unknown craft",
+      "summary": "The army hid something from another world.",
+      "for": [
+        "Witnesses describe marks they couldn't read."
+      ],
+      "against": [
+        "There is no photograph and no piece of it."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "ball",
+        "kind": "object",
+        "label": "The fireball",
+        "note": "Seen from six states and Canada.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "kek",
+        "kind": "place",
+        "label": "Kecksburg",
+        "note": "The village by the woods.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "acorn",
+        "kind": "object",
+        "label": "The acorn",
+        "note": "A model stands in the village.",
+        "sources": [
+          "nbc"
+        ],
+        "image": "File:Kecksburg UFO.JPG"
+      },
+      {
+        "id": "army",
+        "kind": "person",
+        "label": "The soldiers",
+        "note": "They searched that night.",
+        "sources": [
+          "hm2"
+        ]
+      },
+      {
+        "id": "kos",
+        "kind": "object",
+        "label": "Kosmos 96",
+        "note": "A failed Soviet Venus probe.",
+        "sources": [
+          "hm2"
+        ]
+      },
+      {
+        "id": "nasa",
+        "kind": "document",
+        "label": "NASA's lost records",
+        "note": "Asked for in court.",
+        "sources": [
+          "news24"
+        ]
+      },
+      {
+        "id": "kean",
+        "kind": "person",
+        "label": "Leslie Kean",
+        "note": "She took NASA to court.",
+        "sources": [
+          "fox"
+        ]
+      },
+      {
+        "id": "met",
+        "kind": "theory",
+        "label": "A meteor",
+        "note": "The likeliest answer.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "ball",
+        "to": "kek",
+        "label": "was seen over",
+        "type": "fact"
+      },
+      {
+        "from": "acorn",
+        "to": "kek",
+        "label": "is said to have landed at",
+        "type": "witness"
+      },
+      {
+        "from": "army",
+        "to": "acorn",
+        "label": "are said to have taken",
+        "type": "witness"
+      },
+      {
+        "from": "army",
+        "to": "kek",
+        "label": "searched",
+        "type": "fact"
+      },
+      {
+        "from": "kos",
+        "to": "ball",
+        "label": "fell the same day as",
+        "type": "fact"
+      },
+      {
+        "from": "kean",
+        "to": "nasa",
+        "label": "sued over",
+        "type": "fact"
+      },
+      {
+        "from": "nasa",
+        "to": "kos",
+        "label": "once pointed to",
+        "type": "fact"
+      },
+      {
+        "from": "met",
+        "to": "ball",
+        "label": "best explains",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "What was in the lost records?",
+    "Why did NASA say that it was a satellite?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Kecksburg UFO incident",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Kecksburg_UFO_incident"
+    },
+    {
+      "id": "hm",
+      "title": "Kecksburg 1965: the Air Force memo and the search",
+      "publisher": "Historic Mysteries",
+      "year": "",
+      "url": "https://www.historicmysteries.com/unexplained-mysteries/kecksburg-ufo-1965-air-force-memo-search/40172/"
+    },
+    {
+      "id": "hm2",
+      "title": "Kecksburg 1965: what is established",
+      "publisher": "Historic Mysteries",
+      "year": "",
+      "url": "https://www.historicmysteries.com/?p=40172"
+    },
+    {
+      "id": "nbc",
+      "title": "NASA to search files on '65 UFO incident",
+      "publisher": "NBC News",
+      "year": "2007",
+      "url": "https://www.nbcnews.com/news/amp/wbna21494221"
+    },
+    {
+      "id": "news24",
+      "title": "NASA under pressure over UFO",
+      "publisher": "News24",
+      "year": "2005",
+      "url": "https://www.news24.com/news24/nasa-under-pressure-over-ufo-20051209"
+    },
+    {
+      "id": "fox",
+      "title": "Is case finally closed on '65 UFO mystery?",
+      "publisher": "Fox News",
+      "year": "2009",
+      "url": "https://www.foxnews.com/story/is-case-finally-closed-on-65-ufo-mystery.amp"
+    },
+    {
+      "id": "vault",
+      "title": "The 1965 Kecksburg, Pennsylvania crash",
+      "publisher": "The Black Vault",
+      "year": "",
+      "url": "https://www.theblackvault.com/casefiles/the-vault-files-the-1965-kecksburg-pennsylvania-crash/"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Kecksburg UFO.JPG",
+      "caption": "The model in Kecksburg, made from what witnesses described",
+      "alt": "Large brown acorn-shaped model with black signs around its rim, on a platform on a pole in the rain"
+    }
+  ],
+  "related": [
+    "roswell",
+    "tunguska",
+    "nanda-devi-device"
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "slug": "green-children",
+  "category": "unsolved",
+  "title": "Woolpit's green children",
+  "titleHi": "वूलपिट के हरे बच्चे",
+  "status": "disputed",
+  "statusNote": "Two writers of the time took it as true. Nobody knows what lies behind it.",
+  "tags": [
+    "england",
+    "medieval",
+    "children",
+    "folklore"
+  ],
+  "place": "Woolpit, Suffolk",
+  "state": "England",
+  "country": "United Kingdom",
+  "map": {
+    "lat": 52.225,
+    "lng": 0.889
+  },
+  "year": 1150,
+  "yearLabel": "12th century",
+  "art": "lake",
+  "question": "Who were the two children, and why was their skin green?",
+  "summary": "At harvest time a boy and a girl appeared at the edge of an English village. Their skin was green, no one knew their language, and they would eat only raw beans. The girl grew up and told where they came from.",
+  "sections": [
+    {
+      "heading": "The story",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "Two children were found near the village of Woolpit. They looked ordinary, except that their skin was green.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "They spoke a language that no one knew, and for a long time they ate nothing but raw broad beans.",
+          "sources": [
+            "wiki",
+            "boing"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "They were taken to the house of Sir Richard de Calne.",
+          "sources": [
+            "coll"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "They slowly learned to eat other food and lost their green colour. The boy fell ill and died. The girl lived and learned English.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "She said that they came from a land where the sun never shone. In one version she called it Saint Martin's Land.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Who wrote it down",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "William of Newburgh wrote it down in about 1189, and Ralph of Coggeshall in about 1220.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Neither of them saw the children. Ralph said that he had often heard the story from Richard de Calne himself.",
+          "sources": [
+            "coll",
+            "tifo"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "William said that he had many reliable witnesses.",
+          "sources": [
+            "boing"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What it could be",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "A poor diet can cause a kind of anaemia once called green sickness. Better food makes the colour go away.",
+          "sources": [
+            "boing",
+            "tifo"
+          ]
+        },
+        {
+          "type": "theory",
+          "text": "They may have been the children of Flemish settlers, who were attacked in England at that time.",
+          "sources": [
+            "mf"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A recent book on the case by John Clark argues that one of the popular explanations is easy to disprove.",
+          "sources": [
+            "tmr"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "Mid 12th century",
+      "text": "The children are found, perhaps in the reign of King Stephen.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "About 1189",
+      "text": "William of Newburgh writes the story.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "About 1220",
+      "text": "Ralph of Coggeshall writes his version.",
+      "sources": [
+        "wiki"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "flem",
+      "name": "Lost Flemish children",
+      "summary": "They were orphans who spoke Flemish and were starving.",
+      "for": [
+        "Flemish people lived in the region and were attacked.",
+        "Hunger could explain the colour."
+      ],
+      "against": [
+        "The usual battle is from 1173, which may be too late.",
+        "Richard de Calne might have known Flemish when he heard it."
+      ]
+    },
+    {
+      "id": "folk",
+      "name": "A folk tale",
+      "summary": "It is an old story about people from another world.",
+      "for": [
+        "Green skin, beans and a land without sun all fit old fairy tales."
+      ],
+      "against": [
+        "Both writers give it as real news, with names and places."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "kids",
+        "kind": "person",
+        "label": "The two children",
+        "note": "A boy and a girl.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "vil",
+        "kind": "place",
+        "label": "Woolpit",
+        "note": "The village where they were found.",
+        "sources": [
+          "wiki"
+        ],
+        "image": "File:Woolpit village sign - geograph.org.uk - 6788018.jpg"
+      },
+      {
+        "id": "cal",
+        "kind": "person",
+        "label": "Richard de Calne",
+        "note": "He took them in.",
+        "sources": [
+          "coll"
+        ]
+      },
+      {
+        "id": "wil",
+        "kind": "document",
+        "label": "William's account",
+        "note": "About 1189.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "ral",
+        "kind": "document",
+        "label": "Ralph's account",
+        "note": "About 1220.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "bean",
+        "kind": "object",
+        "label": "Raw beans",
+        "note": "All that they would eat.",
+        "sources": [
+          "boing"
+        ]
+      },
+      {
+        "id": "ill",
+        "kind": "theory",
+        "label": "Green sickness",
+        "note": "From poor food.",
+        "sources": []
+      },
+      {
+        "id": "land",
+        "kind": "theory",
+        "label": "Saint Martin's Land",
+        "note": "The home the girl described.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "kids",
+        "to": "vil",
+        "label": "were found near",
+        "type": "witness"
+      },
+      {
+        "from": "cal",
+        "to": "kids",
+        "label": "took in",
+        "type": "witness"
+      },
+      {
+        "from": "cal",
+        "to": "ral",
+        "label": "told the story in",
+        "type": "fact"
+      },
+      {
+        "from": "wil",
+        "to": "kids",
+        "label": "describes",
+        "type": "fact"
+      },
+      {
+        "from": "kids",
+        "to": "bean",
+        "label": "ate only",
+        "type": "witness"
+      },
+      {
+        "from": "ill",
+        "to": "kids",
+        "label": "may explain the colour of",
+        "type": "theory"
+      },
+      {
+        "from": "land",
+        "to": "kids",
+        "label": "is said to be the home of",
+        "type": "witness"
+      }
+    ]
+  },
+  "unanswered": [
+    "What language did they speak?",
+    "What happened to the girl later?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Green children of Woolpit",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Green_children_of_Woolpit"
+    },
+    {
+      "id": "coll",
+      "title": "How two mysterious green children appeared in medieval Woolpit",
+      "publisher": "TheCollector",
+      "year": "",
+      "url": "https://www.thecollector.com/green-children-woolpit-mystery/"
+    },
+    {
+      "id": "boing",
+      "title": "Two green-skinned children appeared in a 12th-century English village",
+      "publisher": "Boing Boing",
+      "year": "",
+      "url": "https://boingboing.net/?p=1113197"
+    },
+    {
+      "id": "mf",
+      "title": "The mystery of the green children of Woolpit",
+      "publisher": "Mental Floss",
+      "year": "",
+      "url": "https://www.mentalfloss.com/history/mystery/mystery-green-children-woolpit"
+    },
+    {
+      "id": "tifo",
+      "title": "The green children of Woolpit",
+      "publisher": "Today I Found Out",
+      "year": "2014",
+      "url": "https://www.todayifoundout.com/index.php/2014/02/green-children-woolpit/"
+    },
+    {
+      "id": "tmr",
+      "title": "Review of The Green Children of Woolpit, by John Clark",
+      "publisher": "The Medieval Review, Indiana University",
+      "year": "2025",
+      "url": "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/41797"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Woolpit village sign - geograph.org.uk - 6788018.jpg",
+      "caption": "The village sign at Woolpit",
+      "alt": "Black metal village sign on a post beside a road, with two small green children cut out on it"
+    }
+  ],
+  "related": [
+    "kaspar-hauser",
+    "dancing-plague",
+    "kodinhi-twins"
+  ]
+}

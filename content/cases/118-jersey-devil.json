@@ -1,0 +1,352 @@
+{
+  "slug": "jersey-devil",
+  "category": "paranormal",
+  "title": "The Jersey Devil's wild week",
+  "titleHi": "जर्सी डेविल",
+  "status": "explained",
+  "statusNote": "An old insult and a newspaper hoax explain most of it. Not every sighting has an answer.",
+  "tags": [
+    "usa",
+    "creature",
+    "hoax",
+    "1909"
+  ],
+  "place": "The Pine Barrens, New Jersey",
+  "state": "New Jersey",
+  "country": "United States",
+  "map": {
+    "lat": 39.49,
+    "lng": -74.43
+  },
+  "year": 1909,
+  "yearLabel": "January 1909",
+  "art": "rings",
+  "question": "How did a family name turn into a monster?",
+  "summary": "It has a horse's head, bat wings and hooves. In one week of January 1909 people all over South Jersey said that they had seen it or its tracks. Then a museum put it on show, and it was a kangaroo.",
+  "sections": [
+    {
+      "heading": "The legend",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "In the story, a woman called Mother Leeds had a thirteenth child, who turned into a winged creature and flew off.",
+          "sources": [
+            "wand",
+            "jhu"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The creature was first known as the Leeds Devil.",
+          "sources": [
+            "skep"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "January 1909",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "For about a week many people in New Jersey and Philadelphia reported the beast or its hoof prints.",
+          "sources": [
+            "inq",
+            "skep"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "A Philadelphia museum said that it had caught the creature. It was a kangaroo, painted green, with false wings.",
+          "sources": [
+            "live",
+            "nj"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The museum's publicity man was behind the show.",
+          "sources": [
+            "inq2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The real Leeds family",
+      "claims": [
+        {
+          "type": "theory",
+          "text": "The historian Brian Regal traces the name to Daniel Leeds, who began to print an almanac in 1687. His Quaker neighbours hated its astrology and called him Satan's Harbinger.",
+          "sources": [
+            "week"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "His son Titan ran the almanac later and became a rival of Benjamin Franklin, who joked in print that Titan was dead.",
+          "sources": [
+            "tedium"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Leeds Point in New Jersey still has the family's name.",
+          "sources": [
+            "wiki2"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1687",
+      "text": "Daniel Leeds starts his almanac.",
+      "sources": [
+        "week"
+      ]
+    },
+    {
+      "date": "January 1909",
+      "text": "The week of sightings, and the kangaroo.",
+      "sources": [
+        "live"
+      ]
+    },
+    {
+      "date": "About 1909",
+      "text": "The name Jersey Devil takes over.",
+      "sources": [
+        "jhu"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "name",
+      "name": "An insult that grew",
+      "summary": "A hated family became a monster in local talk.",
+      "for": [
+        "The old name was the Leeds Devil.",
+        "Pamphlets did link Leeds with Satan."
+      ],
+      "against": [
+        "It is hard to trace each step over 200 years."
+      ]
+    },
+    {
+      "id": "hoax",
+      "name": "A newspaper week",
+      "summary": "Papers and showmen drove the panic of 1909.",
+      "for": [
+        "The captured beast was a kangaroo."
+      ],
+      "against": [
+        "Skeptoid notes that the show probably came after the first sightings, so it didn't start them."
+      ]
+    },
+    {
+      "id": "beast",
+      "name": "A real animal",
+      "summary": "People saw a large bird or another animal.",
+      "for": [
+        "Tracks were reported in many places."
+      ],
+      "against": [
+        "Horse, bat and hoofs don't fit any known animal."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "dev",
+        "kind": "object",
+        "label": "The Jersey Devil",
+        "note": "As a newspaper drew it in 1909.",
+        "sources": [
+          "live"
+        ],
+        "image": "File:Jersey Devil Philadelphia Post 1909.jpg"
+      },
+      {
+        "id": "mom",
+        "kind": "theory",
+        "label": "Mother Leeds",
+        "note": "The mother in the legend.",
+        "sources": []
+      },
+      {
+        "id": "dan",
+        "kind": "person",
+        "label": "Daniel Leeds",
+        "note": "The almanac maker.",
+        "sources": [
+          "week"
+        ]
+      },
+      {
+        "id": "tit",
+        "kind": "person",
+        "label": "Titan Leeds",
+        "note": "His son.",
+        "sources": [
+          "tedium"
+        ]
+      },
+      {
+        "id": "ben",
+        "kind": "person",
+        "label": "Benjamin Franklin",
+        "note": "A rival with jokes.",
+        "sources": [
+          "tedium"
+        ]
+      },
+      {
+        "id": "kan",
+        "kind": "object",
+        "label": "The kangaroo",
+        "note": "Painted green.",
+        "sources": [
+          "nj"
+        ]
+      },
+      {
+        "id": "mus",
+        "kind": "place",
+        "label": "The museum",
+        "note": "It sold the tickets.",
+        "sources": [
+          "inq2"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "mom",
+        "to": "dev",
+        "label": "is the mother in the tale of",
+        "type": "witness"
+      },
+      {
+        "from": "dan",
+        "to": "mom",
+        "label": "may have inspired",
+        "type": "theory"
+      },
+      {
+        "from": "dan",
+        "to": "tit",
+        "label": "was the father of",
+        "type": "fact"
+      },
+      {
+        "from": "ben",
+        "to": "tit",
+        "label": "made fun of",
+        "type": "fact"
+      },
+      {
+        "from": "kan",
+        "to": "mus",
+        "label": "was shown at",
+        "type": "fact"
+      },
+      {
+        "from": "kan",
+        "to": "dev",
+        "label": "was passed off as",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "What left the tracks of 1909?"
+  ],
+  "sources": [
+    {
+      "id": "wiki2",
+      "title": "Jersey Devil",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Jersey_Devil"
+    },
+    {
+      "id": "wand",
+      "title": "Jersey Devil: Mother Leeds",
+      "publisher": "Wikiwand",
+      "year": "",
+      "url": "https://www.wikiwand.com/en/Jersey_Devil"
+    },
+    {
+      "id": "week",
+      "title": "The mysterious origins of the Jersey Devil",
+      "publisher": "The Week",
+      "year": "",
+      "url": "https://theweek.com/articles/442631/mysterious-origins-jersey-devil"
+    },
+    {
+      "id": "jhu",
+      "title": "The Jersey Devil in the twenty-first century, by Brian Regal",
+      "publisher": "Johns Hopkins University Press",
+      "year": "",
+      "url": "https://www.press.jhu.edu/newsroom/jersey-devil-twenty-first-century"
+    },
+    {
+      "id": "tedium",
+      "title": "Running with the devil",
+      "publisher": "Tedium",
+      "year": "2023",
+      "url": "https://tedium.co/2023/07/15/jersey-devil-origin-story"
+    },
+    {
+      "id": "live",
+      "title": "Jersey Devil: impossible animal of story and legend",
+      "publisher": "Live Science",
+      "year": "",
+      "url": "https://www.livescience.com/28167-jersey-devil.html"
+    },
+    {
+      "id": "nj",
+      "title": "Why this picture of the Jersey Devil may be wrong",
+      "publisher": "New Jersey 101.5",
+      "year": "",
+      "url": "https://nj1015.com/why-this-depiction-of-the-jersey-devil-may-be-totally-inaccurate/"
+    },
+    {
+      "id": "skep",
+      "title": "The Jersey Devil",
+      "publisher": "Skeptoid",
+      "year": "2011",
+      "url": "https://skeptoid.com/episodes/282"
+    },
+    {
+      "id": "inq",
+      "title": "Jersey Devil seen by many, reportedly caught 100 years ago",
+      "publisher": "The Philadelphia Inquirer",
+      "year": "2009",
+      "url": "https://inquirer.com/philly/news/breaking/20090522_Jersey_Devil_seen_by_many__reportedly_caught_100_years_ago.html"
+    },
+    {
+      "id": "inq2",
+      "title": "The Jersey Devil and Norman Jeffries",
+      "publisher": "The Philadelphia Inquirer",
+      "year": "2019",
+      "url": "https://www.inquirer.com/news/new-jersey/jersey-devil-history-fake-news-norman-jeffries-20190123.html"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Jersey Devil Philadelphia Post 1909.jpg",
+      "caption": "The creature as a Philadelphia newspaper drew it in 1909",
+      "alt": "Old drawing of a thin animal standing on two hoofed legs, with bat wings, a long neck and a horse-like head"
+    }
+  ],
+  "related": [
+    "mothman",
+    "chupacabra",
+    "delhi-monkey-man"
+  ]
+}

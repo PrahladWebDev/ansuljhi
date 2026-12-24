@@ -1,0 +1,319 @@
+{
+  "slug": "dow-hill",
+  "category": "paranormal",
+  "title": "The headless boy of Dow Hill",
+  "titleHi": "डाउ हिल का सिरकटा भूत",
+  "status": "disputed",
+  "statusNote": "Many people tell the story. We found no name, date or record behind it.",
+  "tags": [
+    "darjeeling",
+    "school",
+    "forest",
+    "ghost"
+  ],
+  "place": "Dow Hill, Kurseong",
+  "state": "West Bengal",
+  "country": "India",
+  "map": {
+    "lat": 26.9,
+    "lng": 88.283
+  },
+  "year": 2000,
+  "yearLabel": "Present day",
+  "art": "peak",
+  "question": "Who was the boy on Death Road?",
+  "summary": "Above the tea town of Kurseong there is a foggy pine forest with two old schools. Woodcutters say that a boy without a head walks out of the trees. In winter, when the pupils are away, people hear feet in the corridors.",
+  "sections": [
+    {
+      "heading": "The hill",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "Kurseong is about 30 kilometres from Darjeeling. Dow Hill stands above it, covered in thick forest.",
+          "sources": [
+            "curly",
+            "moon"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The first school there was founded in 1879. The boys later moved to a building of their own, now Victoria Boys' School.",
+          "sources": [
+            "trip2"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "The boys' school closes for the winter, from December to March.",
+          "sources": [
+            "curly2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The stories",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "Woodcutters say that a headless boy walks along the road between Dow Hill Road and the Forest Office, then disappears into the trees. People call that stretch Death Road.",
+          "sources": [
+            "itv",
+            "trip"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Locals say that they hear footsteps and whispers in the boys' school when it is empty.",
+          "sources": [
+            "curly2",
+            "zee"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "Some people feel that they are being watched in the forest.",
+          "sources": [
+            "moon"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "One travel writer says that the school denies the rumours.",
+          "sources": [
+            "trip3"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What we could not find",
+      "claims": [
+        {
+          "type": "speculation",
+          "text": "Many websites speak of deaths in the forest. None of the ones we read gives a name, a year or a police record.",
+          "sources": []
+        },
+        {
+          "type": "speculation",
+          "text": "Fog, wind and a big empty building can make a lot of strange sounds.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1879",
+      "text": "The first school opens on the hill.",
+      "sources": [
+        "trip2"
+      ]
+    },
+    {
+      "date": "Every winter",
+      "text": "The boys' school stands empty for months.",
+      "sources": [
+        "curly2"
+      ]
+    },
+    {
+      "date": "Today",
+      "text": "Visitors come for the ghost story.",
+      "sources": [
+        "moon"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "mood",
+      "name": "Fog and an old story",
+      "summary": "The place feels strange, so people see what they expect.",
+      "for": [
+        "The forest is thick and often foggy.",
+        "An empty school echoes."
+      ],
+      "against": [
+        "It doesn't tell us how the story began."
+      ]
+    },
+    {
+      "id": "true",
+      "name": "A real death behind it",
+      "summary": "A boy did die there, and the tale grew from that.",
+      "for": [
+        "Ghost stories sometimes start from a real loss."
+      ],
+      "against": [
+        "No record of one has been shown."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "hill",
+        "kind": "place",
+        "label": "Dow Hill",
+        "note": "Forest above Kurseong.",
+        "sources": [
+          "moon"
+        ]
+      },
+      {
+        "id": "road",
+        "kind": "place",
+        "label": "Death Road",
+        "note": "Between Dow Hill Road and the Forest Office.",
+        "sources": [
+          "itv"
+        ]
+      },
+      {
+        "id": "boy",
+        "kind": "theory",
+        "label": "The headless boy",
+        "note": "No name is known.",
+        "sources": []
+      },
+      {
+        "id": "wood",
+        "kind": "person",
+        "label": "The woodcutters",
+        "note": "They tell the story.",
+        "sources": [
+          "itv"
+        ]
+      },
+      {
+        "id": "sch",
+        "kind": "place",
+        "label": "Victoria Boys' School",
+        "note": "Empty in winter.",
+        "sources": [
+          "curly2"
+        ]
+      },
+      {
+        "id": "fog",
+        "kind": "theory",
+        "label": "Fog and echoes",
+        "note": "A simple answer.",
+        "sources": []
+      }
+    ],
+    "links": [
+      {
+        "from": "road",
+        "to": "hill",
+        "label": "runs through",
+        "type": "fact"
+      },
+      {
+        "from": "wood",
+        "to": "boy",
+        "label": "say that they saw",
+        "type": "witness"
+      },
+      {
+        "from": "boy",
+        "to": "road",
+        "label": "is said to walk on",
+        "type": "witness"
+      },
+      {
+        "from": "sch",
+        "to": "hill",
+        "label": "stands on",
+        "type": "fact"
+      },
+      {
+        "from": "fog",
+        "to": "sch",
+        "label": "may explain the sounds in",
+        "type": "theory"
+      },
+      {
+        "from": "fog",
+        "to": "boy",
+        "label": "may explain",
+        "type": "theory"
+      }
+    ]
+  },
+  "unanswered": [
+    "When was the story first told?",
+    "Did a boy ever die here?"
+  ],
+  "sources": [
+    {
+      "id": "moon",
+      "title": "The ghosts of Dow Hill",
+      "publisher": "Moon Mausoleum",
+      "year": "",
+      "url": "https://moonmausoleum.com/tag/kurseong/?amp=1"
+    },
+    {
+      "id": "itv",
+      "title": "Dow Hill of Kurseong, one of India's most haunted places",
+      "publisher": "India TV",
+      "year": "",
+      "url": "https://www.indiatvnews.com/news/india/dow-hill-of-kurseong-one-of-india-s-most-haunted-places-20062.html/page/3"
+    },
+    {
+      "id": "trip",
+      "title": "India's most haunted hill station",
+      "publisher": "Tripoto",
+      "year": "",
+      "url": "https://www.tripoto.com/trip/this-place-is-called-india-s-most-haunted-hill-station-here-s-why-5bc04a9e3c14b"
+    },
+    {
+      "id": "trip2",
+      "title": "The mysterious Kurseong",
+      "publisher": "Tripoto",
+      "year": "",
+      "url": "https://tripoto.com/west-bengal/trips/the-mysterious-kurseong-3bf0b3348c9c841c1"
+    },
+    {
+      "id": "trip3",
+      "title": "Kurseong, land of the white orchids",
+      "publisher": "Tripoto",
+      "year": "",
+      "url": "https://www.tripoto.com/trip/kurseong-land-of-the-white-orchids-5b66c0c010473"
+    },
+    {
+      "id": "curly",
+      "title": "The most haunted hill station in India",
+      "publisher": "Curly Tales",
+      "year": "",
+      "url": "https://curlytales.com/kurseong-in-west-bengals-darjeeling-district-is-the-most-haunted-hill-station-in-india"
+    },
+    {
+      "id": "curly2",
+      "title": "The most haunted hill station: the school",
+      "publisher": "Curly Tales",
+      "year": "",
+      "url": "https://curlytales.com/kurseong-in-west-bengals-darjeeling-district-is-the-most-haunted-hill-station-in-india/amp"
+    },
+    {
+      "id": "zee",
+      "title": "India's most haunted places",
+      "publisher": "Zee News",
+      "year": "",
+      "url": "https://zeenews.india.com/photos/india/india-s-most-haunted-places-9-spine-chilling-spots-you-should-visit-at-your-own-risk-2874860"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Kurseong Darjeeling West Bengal India (2).JPG",
+      "caption": "Kurseong, the tea town below Dow Hill. This isn't the forest.",
+      "alt": "A green hill of tea bushes with houses and a tall tower along the top"
+    }
+  ],
+  "related": [
+    "bhangarh-fort",
+    "dumas-beach",
+    "kuldhara"
+  ]
+}

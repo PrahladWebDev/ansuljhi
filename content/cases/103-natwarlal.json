@@ -1,0 +1,343 @@
+{
+  "slug": "natwarlal",
+  "category": "crime",
+  "title": "Natwarlal, who sold the Taj Mahal",
+  "titleHi": "नटवरलाल",
+  "status": "disputed",
+  "statusNote": "His arrests and escapes are on record. Many of the famous tricks may be legend, and he has two dates of death.",
+  "tags": [
+    "bihar",
+    "fraud",
+    "escape",
+    "taj mahal"
+  ],
+  "place": "New Delhi railway station",
+  "state": "Delhi",
+  "country": "India",
+  "map": {
+    "lat": 28.643,
+    "lng": 77.2197
+  },
+  "year": 1996,
+  "yearLabel": "1937 to 1996",
+  "art": "threads",
+  "question": "When did Natwarlal die, and how much of his story is true?",
+  "summary": "They say that he sold the Taj Mahal three times. At 84, in a wheelchair and under police guard, he vanished from New Delhi station. His lawyer says that he died in 2009. His brother says that he cremated him in 1996.",
+  "sections": [
+    {
+      "heading": "The man from Bangra",
+      "claims": [
+        {
+          "type": "fact",
+          "text": "His real name was Mithilesh Kumar Srivastava. He was born in 1912 in Bangra village, in the Siwan district of Bihar, where his father was a station master.",
+          "sources": [
+            "wiki",
+            "zee"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "He is said to have started by copying a neighbour's signature and taking 1,000 rupees from his account.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He was first arrested in 1937, for stealing nine tonnes of iron.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The famous sales",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "He is said to have posed as an official and sold the Taj Mahal, the Red Fort and Rashtrapati Bhavan to foreigners.",
+          "sources": [
+            "india",
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "Many of his tricks are thought to be legends, and it is hard to piece together what he really did.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "He was sentenced to 113 years in prison for 14 cases of forgery in Bihar alone.",
+          "sources": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The escapes",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "In 1957 he is said to have walked out of Kanpur jail in a police uniform. He had bribed the guards with a suitcase of money that turned out to be newspaper.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "fact",
+          "text": "On 24 June 1996 police were taking him from Kanpur jail to a Delhi hospital. He got away at New Delhi railway station and was never seen by them again.",
+          "sources": [
+            "wiki",
+            "story"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Two deaths",
+      "claims": [
+        {
+          "type": "witness",
+          "text": "In 2009 his lawyer asked for more than 100 cases to be closed, because he had died on 25 July that year.",
+          "sources": [
+            "wiki"
+          ]
+        },
+        {
+          "type": "witness",
+          "text": "His brother said that he had cremated him in Ranchi in 1996.",
+          "sources": [
+            "zee",
+            "wiki"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1912",
+      "text": "He is born in Bangra.",
+      "sources": [
+        "zee"
+      ]
+    },
+    {
+      "date": "1937",
+      "text": "His first arrest.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1957",
+      "text": "The Kanpur jail escape.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "24 June 1996",
+      "text": "He vanishes at New Delhi station.",
+      "sources": [
+        "story"
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "His lawyer says that he has died.",
+      "sources": [
+        "zee"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "d96",
+      "name": "He died in 1996",
+      "summary": "He did not live long after the last escape.",
+      "for": [
+        "His brother says that he cremated him.",
+        "He was 84 and ill."
+      ],
+      "against": [
+        "The lawyer gave a date 13 years later."
+      ]
+    },
+    {
+      "id": "d09",
+      "name": "He died in 2009",
+      "summary": "He stayed hidden for 13 years.",
+      "for": [
+        "The lawyer gave an exact date.",
+        "He had hidden from the police many times before."
+      ],
+      "against": [
+        "The same claim would have closed more than 100 cases."
+      ]
+    }
+  ],
+  "board": {
+    "pins": [
+      {
+        "id": "nat",
+        "kind": "person",
+        "label": "Natwarlal",
+        "note": "Real name Mithilesh Kumar Srivastava.",
+        "sources": [
+          "zee"
+        ]
+      },
+      {
+        "id": "taj",
+        "kind": "place",
+        "label": "The Taj Mahal",
+        "note": "Sold three times, the story says.",
+        "sources": [
+          "india"
+        ],
+        "image": "File:Aks The Reflection Taj Mahal.jpg"
+      },
+      {
+        "id": "case",
+        "kind": "object",
+        "label": "The suitcase",
+        "note": "Full of newspaper, not money.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "jail",
+        "kind": "place",
+        "label": "Kanpur jail",
+        "note": "He got out in 1957.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "ndls",
+        "kind": "place",
+        "label": "New Delhi station",
+        "note": "Where he was last seen.",
+        "sources": [
+          "story"
+        ]
+      },
+      {
+        "id": "law",
+        "kind": "person",
+        "label": "His lawyer",
+        "note": "He says 2009.",
+        "sources": [
+          "wiki"
+        ]
+      },
+      {
+        "id": "bro",
+        "kind": "person",
+        "label": "His brother",
+        "note": "He says 1996.",
+        "sources": [
+          "zee"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "from": "nat",
+        "to": "taj",
+        "label": "is said to have sold",
+        "type": "witness"
+      },
+      {
+        "from": "nat",
+        "to": "jail",
+        "label": "escaped from",
+        "type": "fact"
+      },
+      {
+        "from": "case",
+        "to": "jail",
+        "label": "helped him leave",
+        "type": "witness"
+      },
+      {
+        "from": "nat",
+        "to": "ndls",
+        "label": "vanished at",
+        "type": "fact"
+      },
+      {
+        "from": "law",
+        "to": "nat",
+        "label": "reported the death of",
+        "type": "fact"
+      },
+      {
+        "from": "bro",
+        "to": "nat",
+        "label": "says he cremated",
+        "type": "witness"
+      },
+      {
+        "from": "law",
+        "to": "bro",
+        "label": "disagrees with",
+        "type": "fact"
+      }
+    ]
+  },
+  "unanswered": [
+    "Which date is right?",
+    "Did he ever really sell a monument?"
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Natwarlal",
+      "publisher": "Wikipedia",
+      "year": "",
+      "url": "https://en.wikipedia.org/wiki/Natwarlal"
+    },
+    {
+      "id": "zee",
+      "title": "Natwarlal: 10 things about the conman",
+      "publisher": "Zee News",
+      "year": "",
+      "url": "https://zeenews.india.com/news/india/natwarlal-10-things-about-conman-who-sold-taj-mahal-parliament-several-times_1833677.html"
+    },
+    {
+      "id": "india",
+      "title": "The man who sold the Taj Mahal thrice",
+      "publisher": "India.com",
+      "year": "2025",
+      "url": "https://www.india.com/viral/sold-taj-mahal-thrice-meet-worlds-biggest-conman-who-even-sold-red-fort-rashtrapati-bhavan-parliament-house-of-india-forged-presidents-signature-his-name-was-mithilesh-kumar-srivastava-natwarlal-8128994/"
+    },
+    {
+      "id": "story",
+      "title": "The great Indian conman",
+      "publisher": "StoryPick",
+      "year": "",
+      "url": "https://www.storypick.com/?p=77597"
+    }
+  ],
+  "images": [
+    {
+      "commons": "File:Aks The Reflection Taj Mahal.jpg",
+      "caption": "The Taj Mahal, which he is said to have sold three times",
+      "alt": "The white Taj Mahal and its red side buildings reflected in still water"
+    }
+  ],
+  "related": [
+    "victor-lustig",
+    "nagarwala-case",
+    "opera-house-heist"
+  ]
+}
